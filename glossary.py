@@ -278,7 +278,7 @@ def index_page():
 
  <div class="cta-block">
  <h3>Still Have Questions?</h3>
- <p>We'd rather explain it now than have you guess. Call Daniel Cope at 317-997-7404 — no pressure, no obligation.</p>
+ <p>We'd rather explain it now than have you guess. Call Your Realty Link at 317-997-7404 — no pressure, no obligation.</p>
  <div class="btn-group">
  <a href="/contact/" class="btn btn-white">Contact Your Realty Link →</a>
  <a href="/guides/buying-a-home-in-indianapolis/" class="btn btn-outline">Read the Buying Guide</a>
@@ -423,7 +423,7 @@ def full_page(p):
 {sections}
 
  <div class="info-box">
- <strong>Note:</strong> this is general information for Indiana buyers and sellers, not legal or tax advice. For advice on your specific situation, talk to your attorney, lender, or CPA — or <a href="/contact/">call Daniel Cope at 317-997-7404</a>.
+ <strong>Note:</strong> this is general information for Indiana buyers and sellers, not legal or tax advice. For advice on your specific situation, talk to your attorney, lender, or CPA — or <a href="/contact/">call Your Realty Link at 317-997-7404</a>.
  </div>
 
  <div class="cta-block">
