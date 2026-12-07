@@ -1671,6 +1671,10 @@
    [
     "Where it appears",
     "Your Closing Disclosure and settlement statement"
+   ],
+   [
+    "Indiana amounts (2026)",
+    "$25 per deed, $55 per mortgage"
    ]
   ],
   "sections": [
@@ -1678,14 +1682,21 @@
     "What Gets Recorded and Why",
     [
      "When you buy a home, the county recorder's office needs an official copy of your new deed and, if you financed the purchase, your mortgage document. Recording puts the transaction into the public record, which protects your ownership and establishes the lender's lien.",
-     "Each county sets its own per-page recording fee, which your <a href=\"/glossary/title-company/\">title company</a> collects at closing and forwards to the recorder."
+     "Indiana sets recording fees by state law, so they're the same in every county. Your <a href=\"/glossary/title-company/\">title company</a> collects them at closing and forwards them to the county recorder."
     ]
    ],
    [
     "How Recording Fees Fit Into Your Closing Costs",
     [
      "Recording fees are usually a small fraction of your overall closing costs compared to lender fees, title insurance, or prepaid escrow items. They are itemized separately on your Closing Disclosure so you can see exactly what is being charged.",
-     "Because they are set by the county rather than negotiable, there is little room to shop around on this particular fee."
+     "Because the amounts are set by state law, there is no room to shop around on this particular fee."
+    ]
+   ],
+   [
+    "Indiana Recording Fees",
+    [
+     "Indiana's recorder fees are set by state law in IC 36-2-7-10, which replaces any other recording fee the law might require. As of January 2026, the county recorder charges $25 to record a deed or other document and $55 to record a mortgage. Oversized pages (larger than 8.5 by 14 inches) cost $25 for the first page and $5 for each additional page.",
+     "One related charge shows up on most Indiana closings: the <a href=\"/glossary/sales-disclosure-form/\">Sales Disclosure Form</a> filed with the county auditor carries a $20 fee (IC 6-1.1-5.5-4). Your <a href=\"/glossary/closing-disclosure/\">Closing Disclosure</a> lists the exact amounts for your purchase."
     ]
    ]
   ],
@@ -1696,7 +1707,7 @@
    ],
    [
     "Do recording fees vary by county?",
-    "Yes, each Indiana county recorder sets its own fee schedule."
+    "No. Indiana sets one statewide schedule (IC 36-2-7-10): $25 to record a deed or other document and $55 to record a mortgage, as of January 2026."
    ],
    [
     "Are recording fees the same as transfer tax?",
@@ -1704,7 +1715,11 @@
    ],
    [
     "Can I negotiate recording fees?",
-    "No, they are set by the county recorder and are not negotiable, unlike some lender or title fees."
+    "No. They're set by state law and collected by the county recorder, unlike some lender or title fees."
+   ],
+   [
+    "How much are recording fees in Indiana?",
+    "As of January 2026, Indiana charges a flat $25 to record a deed or other document and $55 to record a mortgage, set by state law (IC 36-2-7-10). The Sales Disclosure Form adds a separate $20 fee paid to the county auditor."
    ]
   ],
   "related": [
@@ -1911,6 +1926,10 @@
    [
     "Role",
     "Neutral party representing the transaction"
+   ],
+   [
+    "Indiana good funds rule",
+    "Over $10,000 must be wired (IC 27-7-3.7-7)"
    ]
   ],
   "sections": [
@@ -1927,6 +1946,14 @@
      "In many Central Indiana contracts, the choice of title company is negotiable between buyer and seller, and our agents can recommend companies with a strong track record of closing on time.",
      "Whoever you choose, they remain neutral, working to close the transaction correctly rather than advocating for either party."
     ]
+   ],
+   [
+    "Title Companies Under Indiana Law",
+    [
+     "Indiana closing agents have to be licensed as insurance producers (IC 27-7-3.7-1), and the state's good funds law controls how money moves at closing. Funds go into an escrow account unless the parties agree in writing to something else (IC 27-7-3.7-6). If one party brings $10,000 or more, the amount over $10,000 has to arrive by wire before the closing agent can disburse (IC 27-7-3.7-7). Cashier's checks count as good funds for smaller amounts, and a personal check counts only up to $500 per closing (IC 27-7-3.7-4).",
+     "Federal law adds a protection for buyers: when the purchase is financed with a federally related mortgage loan, the seller can't require you to buy title insurance from a particular title company as a condition of the sale (RESPA Section 9, 12 U.S.C. 2608).",
+     "Plan your wire early, and confirm the wiring instructions by phone using a number you look up yourself. Our <a href=\"/services/buyer-closing-checklist/\">buyer closing checklist</a> walks through it."
+    ]
    ]
   ],
   "faqs": [
@@ -1936,7 +1963,7 @@
    ],
    [
     "Can I choose my own title company?",
-    "Often yes, this is typically negotiable in the purchase agreement."
+    "Often yes. It's typically negotiable in the purchase agreement, and on a financed purchase federal law bars the seller from requiring a particular title insurer as a condition of the sale."
    ],
    [
     "Is the title company on my side?",
@@ -1945,6 +1972,10 @@
    [
     "What if the title search finds a problem?",
     "The title company will require it to be resolved, such as paying off an old lien, before closing can proceed."
+   ],
+   [
+    "Can I bring a cashier's check to closing in Indiana?",
+    "For smaller amounts, yes. Under Indiana's good funds law, if you're bringing $10,000 or more, the amount over $10,000 has to be wired, and a personal check counts only up to $500 (IC 27-7-3.7)."
    ]
   ],
   "related": [
@@ -2490,6 +2521,10 @@
    [
     "Home types",
     "Single-family, townhouse, or mixed"
+   ],
+   [
+    "Indiana zoning tool",
+    "Created by a PUD district ordinance (IC 36-7-4-1503)"
    ]
   ],
   "sections": [
@@ -2505,6 +2540,14 @@
     [
      "Buying in a PUD means budgeting for monthly or annual HOA dues on top of your mortgage, and agreeing to follow the community's rules on things like exterior changes, parking, and landscaping.",
      "It also usually means access to amenities the HOA maintains, such as pools, walking trails, or a clubhouse, which is part of why many newer subdivisions across Hamilton, Hendricks, and Johnson counties are built this way."
+    ]
+   ],
+   [
+    "PUDs in Indiana Zoning",
+    [
+     "In Indiana, PUD is also a zoning term. A city, town or county creates one with a PUD district ordinance: a zoning ordinance that designates the land as a planned unit development and spells out the permitted uses, development requirements and any limits (IC 36-7-4-1503). That's how a developer gets approval for things standard zoning might not allow, like smaller lots, mixed home types or shared open space.",
+     "Local zoning codes can let the plan commission or its staff handle later reviews and approve modifications to a PUD (IC 36-7-4-1511), so a subdivision's rules can change over time. The PUD ordinance is a public record at the local planning department, and it's worth reading alongside the HOA's covenants, especially if you're buying next to land that hasn't been built yet.",
+     "Lenders track it too. If a home sits in a PUD, your mortgage paperwork often includes a PUD rider, and the HOA's dues and budget become part of the loan review."
     ]
    ]
   ],
@@ -2524,6 +2567,10 @@
    [
     "What should I review before buying in a PUD?",
     "Ask for the HOA's CC and Rs, budget, and any pending special assessments so you understand the rules and costs before you commit."
+   ],
+   [
+    "Where can I see the rules for a PUD in Indiana?",
+    "Ask the local planning department for the PUD district ordinance, and ask the HOA for its covenants. The ordinance sets land uses and development standards; the covenants cover day-to-day rules."
    ]
   ],
   "related": [
@@ -2826,6 +2873,10 @@
    [
     "Varies by community",
     "What counts as common area differs"
+   ],
+   [
+    "Indiana budget rule",
+    "Members approve the HOA's annual budget (IC 32-25.5-3-3)"
    ]
   ],
   "sections": [
@@ -2841,6 +2892,14 @@
     [
      "Regular HOA dues fund the day-to-day upkeep of common areas, from mowing to pool maintenance, while a <a href=\"/glossary/reserve-fund/\">reserve fund</a> typically covers larger, less frequent projects like resurfacing a parking lot or replacing a roof.",
      "Well-maintained common areas are often a good sign of a financially healthy association, which is worth noting when you're comparing communities."
+    ]
+   ],
+   [
+    "Common Areas Under Indiana Law",
+    [
+     "Indiana's Homeowners Association Act (IC 32-25.5) sets some ground rules for how common areas get paid for. The association has to prepare an annual budget, give every member a copy (or notice that a copy is free on request) along with the amount any regular assessment would rise or fall, and have the budget approved by a majority of the members attending a meeting (IC 32-25.5-3-3).",
+     "Big projects get an extra check. With a couple of narrow exceptions, a board can't sign a contract that would add more than $500 a year to each affected owner's assessment unless it holds at least two meetings on it and at least two-thirds of the affected members vote yes (IC 32-25.5-3-4). That's the rule that applies to something like a new pool or clubhouse.",
+     "Condos work differently. Under Indiana's condominium law, the \"common areas and facilities\" include the land, the building's structure, roof, halls, stairways, yards, parking and recreational facilities unless the declaration says otherwise (IC 32-25-2-4). Each owner holds an undivided percentage interest in them, listed in the declaration (IC 32-25-4-3), so ask to see that schedule before you buy."
     ]
    ]
   ],
@@ -2860,6 +2919,10 @@
    [
     "Does every HOA community have common areas?",
     "Most do, even if it's just a shared entrance or green space, though the scope varies widely between communities."
+   ],
+   [
+    "Can an Indiana HOA board sign a big contract for a common-area project on its own?",
+    "Not if it would add more than $500 a year to each affected owner's assessment. Indiana law then requires at least two meetings and approval by two-thirds of the affected members (IC 32-25.5-3-4)."
    ]
   ],
   "related": [
@@ -3470,6 +3533,10 @@
    [
     "Can it be appealed",
     "Yes, through your county assessor's office"
+   ],
+   [
+    "Indiana assessment date",
+    "January 1; appeals usually due June 15"
    ]
   ],
   "sections": [
@@ -3486,12 +3553,20 @@
      "In a rising market, assessed value often trails behind what homes are actually selling for, which is common and doesn't mean anything is wrong. In a cooling market, the opposite can happen.",
      "If a homeowner believes their assessed value is inaccurate, most Indiana counties offer a formal appeal process. Indiana's constitutional property tax caps also limit how much of a homeowner's assessed value can go toward tax, which is worth understanding alongside your specific assessment; see <a href=\"/glossary/property-tax-caps/\">property tax caps</a> for how that protection works."
     ]
+   ],
+   [
+    "How Indiana Assesses Your Home",
+    [
+     "Indiana values every home as of January 1 each year (IC 6-1.1-2-1.5). In the years between reassessments, assessors apply an annual adjustment, often called trending, to keep values in line with the market (IC 6-1.1-4-4.5). On top of that, each county runs a four-year reassessment plan that splits parcels into four groups, so about a quarter of properties get a fresh look each year (IC 6-1.1-4-4.2).",
+     "To appeal your assessed value, file with the county assessor by June 15 of the assessment year if your notice of assessment was mailed before May 1. If it was mailed on or after May 1, the deadline is June 15 of the year the tax bill is mailed. Each parcel needs its own petition (IC 6-1.1-15-1.1). Our guide to <a href=\"/blog/how-to-appeal-your-property-tax-assessment-in-indiana/\">appealing your property tax assessment</a> walks through the steps.",
+     "Assessed value isn't the whole story on your bill. Indiana's tax caps limit property tax on a homestead to 1% of its gross assessed value, and 2% on other residential property such as rentals, through a credit on the bill (IC 6-1.1-20.6-7.5). Taxes approved by voters in a referendum aren't counted toward that cap, so your bill can land above 1%."
+    ]
    ]
   ],
   "faqs": [
    [
     "How often is assessed value updated in Indiana?",
-    "Counties reassess periodically and may adjust values annually through trending; check with your county assessor for the current schedule."
+    "Every year. Indiana values homes as of January 1, adjusts values annually for market changes, and reassesses about a quarter of parcels each year on a four-year cycle."
    ],
    [
     "Can I appeal my assessed value?",
@@ -3504,6 +3579,10 @@
    [
     "Where can I find my current assessed value?",
     "Your county assessor's or auditor's website typically has a property search tool with your current assessment on file."
+   ],
+   [
+    "What's the deadline to appeal my assessment in Indiana?",
+    "Usually June 15. If your notice of assessment was mailed before May 1, file with the county assessor by June 15 of that year. If it was mailed later, you have until June 15 of the year the tax bill is mailed (IC 6-1.1-15-1.1)."
    ]
   ],
   "related": [
@@ -3714,6 +3793,10 @@
    [
     "Best source for your situation",
     "A CPA or tax professional"
+   ],
+   [
+    "Indiana rate",
+    "Flat 2.95% for 2026, plus county income tax"
    ]
   ],
   "sections": [
@@ -3729,6 +3812,14 @@
     [
      "For owners who've lived in the home as their primary residence for at least two of the past five years, the <a href=\"/glossary/capital-gains-exclusion/\">capital gains exclusion</a> can shelter a substantial portion of the profit from tax entirely. This is a major reason most everyday home sales in Central Indiana don't trigger a capital gains bill.",
      "Investment properties and second homes don't qualify for this exclusion the same way, which is one reason <a href=\"/glossary/1031-exchange/\">1031 exchange</a> strategies come up often for investors. Because tax rules are personal and change over time, Your Realty Link recommends sellers confirm their specific situation with a CPA or tax advisor rather than relying on general guidance."
+    ]
+   ],
+   [
+    "Does Indiana Tax Capital Gains?",
+    [
+     "Yes, but not at a separate capital gains rate. Indiana taxes a gain as part of your regular income at a flat state rate of 2.95% for 2026 and 2.9% for 2027 (IC 6-3-2-1), plus your county's local income tax.",
+     "Indiana's income tax starts from your federal adjusted gross income (IC 6-3-1-3.5). So a gain that's excluded federally under the home-sale <a href=\"/glossary/capital-gains-exclusion/\">capital gains exclusion</a> generally isn't taxed by Indiana either, and a gain that's taxable federally usually flows onto your Indiana return.",
+     "Indiana has no inheritance tax for deaths after 2012, and inherited homes generally take a federal basis equal to their value at the date of death, which can shrink the gain when heirs sell soon after. A CPA can confirm how this applies to you."
     ]
    ]
   ],
@@ -3747,7 +3838,11 @@
    ],
    [
     "Is capital gains tax a local Indiana tax?",
-    "No, it's primarily a federal tax on profit, separate from Indiana's property tax system and the sales disclosure filed at closing."
+    "Partly. Most of the tax on a home-sale gain is federal, but Indiana also taxes a taxable gain as ordinary income at its flat rate (2.95% for 2026), plus county income tax. It's separate from property tax and the sales disclosure filed at closing."
+   ],
+   [
+    "If my gain is excluded federally, do I owe Indiana tax on it?",
+    "Generally no. Indiana's income tax starts from federal adjusted gross income, so a gain excluded under the federal home-sale exclusion doesn't carry onto your Indiana return."
    ]
   ],
   "related": [
@@ -7720,13 +7815,17 @@
    [
     "Different from",
     "A purchased home warranty service contract"
+   ],
+   [
+    "Indiana statutory terms",
+    "2 yrs workmanship, 4 yrs roof, 10 yrs structure"
    ]
   ],
   "sections": [
    [
     "How Builder Warranty Coverage Is Typically Structured",
     [
-     "Most builder warranties are tiered, with a shorter period, often around a year, covering general workmanship and minor systems, and a much longer period covering major structural components. This tiered approach is common across the industry and is sometimes referred to informally as a 1-2-10 style warranty, though exact terms vary by builder.",
+     "Most builder warranties are tiered, with a shorter period covering general workmanship and systems and a much longer period covering major structural components. Many national warranty programs follow a 1-2-10 pattern, while Indiana's statutory warranty runs 2-2-4-10 (see below), so read your builder's terms.",
      "Items caught during your <a href=\"/glossary/punch-list/\">punch list</a> walk-through are usually addressed quickly under this warranty, while issues that surface later, like a settling foundation, fall under the longer structural coverage."
     ]
    ],
@@ -7735,6 +7834,14 @@
     [
      "A builder warranty comes from the company that built your home and is included in the purchase. A home warranty is a separate, optional service contract, often purchased annually, that covers repair or replacement of appliances and systems regardless of who built the home.",
      "New-construction buyers sometimes carry both: the builder warranty for construction defects, and a home warranty for ongoing appliance and system coverage once the builder's coverage narrows over time."
+    ]
+   ],
+   [
+    "Indiana's New Home Warranty Law",
+    [
+     "Indiana has a New Home Construction Warranty Act (IC 32-27-2). It doesn't force builders to offer a warranty, but when a builder provides the statutory warranties, they run from the warranty date and cover: two years for defects from faulty workmanship or defective materials; two years for faulty installation of plumbing, electrical, heating, cooling and ventilating systems (not fixtures or appliances); four years for the roof and roof systems; and ten years for major structural defects (IC 32-27-2-8).",
+     "Those statutory warranties stay with the house if it's sold before they run out (IC 32-27-2-8). A builder can disclaim the implied warranties only if the statutory warranties are written into the contract, backed by insurance at least equal to the purchase price, and the disclaimer is printed in at least 10-point bold type (IC 32-27-2-9). Ask which warranty you're getting and read that page of the contract.",
+     "If a defect claim goes unresolved, Indiana requires written notice to the builder at least 60 days before filing a construction defect lawsuit, and the builder has 21 days to respond, often with an offer to inspect (IC 32-27-3-2). Keep your <a href=\"/glossary/punch-list/\">punch list</a>, photos and emails; they become your record."
     ]
    ]
   ],
@@ -7745,7 +7852,7 @@
    ],
    [
     "Is the builder warranty transferable if I sell my home?",
-    "Many are transferable to a subsequent buyer for the remainder of the term, which can be a selling point, but this depends on the individual builder's warranty terms."
+    "Indiana's statutory new-home warranties stay with the house for the rest of their term if it's sold (IC 32-27-2-8). Other builder or third-party warranties depend on their own terms, so ask for the transfer process in writing."
    ],
    [
     "Do I need a home inspection if I have a builder warranty?",
@@ -7754,6 +7861,10 @@
    [
     "What should I do if the builder is slow to respond to a warranty claim?",
     "Put your request in writing with dates and details, and keep copies of all correspondence. If a builder is unresponsive, your agent can often help you determine next steps."
+   ],
+   [
+    "How long does Indiana's new home warranty last?",
+    "If the builder provides Indiana's statutory warranties, coverage is two years for workmanship and materials, two years for plumbing, electrical and HVAC installation, four years for the roof and ten years for major structural defects (IC 32-27-2-8)."
    ]
   ],
   "related": [
@@ -8684,6 +8795,10 @@
    [
     "Why it matters",
     "Documents your deposit if a dispute or question arises"
+   ],
+   [
+    "Indiana deposit deadline",
+    "Within 2 banking days of acceptance (876 IAC 8-2-2)"
    ]
   ],
   "sections": [
@@ -8708,6 +8823,14 @@
      "In Central Indiana, earnest money is most often held by the title company handling the closing, though some contracts route it through the listing brokerage instead. Either way, the funds sit in a neutral trust account, not with the buyer or seller directly.",
      "The receipt should identify exactly who is holding the deposit, which matters if a later disagreement over release of the funds comes up."
     ]
+   ],
+   [
+    "Indiana Rules for Earnest Money",
+    [
+     "Indiana Real Estate Commission rules set the clock. On or before the next two banking days after the offer is finally accepted, the listing broker has to either deposit the money in its escrow/trust account or deliver it to whoever the purchase agreement names to hold it, such as the title company (876 IAC 8-2-2).",
+     "If the deposit is anything other than cash, a check or the equivalent, the seller has to be told before accepting the offer, and it has to be shown on the earnest money receipt (876 IAC 8-2-2).",
+     "If the deal falls apart, the broker holding the money doesn't have to pay anyone until the parties sign a mutual release or a court orders it, unless the purchase agreement provides a release process. Without one, the broker can send all parties a certified letter; if no one signs a release or files suit within 60 days, the broker can release the deposit to the party named in the letter (876 IAC 8-2-2)."
+    ]
    ]
   ],
   "faqs": [
@@ -8725,7 +8848,7 @@
    ],
    [
     "Can I get my earnest money back if the deal falls through?",
-    "It depends on why the deal ended; a valid contingency generally protects your deposit, but breaching the contract can put it at risk."
+    "It depends on why the deal ended; a valid contingency generally protects your deposit, but breaching the contract can put it at risk. In Indiana, the broker holding it generally needs a mutual release, a court order or the 60-day certified-letter process before releasing it."
    ],
    [
     "Who signs an earnest money receipt?",
@@ -8734,6 +8857,10 @@
    [
     "Is a wire confirmation the same as a receipt?",
     "No. A wire confirmation shows the money left your bank; the earnest money receipt shows the holder actually received it. Keep both."
+   ],
+   [
+    "How fast must earnest money be deposited in Indiana?",
+    "On or before the next two banking days after final acceptance, the listing broker must deposit it in the broker's escrow account or deliver it to the holder named in the purchase agreement, under Indiana Real Estate Commission rule 876 IAC 8-2-2."
    ]
   ],
   "related": [
@@ -9272,6 +9399,10 @@
    [
     "Core duties",
     "Loyalty, disclosure, and reasonable care"
+   ],
+   [
+    "Indiana duties",
+    "Set by state law (IC 25-34.1-10-11)"
    ]
   ],
   "sections": [
@@ -9287,6 +9418,14 @@
     [
      "Since 2024, buyer's agents nationwide are required to have a signed representation agreement in place before touring homes with a client. It sets out the length of the relationship, the agent's duties, and how compensation works.",
      "Buyer representation is not automatically free. The agreement spells out the fee, and in many Central Indiana deals the seller agrees to cover some or all of it as part of the offer, but that is negotiated case by case, not guaranteed."
+    ]
+   ],
+   [
+    "Buyer's Agents Under Indiana Law",
+    [
+     "Indiana writes a buyer's agent's duties into state law. Under IC 25-34.1-10-11, your agent has to look for a property at a price and on terms that suit you, present every offer to and from you right away, tell you about adverse material facts or risks they actually know of, suggest outside experts for questions beyond their expertise, account for any money you hand over, and use reasonable care and skill.",
+     "Some things stay private unless you agree in writing, such as the fact that you'd pay more than your offer or what's motivating your move (IC 25-34.1-10-11).",
+     "Indiana also presumes an agent represents the person they're working with, unless a written agreement says otherwise or they're only helping you as a customer without being paid (IC 25-34.1-10-9.5). A signed buyer agreement removes the guesswork: it names your agent, how long the relationship lasts and how the agent is paid."
     ]
    ]
   ],
@@ -9306,6 +9445,10 @@
    [
     "How long does a buyer's agency agreement last?",
     "It varies by agreement, often a set number of months, and is spelled out in the contract you sign."
+   ],
+   [
+    "What does Indiana law require a buyer's agent to do?",
+    "Indiana's agency law (IC 25-34.1-10-11) requires a buyer's agent to seek a home on terms that suit you, present all offers promptly, disclose adverse material facts they know about, account for your money, and use reasonable care and skill."
    ]
   ],
   "related": [
@@ -9606,7 +9749,7 @@
   "meta": "Fiduciary duty is the legal obligation your agent owes to act with loyalty, honesty, and care. Learn what this means for buyers and sellers in Indiana.",
   "hero_sub": "The legal backbone that makes your agent work for you, not just with you.",
   "definition": "Fiduciary duty is the legal obligation a real estate agent owes their client to act with loyalty, honesty, and reasonable care, always putting the client's interests first.",
-  "qa_lead": "Once you sign a representation agreement with a <a href=\"/glossary/buyer-s-agent/\">buyer's agent</a> or a seller signs a listing agreement, that agent owes a set of fiduciary duties built around loyalty, disclosure, and confidentiality.",
+  "qa_lead": "Once an agent represents you, as your <a href=\"/glossary/buyer-s-agent/\">buyer's agent</a> or your listing agent, usually under a signed agreement, they owe you duties built around loyalty, disclosure, and confidentiality. In Indiana, those duties are written into state law (IC 25-34.1-10).",
   "qa_facts": [
    [
     "Core duties",
@@ -9623,6 +9766,10 @@
    [
     "Reduced in",
     "Dual or limited agency arrangements"
+   ],
+   [
+    "Indiana source",
+    "IC 25-34.1-10, which supersedes common law"
    ]
   ],
   "sections": [
@@ -9639,6 +9786,14 @@
      "In a <a href=\"/glossary/dual-agency/\">dual agency</a> or <a href=\"/glossary/limited-agency/\">limited agency</a> situation, an agent's duty to each side is necessarily reduced, since full loyalty to both a buyer and a seller in the same deal isn't legally possible.",
      "That's part of why Indiana law requires written, informed consent before an agent can represent both sides, so you know exactly what level of advocacy you're getting."
     ]
+   ],
+   [
+    "Agent Duties Under Indiana Law",
+    [
+     "Indiana replaced most of the common-law idea of fiduciary duty with a statute. The duties in IC 25-34.1-10 supersede common-law fiduciary duties wherever the two conflict (IC 25-34.1-10-15). Sections 10 and 11 of that chapter list what an agent owes a seller and a buyer, including presenting offers promptly, disclosing adverse material facts the agent actually knows, accounting for money and property, using reasonable care and skill, and following fair housing laws.",
+     "Confidentiality is spelled out too. Without the client's written consent, a seller's agent can't reveal that the seller would take less than the list price or what's motivating the sale, and a buyer's agent can't reveal that the buyer would pay more than the offer or what's motivating the purchase (IC 25-34.1-10-10 and 25-34.1-10-11).",
+     "Representing both sides is allowed only as a <a href=\"/glossary/limited-agency/\">limited agent</a>, with the written consent of everyone in the transaction (IC 25-34.1-10-12). The statutory duties begin when the agency relationship starts and continue until it ends, such as on its agreed expiration date (IC 25-34.1-10-14)."
+    ]
    ]
   ],
   "faqs": [
@@ -9652,11 +9807,15 @@
    ],
    [
     "Do I need a signed agreement for fiduciary duty to apply?",
-    "Yes, generally. Fiduciary duty attaches once you have a signed buyer's agency agreement or listing agreement in place."
+    "Not always. Indiana presumes an agent represents the person they're working with unless a written agreement says otherwise or they're only helping as a customer without compensation (IC 25-34.1-10-9.5). A signed agreement makes the relationship clear."
    ],
    [
     "Is fiduciary duty the same for buyers and sellers?",
     "The core duties are similar, but they apply to whichever side the agent represents, protecting that client's interests specifically."
+   ],
+   [
+    "Does Indiana law define a real estate agent's duties?",
+    "Yes. IC 25-34.1-10 lists what agents owe sellers and buyers, and those statutory duties replace common-law fiduciary duties wherever the two conflict (IC 25-34.1-10-15)."
    ]
   ],
   "related": [
@@ -9707,6 +9866,10 @@
    [
     "Does it change ownership",
     "No, just use rights"
+   ],
+   [
+    "Indiana prescriptive easement",
+    "20 years of uninterrupted use (IC 32-23-1-1)"
    ]
   ],
   "sections": [
@@ -9722,6 +9885,14 @@
     [
      "Most easements are discovered during the <a href=\"/glossary/title-search/\">title search</a> or noted on a recorded plat, and a current survey will show exactly where they sit relative to structures. An easement usually isn't a dealbreaker, but buyers should understand what it limits, such as where a fence, pool, or addition can go.",
      "If an easement seems to have been created informally, without ever being recorded, that's a different situation worth discussing with a title company or real estate attorney before closing."
+    ]
+   ],
+   [
+    "Easements Under Indiana Law",
+    [
+     "Not every easement is written down. In Indiana, someone can gain a right-of-way or other easement over your land through adverse use, but only if that use continues uninterrupted for at least 20 years, among other requirements (IC 32-23-1-1). A neighbor's long-used driveway across the corner of a lot is the classic example.",
+     "An owner who wants to dispute that kind of claim can serve written notice through an officer and record it with the county recorder (IC 32-23-1-2 through 32-23-1-4). If you suspect an informal path or shared driveway is in play, raise it before closing.",
+     "Many Central Indiana lots also sit near a county regulated drain. The county surveyor and drainage board have a right of entry over land within 75 feet of a regulated drain, measured from the center line of a tiled drain or the top of each bank of an open ditch, and permanent structures can't go in that strip without the drainage board's written consent (IC 36-9-27-33). Check with the county surveyor before planning a pool, fence or outbuilding near a ditch."
     ]
    ]
   ],
@@ -9741,6 +9912,10 @@
    [
     "Who removes an easement?",
     "Easements typically end only by agreement, expiration of their stated purpose, or a legal release recorded with the county, not simply when a home sells."
+   ],
+   [
+    "Can a neighbor get an easement just by using my land in Indiana?",
+    "Possibly, but only after at least 20 years of uninterrupted use, among other requirements (IC 32-23-1-1). Indiana also lets an owner formally dispute the claim with a notice that's served and recorded with the county."
    ]
   ],
   "related": [
@@ -10518,6 +10693,10 @@
    [
     "Different from",
     "Public zoning ordinances"
+   ],
+   [
+    "Indiana look-back",
+    "50-year Marketable Title Act (IC 32-20)"
    ]
   ],
   "sections": [
@@ -10532,6 +10711,14 @@
     "What Happens If a Restriction Is Violated",
     [
      "Because a deed restriction runs with the land, it can typically be enforced by a neighbor, a homeowners association, or whoever holds the right to enforce it, sometimes years after the original restriction was created. Removing or modifying one usually requires a formal release or, in some cases, a court action, so it isn't something a new owner can simply choose to ignore."
+    ]
+   ],
+   [
+    "Deed Restrictions Under Indiana Law",
+    [
+     "Indiana's Marketable Title Act (IC 32-20) looks back 50 years. Someone with an unbroken recorded chain of title going back at least 50 years has marketable record title (IC 32-20-3-1), and a vague line in later deeds such as \"subject to restrictions of record\" isn't enough on its own to keep an older use restriction alive; a later recorded document has to identify it specifically (IC 32-20-3-2). There are exceptions, so a title company or attorney should confirm whether an old restriction still applies.",
+     "Indiana voids one modern kind of restriction outright. A private transfer fee covenant, a recorded promise to pay someone a fee every time the property changes hands, doesn't bind later owners if it was recorded after June 30, 2011, and a lien securing it is void (IC 32-21-14-4). Ordinary HOA and condo association fees aren't covered by that ban (IC 32-21-14-2).",
+     "Some older deeds around Indianapolis still carry racial or religious restrictions. Those are unenforceable under the federal Fair Housing Act, even when the wording was never removed from the record."
     ]
    ]
   ],
@@ -10551,6 +10738,10 @@
    [
     "Can I challenge or remove a deed restriction?",
     "Sometimes, through a recorded release or a court action, but it depends on the specific restriction and who has standing to enforce it, so legal advice is usually worthwhile."
+   ],
+   [
+    "Does an old deed restriction still apply in Indiana?",
+    "It may. Indiana's Marketable Title Act can cut off restrictions created before a 50-year chain of title unless they were preserved, for example by a specific reference in a later recorded document. There are exceptions, so ask a title company or real estate attorney."
    ]
   ],
   "related": [
@@ -10597,6 +10788,10 @@
    [
     "Common for",
     "Co-buyers, family members, investors"
+   ],
+   [
+    "Indiana default for co-owners",
+    "Tenancy in common unless the deed says otherwise"
    ]
   ],
   "sections": [
@@ -10612,6 +10807,14 @@
     [
      "Because survivorship is automatic, joint tenancy isn't always the right fit for co-owners who want their share to go to their own heirs rather than to the other owners. It also means all owners generally need to agree to major decisions, like selling or refinancing, since each holds an interest in the whole property.",
      "Buyers deciding how to take title, especially unmarried co-buyers or investment partners, often find it worthwhile to talk it through with a real estate attorney before closing."
+    ]
+   ],
+   [
+    "Joint Tenancy in Indiana",
+    [
+     "Indiana's default works against joint tenancy for unmarried co-buyers. When land is deeded to two or more people, the law treats them as tenants in common unless the deed expressly says they hold as joint tenants and to the survivor, or that intent clearly appears from the document (IC 32-17-2-1). If you want survivorship, the vesting line on your deed has to say so.",
+     "Married couples are treated differently. That default doesn't apply to conveyances to a husband and wife (IC 32-17-2-1), and a married couple's written contract to buy real estate creates an estate by the entireties unless it expressly creates a tenancy in common; neither spouse's interest can be split off during the marriage (IC 32-17-3-1). See <a href=\"/glossary/tenancy-by-the-entirety/\">tenancy by the entirety</a> for how that works.",
+     "Check the vesting wording on your <a href=\"/glossary/title-commitment/\">title commitment</a> before closing day, while it's still easy to change."
     ]
    ]
   ],
@@ -10631,6 +10834,10 @@
    [
     "Does joint tenancy avoid all estate taxes?",
     "It can help a share bypass probate, but it doesn't automatically address estate tax questions, which depend on the individual situation."
+   ],
+   [
+    "Is joint tenancy automatic when two people buy a house together in Indiana?",
+    "No. Unless the deed expressly says the buyers hold as joint tenants with survivorship, Indiana treats unmarried co-owners as tenants in common (IC 32-17-2-1). Married couples are generally tenants by the entirety."
    ]
   ],
   "related": [

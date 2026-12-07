@@ -11,8 +11,13 @@ The 9 hand-built full pages (escrow, earnest-money, …) are left untouched; the
 index just links to them. New full pages are (re)generated from glossary-pages.json.
 
 Run: python3 glossary.py
+     python3 glossary.py --only=easement,title-company   # rebuild just these pages, skip the index
+
+A full run overwrites paragraphs other scripts added to built pages (build_fresh_posts.py link_from
+lines on condominium, townhouse, mibor, as-is-sale, homestead-exemption, house-hacking, mls), so use
+--only when you've edited a few entries, then run the injector chain.
 """
-import os, re, json, html
+import os, re, json, html, sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = "https://yourrealtylink.com"
@@ -488,14 +493,24 @@ def full_page(p):
 """
 
 if __name__ == "__main__":
+    ONLY = {s for a in sys.argv[1:] if a.startswith("--only=") for s in a[7:].split(",") if s}
+    unknown = ONLY - {p["slug"] for p in FULL_PAGES}
+    if unknown:
+        sys.exit(f"unknown slug(s): {', '.join(sorted(unknown))}")
     os.makedirs(os.path.join(ROOT, "glossary"), exist_ok=True)
-    open(os.path.join(ROOT, "glossary", "index.html"), "w", encoding="utf-8").write(index_page())
+    if not ONLY:
+        open(os.path.join(ROOT, "glossary", "index.html"), "w", encoding="utf-8").write(index_page())
     built = 0
     for p in FULL_PAGES:
+        if ONLY and p.get("slug") not in ONLY:
+            continue
         if p.get("slug") in EXISTING_FULL:
             print(f"  skip {p['slug']} (hand-built)"); continue
         d = os.path.join(ROOT, "glossary", p["slug"])
         os.makedirs(d, exist_ok=True)
         open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(full_page(p))
         built += 1
-    print(f"built glossary index ({len(ALL)} terms) + {built} new full pages")
+    if ONLY:
+        print(f"built {built} glossary page(s): {', '.join(sorted(ONLY))}")
+    else:
+        print(f"built glossary index ({len(ALL)} terms) + {built} new full pages")
