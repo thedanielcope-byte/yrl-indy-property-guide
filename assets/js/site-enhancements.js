@@ -234,3 +234,17 @@
     else if (/(^|\/)schedule\/?(\?|#|$)|cal\.com\//i.test(h)) gtag('event', 'booking_click', p);
   }, true);
 })();
+
+/* Christmas logo: a Santa hat on the "Y" and holly by the "L", Dec 1-31 in the visitor's
+   own time zone. Turns itself off on Jan 1; nothing to remove. Edit the dates or the two
+   SVGs here. Absolutely positioned, so no layout shift. Dec 7 2026. */
+(function () {
+  var d = new Date();
+  if (d.getMonth() !== 11) return;
+  var st = document.createElement('style');
+  st.textContent = '.site-logo.yrl-xmas{position:relative}' +
+    '.site-logo.yrl-xmas::before,.site-logo.yrl-xmas::after{content:"";position:absolute;pointer-events:none;background:no-repeat center/contain}.site-logo.yrl-xmas::before{width:22px;height:19px;left:9px;top:-15px;transform:rotate(-14deg);background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 56%22%3E%3Cpath d=%22M9 42C11 24 23 9 40 7c9-1 16 4 19 12 1 3 0 6-2 8-2-5-6-8-11-7-5 2-6 9-3 15l3 7z%22 fill=%22%23d23a2a%22/%3E%3Cpath d=%22M40 7c9-1 16 4 19 12 1 3 0 6-2 8-2-5-6-8-11-7-5 2-6 9-3 15l3 7h-7c-4-9-5-20 1-35z%22 fill=%22%23a82a1e%22 opacity=%22.55%22/%3E%3Crect x=%224%22 y=%2238%22 width=%2250%22 height=%2213%22 rx=%226.5%22 fill=%22%23fff%22 stroke=%22%23d9d9d9%22 stroke-width=%221.5%22/%3E%3Ccircle cx=%2257%22 cy=%2227%22 r=%226.5%22 fill=%22%23fff%22 stroke=%22%23d9d9d9%22 stroke-width=%221.5%22/%3E%3C/svg%3E")}.site-logo.yrl-xmas::after{width:20px;height:13px;left:68px;top:-3px;transform:rotate(8deg);background-image:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 48 32%22%3E%3Cpath d=%22M23 17c-3-6-9-9-16-8 1 2 0 4-2 5 2 1 2 3 0 5 2 1 3 3 2 5 7 1 13-1 16-7z%22 fill=%22%232e7d32%22/%3E%3Cpath d=%22M23 17c-5-1-10-3-15-5%22 stroke=%22%231b5e20%22 stroke-width=%221.2%22 fill=%22none%22/%3E%3Cpath d=%22M25 17c3-6 9-9 16-8-1 2 0 4 2 5-2 1-2 3 0 5-2 1-3 3-2 5-7 1-13-1-16-7z%22 fill=%22%23388e3c%22/%3E%3Cpath d=%22M25 17c5-1 10-3 15-5%22 stroke=%22%231b5e20%22 stroke-width=%221.2%22 fill=%22none%22/%3E%3Ccircle cx=%2221.5%22 cy=%2214.5%22 r=%224%22 fill=%22%23c62828%22/%3E%3Ccircle cx=%2227%22 cy=%2213.5%22 r=%224%22 fill=%22%23d32f2f%22/%3E%3Ccircle cx=%2224.5%22 cy=%2219%22 r=%224%22 fill=%22%23b71c1c%22/%3E%3Ccircle cx=%2220.3%22 cy=%2213.2%22 r=%221.1%22 fill=%22%23fff%22 opacity=%22.7%22/%3E%3Ccircle cx=%2225.8%22 cy=%2212.2%22 r=%221.1%22 fill=%22%23fff%22 opacity=%22.7%22/%3E%3Ccircle cx=%2223.3%22 cy=%2217.7%22 r=%221.1%22 fill=%22%23fff%22 opacity=%22.7%22/%3E%3C/svg%3E")}';
+  document.head.appendChild(st);
+  var logos = document.querySelectorAll('.site-logo');
+  for (var i = 0; i < logos.length; i++) logos[i].classList.add('yrl-xmas');
+})();
