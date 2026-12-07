@@ -1,0 +1,48 @@
+name: New-year title bump
+
+# Jan 1: bumps the year in evergreen /best/ titles ("Best Neighborhoods in Carmel, Indiana (2026)")
+# and the footer copyright. Pages whose year sits next to facts (Tier B) are only listed in the
+# run log for a person to fact-check. See bump_title_year.py.
+
+on:
+  schedule:
+    - cron: "0 6 1 1 *"   # Jan 1, 06:00 UTC = just after midnight US Central
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: year-bump
+  cancel-in-progress: false
+
+jobs:
+  bump:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Bump evergreen titles + footer copyright
+        run: |
+          python3 bump_title_year.py
+          python3 inject_seo_overrides.py
+          python3 refresh_sitemap_lastmod.py
+
+      - name: Commit & push if anything changed
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name  "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -m "New-year bump: evergreen /best/ titles + footer copyright"
+            git pull --rebase
+            git push
+            sleep 120
+            python3 indexnow_ping.py --changed HEAD~1 HEAD || true
+          else
+            echo "Nothing to bump."
+          fi

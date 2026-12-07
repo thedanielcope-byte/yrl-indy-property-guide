@@ -236,7 +236,11 @@
       },
       {
         "label": "How to file",
-        "value": "File with the county auditor where the home is located (online or paper); often submitted by the title company at closing — always confirm it went through, and file by the state's cutoff"
+        "value": "File with the county auditor where the home is located (online or paper); often submitted by the title company at closing — always confirm it went through"
+      },
+      {
+        "label": "Deadline",
+        "value": "Filed or postmarked by January 15 of the year the taxes are due, so file as soon as you move in. See <a href=\"/blog/how-to-file-homestead-deduction-indiana-by-county/\">how to file in your county</a>"
       },
       {
         "label": "Deduction amounts",

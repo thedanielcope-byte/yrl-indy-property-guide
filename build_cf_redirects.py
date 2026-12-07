@@ -8,14 +8,14 @@ may not renew its cert behind the proxy), import this CSV as a Bulk Redirect Lis
 Bulk Redirect Rule. The stubs stay in the repo as a fallback.
 
 LIVE since Nov 20 2026: zone proxied (SSL Full, automatic mode off, email obfuscation off), account
-Bulk Redirect list `yrl_legacy_redirects` (133 rows) + rule "yourrealtylink legacy 301s". When you add a
+Bulk Redirect list `yrl_legacy_redirects` (138 rows as of Dec 7 2026) + rule "yourrealtylink legacy 301s". When you add a
 stub, re-run this script and add the new rows to that list in the dashboard (Bulk Redirects > list >
 Add items); importing the whole CSV again would collide with the existing rows.
 
 CSV columns (Cloudflare format): source,target,status,preserve_query_string,include_subdomains,
 subpath_matching,preserve_path_suffix. Each stub gets a with- and without-trailing-slash row;
 /blog/archives/, /blog/category/ and /listing/ are subpath catch-alls; /market-trends/ is skipped
-(its ?city= router needs the page); www -> apex is handled at the edge.
+(its ?city= router needs the page); EXTRA holds non-directory legacy URLs; www -> apex is handled at the edge.
 Re-run after adding stubs: python3 build_cf_redirects.py
 """
 import re, glob, urllib.parse
@@ -23,6 +23,8 @@ import re, glob, urllib.parse
 H = "yourrealtylink.com"
 PARENTS = {"/blog/archives/": "/blog/", "/blog/category/": "/blog/", "/listing/": "/search/"}
 SKIP = {"/market-trends/"}
+# Legacy URLs that can't be stub pages (not a directory path)
+EXTRA = {"/agent-profile.php": "/agents/"}
 rows, seen = [], set()
 
 def add(src, tgt, sub=False):
@@ -41,6 +43,8 @@ for f in sorted(glob.glob("**/index.html", recursive=True)):
     if path in SKIP or any(path.startswith(p) for p in PARENTS): continue
     enc = urllib.parse.quote(path, safe="/+")
     add(enc, tgt); add(enc.rstrip("/"), tgt)
+for p, t in EXTRA.items():
+    add(p, t)
 rows.append(f"www.{H}/,https://{H}/,301,true,false,true,true")
 open("cloudflare-redirects.csv", "w").write("\n".join(rows) + "\n")
 print(f"cloudflare-redirects.csv — {len(rows)} rows")

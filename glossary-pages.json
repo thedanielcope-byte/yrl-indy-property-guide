@@ -9335,8 +9335,8 @@
   "slug": "listing-agent",
   "term": "Listing agent",
   "h1": "What Is a Listing Agent?",
-  "title": "What Is a Listing Agent? | Your Realty Link",
-  "meta": "A listing agent represents the seller, handling pricing, marketing, and negotiation for a sale. Learn what they do and how they differ from a buyer's agent.",
+  "title": "Listing Agent: What They Do and How to Find a Home's Agent",
+  "meta": "A listing agent represents the seller. What they do, how they differ from a buyer's agent, and how to find out who the listing agent is on any home for sale.",
   "hero_sub": "The agent whose job is getting your home sold, for the right price, with the fewest headaches.",
   "definition": "A listing agent, also called a seller's agent, represents the seller's interests, handling pricing strategy, marketing, showings, and negotiation through closing.",
   "qa_lead": "A listing agent's duty of loyalty runs to the seller, formalized through a <a href=\"/glossary/listing-agreement/\">listing agreement</a> that sets the price strategy, marketing plan, and commission before the home ever hits the MLS.",
@@ -9372,6 +9372,17 @@
      "A <a href=\"/glossary/buyer-s-agent/\">buyer's agent</a> and a listing agent sit on opposite sides of the same transaction, each with a duty of loyalty to a different client. If a buyer doesn't have their own agent, the listing agent still cannot advocate for that buyer the way their own agent would.",
      "When one agent or brokerage ends up representing both sides, that becomes <a href=\"/glossary/dual-agency/\">dual agency</a> and requires written consent from everyone involved."
     ]
+   ],
+   [
+    "How to Find a Home's Listing Agent",
+    [
+     "Every home listed in the MLS has a listing agent, and finding out who it is usually takes a minute:",
+     "<strong>Check the listing.</strong> Home search sites show the listing brokerage, and usually the agent, on each home, often under &ldquo;Listed by&rdquo; or &ldquo;Listing courtesy of.&rdquo;",
+     "<strong>Look at the yard sign.</strong> The sign out front names the brokerage and often the agent, with a phone number.",
+     "<strong>Call the brokerage.</strong> If only the company is shown, the office can put you in touch with the agent on that listing.",
+     "<strong>Ask your own agent.</strong> Any MIBOR agent can look up the listing agent in the MLS, including for homes that recently sold or came off the market.",
+     "Keep in mind that the listing agent works for the seller, so what you share may be passed along to them. That's why many buyers have their own <a href=\"/glossary/buyer-s-agent/\">buyer's agent</a> make the call."
+    ]
    ]
   ],
   "faqs": [
@@ -9390,6 +9401,10 @@
    [
     "Do I need a listing agent to sell my home in Indiana?",
     "No, but a listing agent brings pricing expertise, marketing reach, and negotiation experience that most owners selling on their own do not have access to."
+   ],
+   [
+    "How do I find out who the listing agent is on a house?",
+    "Check the home's listing, which shows the listing brokerage and usually the agent, look at the yard sign, or call the brokerage named on the listing. Your own agent can also look it up in the MLS, including for homes that recently sold."
    ]
   ],
   "related": [
@@ -10081,8 +10096,8 @@
   "slug": "warranty-deed",
   "term": "Warranty deed",
   "h1": "What Is a Warranty Deed?",
-  "title": "What Is a Warranty Deed? | Your Realty Link",
-  "meta": "A warranty deed is the seller's legal guarantee that the title is clear, and a promise to defend it. See why it's standard in most Central Indiana home sales.",
+  "title": "What Is a Warranty Deed in Indiana? | Your Realty Link",
+  "meta": "A warranty deed is the seller's legal guarantee that the title is clear, and a promise to defend it. Why it's the standard deed in most Indiana home sales.",
   "hero_sub": "The seller's formal promise that the title is clear, and that they'll stand behind it.",
   "definition": "A warranty deed is a deed in which the seller guarantees they hold clear title to the property and promises to defend that title against claims from others.",
   "qa_lead": "A warranty deed gives the buyer the strongest form of protection at closing, because the seller is legally promising the title is clear and backing that promise up. It's the standard deed type in most Indiana residential sales, unlike a <a href=\"/glossary/quitclaim-deed/\">quitclaim deed</a>, which offers no such guarantee.",

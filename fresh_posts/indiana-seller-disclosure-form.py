@@ -2,6 +2,7 @@
 # Statute text: Indiana Code 32-21-5 (sections 1, 4, 7, 8.5, 9, 10, 11, 12, 13) and 32-21-6 (3, 5, 6),
 # read via FindLaw ("current as of January 1, 2026"), cross-checked with the 2016 official text and
 # the instructions printed on State Form 46234 (R8 / 7-25). Form update: Indiana Real Estate
+# Dec 2026: forms.in.gov now serves R10 (9-26) at Download.aspx?id=16805.
 # Commission LSA Document #25-627 (R9 / 2-26, final rule adopted 03-11-2026; effective date not
 # stated, so the post only says "adopted in March 2026"). Lead paint: EPA real estate disclosure
 # page (Section 1018 of Title X). Meth list: Indiana State Police clan lab address page. Sales
@@ -33,7 +34,7 @@ POST = dict(
           "reporting what you actually know about the home&rsquo;s condition. Selling as-is doesn&rsquo;t change that."),
  qa_facts=[
   ("Applies to", "Homes with 1&ndash;4 units (IC 32-21-5-1)"),
-  ("The form", "State Form 46234 (new R9 edition adopted March 2026)"),
+  ("The form", "State Form 46234, free from the state: <a href="https://forms.in.gov/Download.aspx?id=16805" target="_blank" rel="noopener">download the current edition</a> (R10, 9-26)"),
   ("When it&rsquo;s due", "Before an offer is accepted (IC 32-21-5-10)"),
   ("Standard", "The seller&rsquo;s actual knowledge; not a warranty"),
   ("Late defect disclosure", "Buyer can cancel within 2 business days (IC 32-21-5-13)"),
@@ -70,7 +71,7 @@ POST = dict(
  <li>Known contamination from manufacturing a controlled substance that hasn&rsquo;t been certified as decontaminated, and known meth manufacturing or meth-waste dumping in a home on the property</li>
  </ul>
  <p>The form also asks whether an airport is within a distance the commission sets, whether the property is near a military installation, whether it&rsquo;s inside a FEMA-mapped flood plain (if you personally know it is), whether it&rsquo;s in a locally designated historic district, and whether there&rsquo;s a conservation easement. It opens with condition checklists for appliances, the electrical system and water and sewer, with room to explain any problem you mark.</p>
- <p>The form uses Indiana&rsquo;s legal definition of a <strong>defect</strong>: a condition that would significantly hurt the property&rsquo;s value, significantly impair the health or safety of future occupants, or significantly shorten the home&rsquo;s expected life if it isn&rsquo;t repaired, removed or replaced (IC 32-21-5-4). It&rsquo;s State Form 46234, and the Indiana Real Estate Commission adopted an updated edition (R9) in March 2026, so fill out the version your broker provides rather than an old copy from a previous sale.</p>
+ <p>The form uses Indiana&rsquo;s legal definition of a <strong>defect</strong>: a condition that would significantly hurt the property&rsquo;s value, significantly impair the health or safety of future occupants, or significantly shorten the home&rsquo;s expected life if it isn&rsquo;t repaired, removed or replaced (IC 32-21-5-4). It&rsquo;s State Form 46234, and the Indiana Real Estate Commission adopted an updated edition (R9) in March 2026, and the state&rsquo;s forms site now carries a newer R10 edition dated 9-26. Use the version your broker provides, or <a href="https://forms.in.gov/Download.aspx?id=16805" target="_blank" rel="noopener">download the current form from the State of Indiana</a>, rather than an old copy from a previous sale.</p>
  <p>Two things the form is <strong>not</strong>: it isn&rsquo;t a warranty, and it isn&rsquo;t a substitute for the buyer&rsquo;s own inspection (IC 32-21-5-9). The answers are the owner&rsquo;s representations, not the agent&rsquo;s (IC 32-21-5-7). More in our <a href="/glossary/sellers-disclosure/">seller&rsquo;s disclosure</a> glossary entry.</p>
 
  <h2 id="timing">When It&rsquo;s Due, and What Happens If Something Changes</h2>
@@ -126,6 +127,7 @@ POST = dict(
   ("IC 32-21-5-12, changes before closing", FL + "32-21-5-12.html"),
   ("IC 32-21-5-13, buyer's right to cancel", FL + "32-21-5-13.html"),
   ("IC 32-21-6-3 and 32-21-6-6, psychologically affected property", FL + "32-21-6-6.html"),
+  ("State of Indiana forms catalog, State Form 46234 (R10, 9-26)", "https://forms.in.gov/Download.aspx?id=16805"),
   ("Indiana Real Estate Commission, LSA Document #25-627 (State Form 46234, R9)", "https://www.in.gov/pla/rulesingov/lsa-document-25-627/"),
   ("EPA, lead-based paint real estate disclosure", "https://www.epa.gov/lead/real-estate-disclosure"),
   ("Indiana State Police, clandestine lab addresses", "https://www.in.gov/meth/clan-lab-addresses/"),

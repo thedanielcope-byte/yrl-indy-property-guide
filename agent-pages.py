@@ -12,6 +12,11 @@ import os, re, html, json
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 AGENTS = json.load(open(os.path.join(ROOT, "agents-roster.json"), encoding="utf-8"))
+# The hub roster still carries Janet's old "Broker – Owner" title; site-wide she is
+# "Principal Broker" (brand rule, Nov 2026). Normalize here so the daily sync can't bring it back.
+for _a in AGENTS:
+    if _a.get("name", "").startswith("Janet") and re.search(r"\bOwner\b", _a.get("title", "")):
+        _a["title"] = "Principal Broker"
 SEARCH_URL = "https://yourrealtylink.com/property-search"
 
 src = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
@@ -117,19 +122,59 @@ def card(a):
             f'<div class="ac-title">{esc(a["title"])}</div>'
             f'<span class="ac-cta">View Profile →</span></div></a>')
 
+# Specialty -> service page, for the "Specialties on our team" list on /agents/.
+SPEC_LINKS = {
+    "Seller Representation": "/services/sell-my-home/", "Buyer Representation": "/services/buyer-representation/",
+    "First-Time Buyers": "/services/first-time-home-buyers/", "New Construction": "/services/new-construction/",
+    "Downsizing & Senior": "/senior-living/", "Foreclosure & Short Sale": "/services/short-sale/",
+    "Luxury Homes": "/services/luxury-home-buyers/", "Investment Property": "/services/investment-property/",
+    "Relocation": "/services/relocation-buyers/", "Multi-Family": "/services/multi-family/",
+    "Divorce & Estate Sales": "/services/divorce-home-sale/",
+    "New Home Communities": "/new-construction-communities-indianapolis/",
+}
+
+def team_section(agents):
+    counts = {}
+    for a in agents:
+        for x in a.get("expertise") or []:
+            counts[x] = counts.get(x, 0) + 1
+    items = []
+    for name, n in sorted(counts.items(), key=lambda kv: (-kv[1], kv[0])):
+        label = f'<a href="{SPEC_LINKS[name]}">{esc(name)}</a>' if name in SPEC_LINKS else esc(name)
+        items.append(f'<li>{label} <span>{n} agent{"s" if n != 1 else ""}</span></li>')
+    specs = ("\n <h3>Specialties on Our Team</h3>\n <ul class=\"team-specs\">\n  " + "\n  ".join(items) + "\n </ul>") if items else ""
+    return (
+        ' <div class="team-intro">\n'
+        ' <h2>How to Choose a Your Realty Link Agent</h2>\n'
+        ' <p>Your Realty Link is a local brokerage based at 2302 E Southport Rd on the south side of Indianapolis, '
+        'led by Principal Broker Janet Giles-Schultz. Our team of MIBOR agents helps buyers and sellers across Central Indiana, '
+        'from Indianapolis neighborhoods to the suburbs and small towns around them.</p>\n'
+        " <p>Start with what you're doing and where. A first-time buyer in Greenwood, a family selling a longtime home in Carmel "
+        "and an investor buying a duplex each need different strengths, so every profile above lists that agent's specialties. "
+        "If you'd rather not choose, tell us what you need and we'll match you with the right agent.</p>"
+        + specs + "\n </div>\n"
+    )
+
+TEAM_CSS = (" .team-intro { margin-top:48px; max-width:860px; }"
+            " .team-specs { list-style:none; padding:0; margin:12px 0 0; display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:8px 24px; }"
+            " .team-specs li { display:flex; justify-content:space-between; gap:12px; border-bottom:1px solid #e6e6e6; padding:7px 0; }"
+            " .team-specs span { color:var(--gray); font-size:.9rem; white-space:nowrap; }")
+
 def hub_page(agents):
     cards = "\n ".join(card(a) for a in agents)
-    desc = "Meet the Your Realty Link team — experienced Central Indiana agents led by Principal Broker Janet Giles-Schultz. Find your agent and start your home search."
+    desc = (f"Meet the {len(agents)} agents of Your Realty Link, a Central Indiana brokerage led by Principal Broker "
+            "Janet Giles-Schultz. Find an agent by specialty and get started.")
+    team = team_section(agents)
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>Our Agents | Your Realty Link</title>
+ <title>Indianapolis Real Estate Agents | Your Realty Link</title>
  <meta name="description" content="{esc(desc)}">
  <meta name="robots" content="index, follow">
  <link rel="canonical" href="https://yourrealtylink.com/agents/">
- <meta property="og:title" content="Our Agents | Your Realty Link">
+ <meta property="og:title" content="Indianapolis Real Estate Agents | Your Realty Link">
  <meta property="og:description" content="{esc(desc)}">
  <meta property="og:url" content="https://yourrealtylink.com/agents/">
  <meta property="og:type" content="website">
@@ -146,7 +191,7 @@ def hub_page(agents):
  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
  <link rel="preload" href="/assets/fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin>
  <link rel="stylesheet" href="/assets/css/style.css?v={CSSHASH}">
- <style>{GRID_CSS}</style>
+ <style>{GRID_CSS}{TEAM_CSS}</style>
 </head>
 <body>
 {CANON_HDR}
@@ -171,7 +216,7 @@ def hub_page(agents):
  <div class="agent-grid">
  {cards}
  </div>
- <div class="cta-block" style="margin-top:40px;">
+{team} <div class="cta-block" style="margin-top:40px;">
  <h2>Not sure who to reach out to?</h2>
  <p>Tell us what you're looking for and we'll connect you with the right Your Realty Link agent for your goals and your part of Central Indiana.</p>
  <div class="cta-buttons">
