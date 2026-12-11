@@ -146,7 +146,7 @@
         'cf-turnstile-response': tsToken || ''
       })
     }).then(function (r) {
-      if (r.ok && window.gtag) gtag('event', 'generate_lead', { form_type: 'valuation', page_path: location.pathname });
+      if (r.ok && window.gtag) gtag('event', 'generate_lead', { form_type: 'valuation', lead_track: 'buyer_seller', interest: 'Home Valuation', page_path: location.pathname });
     }).catch(function () {});
 
     // Send to valuation API

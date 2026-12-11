@@ -221,17 +221,30 @@
   }
 })();
 
-/* GA4 contact-intent events (marked as key events in GA): phone taps, email clicks,
-   and clicks through to booking (/schedule/ or cal.com). */
+/* GA4 contact-intent events: phone taps, email clicks, clicks through to booking
+   (/schedule/ or cal.com), plus search_click for searches sent to /search/ (search-box
+   submits and "Search homes" links). Each carries lead_track: 'recruiting' on the
+   agent-recruiting pages, else 'buyer_seller'. Keep RECRUIT_PATHS in step with lead-form.js. */
 (function () {
+  var RECRUIT_PATHS = /^\/(services\/(join-yrl|brokerage-comparison|experienced-agents|part-time-agents|agent-training|commission-structure|referral-program)|blog\/(why-real-estate-agents-switch-brokerages-indianapolis|why-join-a-real-estate-team-instead-of-going-independent|yrl-agent-commission-structure-what-you-need-to-know))\//;
+  var track = RECRUIT_PATHS.test(location.pathname) ? 'recruiting' : 'buyer_seller';
   document.addEventListener('click', function (e) {
     var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
     if (!a || !window.gtag) return;
     var h = a.getAttribute('href') || '';
-    var p = { link_url: h, page_path: location.pathname };
+    var p = { link_url: h, page_path: location.pathname, lead_track: track };
     if (/^tel:/i.test(h)) gtag('event', 'phone_click', p);
     else if (/^mailto:/i.test(h)) gtag('event', 'email_click', p);
     else if (/(^|\/)schedule\/?(\?|#|$)|cal\.com\//i.test(h)) gtag('event', 'booking_click', p);
+    else if (/^(https:\/\/yourrealtylink\.com)?\/search\/?(\?|#|$)/i.test(h) && location.pathname !== '/search/')
+      gtag('event', 'search_click', { link_url: h, search_location: location.pathname, lead_track: track });
+  }, true);
+  // Search boxes (home hero, header, MIBOR page) navigate to /search/?q=… from their own
+  // submit handler; this capture listener runs first, so the event goes out before the page changes.
+  document.addEventListener('submit', function (e) {
+    var f = e.target;
+    if (!f || !window.gtag || !f.matches || !f.matches('form[role="search"], form.hero-search-bar')) return;
+    gtag('event', 'search_click', { search_location: location.pathname, lead_track: track, transport_type: 'beacon' });
   }, true);
 })();
 

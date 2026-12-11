@@ -44,6 +44,42 @@
     } catch (e) { return null; }
   }
 
+  // ── Lead type: form_type + lead_track (Dec 2026) ─────────────────────────
+  // form_type: a template may set data-form-type="…" on the <form>; otherwise it is worked
+  // out from the page path and the form's interest_type, so every existing form is covered.
+  // lead_track: 'recruiting' for licensed-agent (join / switch brokerage) enquiries, else
+  // 'buyer_seller'. Both go to GA4 with generate_lead and to the CRM as tags (capture-lead
+  // stores tags but ignores unknown fields; none of these tags is 'valuation-lead', which
+  // starts the YRL valuation follow-up). Keep RECRUIT_PATHS in step with site-enhancements.js.
+  var RECRUIT_PATHS = /^\/(services\/(join-yrl|brokerage-comparison|experienced-agents|part-time-agents|agent-training|commission-structure|referral-program)|blog\/(why-real-estate-agents-switch-brokerages-indianapolis|why-join-a-real-estate-team-instead-of-going-independent|yrl-agent-commission-structure-what-you-need-to-know))\//;
+  var RECRUIT_INTEREST = /^(join\b|agent recruiting|agent training|commission structure|referral program)/i;
+  var FORM_TYPES = /^(contact|valuation|seller|buyer|relocation|glossary|agent_profile|recruiting|community|city|other)$/;
+  var SELLER_PATH = /sell|seller|listing|valuation|home-worth|as-is|staging|pricing|fsbo|for-sale-by-owner|expired|probate|inherited|divorce|home-sale|short-sale|estate-sale|relocation-sale|foreclosure|behind-on-payments|net-sheet|downsiz|cash-buyers/;
+  var RELOC_PATH = /relocat|moving-to|moving-from|move-to-|moving-forward/;
+  var BUYER_PATH = /buy|first-time|mortgage|loan|down-payment|pre-approval|new-construction|new-home|open-house|homes-for-sale|luxury/;
+
+  function isRecruiting(interest) {
+    return RECRUIT_PATHS.test(location.pathname) || RECRUIT_INTEREST.test(interest || '');
+  }
+  function formTypeOf(form, interest) {
+    var t = (form.getAttribute('data-form-type') || '').trim().toLowerCase();
+    if (FORM_TYPES.test(t)) return t;
+    var p = location.pathname;
+    if (RECRUIT_PATHS.test(p)) return 'recruiting';
+    if (form.classList.contains('agent-work-form') || /^\/agents\/[^/]+\//.test(p)) return 'agent_profile';
+    if (p === '/contact/') return 'contact';   // a "Join YRL" pick here is lead_track=recruiting
+    if (RECRUIT_INTEREST.test(interest || '')) return 'recruiting';
+    if (/^\/glossary\//.test(p)) return 'glossary';
+    if (/^\/(communities|neighborhoods)\//.test(p)) return 'community';
+    if (/^\/(cities|counties|compare|best)\//.test(p)) return 'city';
+    if (/valuation|home-worth|home-value/.test(p)) return 'valuation';
+    if (SELLER_PATH.test(p)) return 'seller';
+    if (RELOC_PATH.test(p)) return 'relocation';
+    if (BUYER_PATH.test(p)) return 'buyer';
+    if (/^sell/i.test(interest || '') || interest === 'Seller') return 'seller';
+    return 'other';
+  }
+
   // ── Load the Turnstile API (once) + render a widget in each lead form ──
   // Requested when a visitor starts on a lead form, or 2.5s after the page loads,
   // whichever comes first, so it doesn't compete with the first paint on mobile.
@@ -182,6 +218,12 @@
     data.source = data.source || (attr && attr.source) || 'yourrealtylink.com';
     data.tags = data.tags || 'real-estate-lead';
     if (attr && attr.campaign) data.tags += ',utm:' + attr.campaign;
+    var formType = formTypeOf(form, data.interest_type);
+    var leadTrack = (formType === 'recruiting' || isRecruiting(data.interest_type)) ? 'recruiting' : 'buyer_seller';
+    var interest = leadTrack === 'recruiting' ? 'join_yrl' : (data.interest_type || '');
+    data.form_type = formType;
+    data.lead_track = leadTrack;
+    data.tags += ',form-' + formType + (leadTrack === 'recruiting' ? ',recruiting' : '');
 
     fetch(WEBHOOK_URL, {
       method: 'POST',
@@ -190,7 +232,7 @@
     })
       .then(function (res) {
         if (!res.ok) throw new Error(res.status);
-        if (window.gtag) gtag('event', 'generate_lead', { form_type: 'contact', interest: data.interest_type || '', page_path: location.pathname });
+        if (window.gtag) gtag('event', 'generate_lead', { form_type: formType, lead_track: leadTrack, interest: interest, page_path: location.pathname });
         form.innerHTML = successHTML();
       })
       .catch(function () {
