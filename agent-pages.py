@@ -245,7 +245,7 @@ def agent_page(a):
         "name": a["name"], "jobTitle": a["title"], "image": a["photo"],
         "telephone": a["phone"], "email": a["email"],
         "url": f"https://yourrealtylink.com/agents/{a['slug']}/",
-        "worksFor": {"@type": "RealEstateAgent", "name": "Your Realty Link", "url": "https://yourrealtylink.com"},
+        "worksFor": {"@type": "RealEstateAgent", "@id": "https://yourrealtylink.com/#business", "name": "Your Realty Link", "url": "https://yourrealtylink.com"},
         "areaServed": "Central Indiana",
     }
     return f"""<!DOCTYPE html>
@@ -443,7 +443,7 @@ def premium_agent_page(a):
     desc = f'{a["name"]}, {a["title"]} at Your Realty Link. Search Central Indiana homes, explore {first}’s expertise, and get in touch to buy, sell, or invest.'
     if len(desc) > 155:   # long titles: drop the search clause so Google doesn't truncate
         desc = f'{a["name"]}, {a["title"]} at Your Realty Link. Explore {first}’s expertise and get in touch to buy, sell, or invest.'
-    schema = {"@context":"https://schema.org","@type":"RealEstateAgent","name":a["name"],"jobTitle":a["title"],"image":a["photo"],"telephone":a["phone"],"email":a["email"],"url":f"https://yourrealtylink.com/agents/{a['slug']}/","worksFor":{"@type":"RealEstateAgent","name":"Your Realty Link","url":"https://yourrealtylink.com"},"areaServed":"Central Indiana"}
+    schema = {"@context":"https://schema.org","@type":"RealEstateAgent","name":a["name"],"jobTitle":a["title"],"image":a["photo"],"telephone":a["phone"],"email":a["email"],"url":f"https://yourrealtylink.com/agents/{a['slug']}/","worksFor":{"@type":"RealEstateAgent","@id":"https://yourrealtylink.com/#business","name":"Your Realty Link","url":"https://yourrealtylink.com"},"areaServed":"Central Indiana"}
 
     # ── Credentials / quick-facts strip ──
     years = str(a.get("years") or "").strip()

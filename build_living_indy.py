@@ -164,7 +164,7 @@ def main():
         {"@type": "Article", "headline": HEADLINE, "description": DESC,
          "author": {"@type": "Person", "name": "Daniel Cope", "url": "https://yourrealtylink.com/agents/daniel-cope/", "jobTitle": "Real Estate Broker",
                     "worksFor": {"@type": "Organization", "name": "Your Realty Link"}},
-         "publisher": {"@type": "Organization", "name": "Your Realty Link", "logo": {"@type": "ImageObject", "url": "/assets/img/yrl-logo.png"}},
+         "publisher": {"@type": "Organization", "@id": "https://yourrealtylink.com/#business", "name": "Your Realty Link", "logo": {"@type": "ImageObject", "url": "https://yourrealtylink.com/assets/img/yrl-logo.png"}},
          "image": OG, "datePublished": DATE, "dateModified": DATE, "mainEntityOfPage": URL,
          "about": {"@type": "City", "name": "Indianapolis", "containedInPlace": {"@type": "State", "name": "Indiana"}}},
         {"@type": "WebPage", "url": URL, "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".qa-lead", ".qa-facts"]}},

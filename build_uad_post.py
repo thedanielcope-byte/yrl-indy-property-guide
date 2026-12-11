@@ -91,7 +91,7 @@ def main():
         {"@type": "Article", "headline": HEADLINE, "description": DESC,
          "author": {"@type": "Person", "name": "Janet Giles-Schultz", "url": "https://yourrealtylink.com/agents/janet-giles/", "jobTitle": "Principal Broker",
                     "worksFor": {"@type": "Organization", "name": "Your Realty Link"}},
-         "publisher": {"@type": "Organization", "name": "Your Realty Link", "logo": {"@type": "ImageObject", "url": "/assets/img/yrl-logo.png"}},
+         "publisher": {"@type": "Organization", "@id": "https://yourrealtylink.com/#business", "name": "Your Realty Link", "logo": {"@type": "ImageObject", "url": "https://yourrealtylink.com/assets/img/yrl-logo.png"}},
          "image": OG, "datePublished": "2026-10-19", "dateModified": "2026-10-19", "mainEntityOfPage": URL},
         {"@type": ["LocalBusiness", "RealEstateAgent"], "name": "Your Realty Link", "url": "https://yourrealtylink.com", "telephone": "317-997-7404",
          "address": {"@type": "PostalAddress", "streetAddress": "2302 E Southport Rd", "addressLocality": "Indianapolis", "addressRegion": "IN", "postalCode": "46227"}},

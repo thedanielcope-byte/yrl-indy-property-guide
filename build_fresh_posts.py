@@ -90,7 +90,7 @@ def page(P):
     art = {"@type": "Article", "headline": P["headline"], "description": P["desc"],
            "author": {"@type": "Person", "name": "Daniel Cope", "url": "https://yourrealtylink.com/agents/daniel-cope/", "jobTitle": "Real Estate Broker",
                       "worksFor": {"@type": "Organization", "name": "Your Realty Link"}},
-           "publisher": {"@type": "Organization", "name": "Your Realty Link", "logo": {"@type": "ImageObject", "url": "/assets/img/yrl-logo.png"}},
+           "publisher": {"@type": "Organization", "@id": "https://yourrealtylink.com/#business", "name": "Your Realty Link", "logo": {"@type": "ImageObject", "url": "https://yourrealtylink.com/assets/img/yrl-logo.png"}},
            "image": og, "datePublished": P["date"], "dateModified": P.get("modified", P["date"]), "mainEntityOfPage": url,
            "about": P.get("about") or {"@type": "City", "name": "Indianapolis", "containedInPlace": {"@type": "State", "name": "Indiana"}}}
     graph = {"@context": "https://schema.org", "@graph": [art,

@@ -126,7 +126,7 @@ def article_schema(p, url, date_pub):
             f' "headline": {jstr(p["title"])},\n'
             f' "description": {jstr(p.get("excerpt",""))},\n'
             f' "author": {{ "@type": "Organization", "name": {jstr(p.get("author") or "Your Realty Link")} }},\n'
-            ' "publisher": { "@type": "Organization", "name": "Your Realty Link", "logo": { "@type": "ImageObject", "url": "/assets/img/yrl-logo.png" } },\n'
+            ' "publisher": { "@type": "Organization", "@id": "https://yourrealtylink.com/#business", "name": "Your Realty Link", "logo": { "@type": "ImageObject", "url": "https://yourrealtylink.com/assets/img/yrl-logo.png" } },\n'
             f' "datePublished": "{date_pub}",\n "dateModified": "{date_pub}",\n'
             f' "mainEntityOfPage": "{url}"\n}}\n</script>')
 

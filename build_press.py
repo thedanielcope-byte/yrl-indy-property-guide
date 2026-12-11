@@ -113,7 +113,7 @@ def release_page(r):
         "url": canon, "mainEntityOfPage": {"@type": "WebPage", "@id": canon},
         "image": f"{SITE}/assets/img/og-home.jpg",
         "author": {"@type": "Organization", "name": "Your Realty Link", "url": SITE},
-        "publisher": {"@type": "Organization", "name": "Your Realty Link",
+        "publisher": {"@type": "Organization", "@id": "https://yourrealtylink.com/#business", "name": "Your Realty Link",
                       "logo": {"@type": "ImageObject", "url": f"{SITE}/assets/img/yrl-logo.png"}},
     }
     tel = re.sub(r"\D", "", CONTACT["phone"])
@@ -163,7 +163,7 @@ def hub_page(releases):
     schema = {
         "@context": "https://schema.org", "@type": "CollectionPage",
         "name": "Press & News — Your Realty Link", "description": desc, "url": canon,
-        "publisher": {"@type": "Organization", "name": "Your Realty Link", "url": SITE},
+        "publisher": {"@type": "Organization", "@id": "https://yourrealtylink.com/#business", "name": "Your Realty Link", "url": SITE},
         "mainEntity": {"@type": "ItemList", "itemListElement": items},
     }
     body = f"""{CANON_HDR}
