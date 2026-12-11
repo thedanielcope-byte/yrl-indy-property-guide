@@ -248,6 +248,25 @@
   }, true);
 })();
 
+/* Safety net for lead forms. A page with <form class="ipg-lead-form"> needs lead-form.js:
+   without it the browser does a plain GET, so no lead is saved and the visitor's contact details
+   end up in the URL. inject_lead_form_js.py adds the script to pages (in the inject chain); this
+   loads it if a page still slipped through, and holds any submit until it has loaded. Dec 11 2026. */
+(function () {
+  if (document.querySelector('script[src*="/assets/js/lead-form.js"]')) return;
+  var forms = document.querySelectorAll('form.ipg-lead-form');
+  for (var i = 0; i < forms.length; i++) {
+    if (forms[i].classList.contains('ipg-valuation-form')) continue;
+    document.addEventListener('submit', function (e) {
+      if (e.target.classList && e.target.classList.contains('ipg-lead-form')) e.preventDefault();
+    }, true);
+    var s = document.createElement('script');
+    s.src = '/assets/js/lead-form.js'; s.defer = true;
+    document.body.appendChild(s);
+    return;
+  }
+})();
+
 /* Christmas logo: a Santa hat on the "Y" and holly by the "L", Dec 1-31 in the visitor's
    own time zone. Turns itself off on Jan 1; nothing to remove. Edit the dates or the two
    SVGs here. Absolutely positioned, so no layout shift. Dec 7 2026. */

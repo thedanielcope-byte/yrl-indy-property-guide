@@ -74,6 +74,7 @@
     if (/^\/(cities|counties|compare|best)\//.test(p)) return 'city';
     if (/valuation|home-worth|home-value/.test(p)) return 'valuation';
     if (SELLER_PATH.test(p)) return 'seller';
+    if (/^\/schools\//.test(p)) return 'buyer';   // district pages: buyers choosing a school area
     if (RELOC_PATH.test(p)) return 'relocation';
     if (BUYER_PATH.test(p)) return 'buyer';
     if (/^sell/i.test(interest || '') || interest === 'Seller') return 'seller';
