@@ -3,12 +3,14 @@
 but get few clicks (from Search Console, Nov and Dec 2026). Applied to the finished HTML after the
 generators run, so a rebuild can't undo them: title, og:title, twitter:title, description,
 og:description, twitter:description. Idempotent. Runs in the GitHub Actions after
-inject_gtag.py. Also adds a "Search MIBOR listings" call to action on the MIBOR glossary
-page (people search "mibor", "mibor listings", "mibor property search").
+inject_gtag.py. Also turns the MIBOR glossary page into the MIBOR listings page (people
+search "mibor listings", "mibor property search", "mibor homes for sale"): new H1, a search
+box + "Search all MIBOR listings" button under it, a "How to search MIBOR listings" section
+and one FAQ carried over from the retired MIBOR blog post (Dec 2026 brief S-3).
 
 Descriptions lead with the answer and only say what the page itself says.
 """
-import glob, html, re
+import glob, html, json, re
 
 SUFFIX = " | Your Realty Link"
 LIMIT = 60   # longer titles get cut off in Google results
@@ -99,8 +101,80 @@ OVERRIDES = {
   "A listing agent represents the seller. What they do, how they differ from a buyer's agent, and how to find out who the listing agent is on any home for sale."),
 }
 
-MIBOR_CTA = ('<!-- MIBOR-CTA -->\n <div class="info-box"><strong>Search MIBOR listings:</strong> browse every active MIBOR MLS listing '
-             'in Indianapolis and Central Indiana, updated daily, on our <a href="/search/">home search</a>.</div>\n<!-- /MIBOR-CTA -->\n')
+MIBOR_H1 = "MIBOR Listings and What MIBOR Is"
+MIBOR_POST = "/blog/mibor-listings-how-to-search-central-indiana-homes/"   # retired Dec 2026, stub -> here
+
+# Under the H1: the line, a search box (same behavior as the home hero: /search/?q=...) and the
+# primary button. form.hero-search-bar + links to /search/ are tracked as search_click by
+# site-enhancements.js. Styles are inline so style.css (and every page's ?v=) stays untouched.
+MIBOR_SEARCH = """<!-- MIBOR-SEARCH -->
+ <p class="hero-sub">Search every active MIBOR MLS listing in Central Indiana, updated daily.</p>
+ <form class="hero-search-bar mibor-search" role="search" onsubmit="event.preventDefault(); var q=this.querySelector('input').value.trim(); window.location.href='/search/'+(q?'?q='+encodeURIComponent(q):'');">
+ <input type="text" placeholder="Address, city, ZIP or MLS #" aria-label="Search MIBOR listings by address, city, ZIP code or MLS number" autocomplete="off">
+ <button type="submit">Search</button>
+ </form>
+ <p class="mibor-search-cta"><a href="/search/" class="btn btn-primary">Search all MIBOR listings &rarr;</a></p>
+ <style>
+ .mibor-search{display:flex;width:100%;max-width:560px;margin:0 0 14px;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.2)}
+ .mibor-search:focus-within{outline:3px solid rgba(255,255,255,.6);outline-offset:2px}
+ .mibor-search input{flex:1;min-width:0;border:none;outline:none;padding:15px 18px;font-size:1rem;font-family:inherit;color:#1a1a1a;background:transparent}
+ .mibor-search button{border:none;background:var(--red);color:#fff;font-weight:700;font-size:1rem;font-family:inherit;padding:0 22px;cursor:pointer}
+ .mibor-search button:hover{background:var(--red-dark)}
+ .mibor-search-cta{margin:0 0 1.25rem}
+ </style>
+<!-- /MIBOR-SEARCH -->"""
+
+# Unique material from the retired post, before "Why It Matters to You".
+MIBOR_HOWTO = """<!-- MIBOR-HOWTO -->
+ <h2 id="how-to-search">How to Search MIBOR Listings</h2>
+ <p>Our <a href="/search/">MIBOR listing search</a> covers active listings in the MIBOR Broker Listing Cooperative&reg; (BLC&reg;), the MLS MIBOR runs for Central Indiana, in a map or list view. Use the search box at the top of this page, or go straight to results with a link like <a href="/search/?q=Greenwood">yourrealtylink.com/search/?q=Greenwood</a>. The search understands:</p>
+ <ul>
+ <li><strong>An address.</strong> A house number and street name are enough. You can skip the direction (N, S, E, W) and the street type (Rd, Ave, Dr).</li>
+ <li><strong>A city or town</strong>, such as <a href="/search/?q=Fishers">Fishers</a> or <a href="/search/?q=Beech%20Grove">Beech Grove</a>.</li>
+ <li><strong>A ZIP code</strong>, such as <a href="/search/?q=46227">46227</a> on the south side.</li>
+ <li><strong>An MLS number.</strong> Type the eight-digit listing number, with or without &ldquo;MLS #,&rdquo; to jump straight to that home.</li>
+ </ul>
+ <p>You can combine them, such as a street name plus a city or ZIP. From the results you can narrow by price, bedrooms, bathrooms and property type. A free account on the search page lets you save homes and get email alerts for new listings, or our team can set up a search for you and send new matches.</p>
+ <h3>Why you can&rsquo;t log into the MLS yourself</h3>
+ <p>The BLC is a members-only system: MLS policy limits access to the people its rules authorize, generally brokers and the licensees who work for them. The public sees the same listings through <strong>IDX</strong> (Internet Data Exchange), the MLS policy that lets brokerages show each other&rsquo;s listings on their websites. IDX displays must refresh at least every 12 hours and name the listing brokerage, and a seller can choose to keep a listing off the internet. Our home search is an IDX feed of BLC listings, powered by Displet.</p>
+ <h3>MIBOR&rsquo;s own public search</h3>
+ <p>MIBOR&rsquo;s website also links to a free listing search at property.mibor.com. For open houses, our <a href="/services/open-houses/">open houses page</a> links to an upcoming open-house view of MIBOR&rsquo;s search. The listings come from the same BLC data either way; on a brokerage site, an agent can confirm a home&rsquo;s status in the MLS and book the showing.</p>
+ <p style="font-size:.85rem;color:var(--gray);">Sources: <a href="https://www.nar.realtor/about-nar/policies/internet-data-exchange-idx" target="_blank" rel="noopener">NAR, Internet Data Exchange (IDX) policy</a> &middot; <a href="https://www.mibor.com/buyers-sellers/" target="_blank" rel="noopener">MIBOR, Buyers &amp; Sellers</a> &middot; <a href="https://www.mibor.com/join-mibor/broker-listings-cooperative/" target="_blank" rel="noopener">MIBOR, Broker Listing Cooperative&reg;</a></p>
+<!-- /MIBOR-HOWTO -->
+"""
+
+MIBOR_FAQ_Q = "Can I search the MIBOR MLS myself?"
+MIBOR_FAQ_A = ("Not directly. Access to the MLS is limited to users its rules authorize, generally brokers and the "
+               "licensees who work for them. You can see the same listings through IDX searches on brokerage websites, "
+               "like our home search, or through MIBOR's own free public search at property.mibor.com.")
+
+
+def mibor_page(s):
+    """Idempotent: marker blocks are replaced in place; the H1, FAQ and link clean-up check first."""
+    s = re.sub(r"<!-- MIBOR-CTA -->.*?<!-- /MIBOR-CTA -->\n", "", s, flags=re.S)   # superseded by the hero search
+    hero = re.search(r'<section class="page-hero">.*?</section>', s, re.S)
+    h = hero.group(0)
+    h = re.sub(r"<h1>.*?</h1>", f"<h1>{MIBOR_H1}</h1>", h, count=1, flags=re.S)
+    if "<!-- MIBOR-SEARCH -->" in h:
+        h = re.sub(r"<!-- MIBOR-SEARCH -->.*?<!-- /MIBOR-SEARCH -->", lambda m: MIBOR_SEARCH, h, count=1, flags=re.S)
+    else:
+        h = re.sub(r'<p class="hero-sub">.*?</p>', lambda m: MIBOR_SEARCH, h, count=1, flags=re.S)
+    s = s[:hero.start()] + h + s[hero.end():]
+    if "<!-- MIBOR-HOWTO -->" in s:
+        s = re.sub(r"<!-- MIBOR-HOWTO -->.*?<!-- /MIBOR-HOWTO -->\n", lambda m: MIBOR_HOWTO, s, count=1, flags=re.S)
+    else:
+        s = s.replace(" <h2>Why It Matters to You</h2>", MIBOR_HOWTO + " <h2>Why It Matters to You</h2>", 1)
+    # the retired post's "link_from" note
+    s = re.sub(r'\s*<p><strong>Want to search MIBOR listings yourself\?</strong>.*?</p>\n', "\n", s, count=1, flags=re.S)
+    if MIBOR_FAQ_Q not in s:
+        item = (f'  <details class="faq-item">\n <summary>{html.escape(MIBOR_FAQ_Q, quote=False)}</summary>\n'
+                f' <div class="faq-answer">\n <p>{html.escape(MIBOR_FAQ_A, quote=False)}</p>\n </div>\n </details>\n\n')
+        s = s.replace("<h2>Frequently Asked Questions — MIBOR</h2>\n\n", "<h2>Frequently Asked Questions — MIBOR</h2>\n\n" + item, 1)
+        q = ('{ "@type": "Question", "name": ' + json.dumps(MIBOR_FAQ_Q, ensure_ascii=False)
+             + ', "acceptedAnswer": { "@type": "Answer", "text": ' + json.dumps(MIBOR_FAQ_A, ensure_ascii=False) + ' } },\n')
+        s = s.replace('{ "@type": "FAQPage", "mainEntity": [\n', '{ "@type": "FAQPage", "mainEntity": [\n' + q, 1)
+    assert MIBOR_POST not in s
+    return s
 
 
 def attr(s):
@@ -126,10 +200,7 @@ for path, (title, desc) in OVERRIDES.items():
                     r'(<meta name="twitter:description" content=")[^"]*'):
             s = re.sub(pat, lambda m: m.group(1) + D, s, count=1)
     if path == "glossary/mibor/":
-        s = re.sub(r"<!-- MIBOR-CTA -->.*?<!-- /MIBOR-CTA -->\n", "", s, flags=re.S)
-        m = re.search(r"<!-- QA-END -->\n", s) or re.search(r'<div class="quick-answer">.*?</dl>\s*</div>\n?', s, re.S)
-        if m:
-            s = s[:m.end()] + MIBOR_CTA + s[m.end():]
+        s = mibor_page(s)
     if s != s0:
         open(f, "w", encoding="utf-8").write(s); n += 1
 print("snippet overrides applied to", n, "pages")

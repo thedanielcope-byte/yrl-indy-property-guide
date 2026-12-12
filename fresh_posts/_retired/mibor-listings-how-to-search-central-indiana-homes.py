@@ -1,3 +1,5 @@
+# RETIRED Dec 12 2026 (brief S-3): merged into /glossary/mibor/ (inject_seo_overrides.py MIBOR-HOWTO); the URL is a redirect stub.
+# Kept for its sources. build_fresh_posts.py only reads fresh_posts/*.py, so this folder is skipped.
 """MIBOR listings: what MIBOR and the BLC MLS are, and how to search Central Indiana homes (Nov 2026).
 
 Why this post: GSC (Nov 2026) shows /glossary/mibor/ at 900 impressions, position 8, 0 clicks;

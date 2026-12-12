@@ -30,6 +30,7 @@ jobs:
           python3 build_local_posts.py
           python3 build_market_hub.py
           python3 build_home_recent_posts.py
+          python3 inject_related_posts.py   # new post joins the "More reading" cycle (and its neighbors point to it)
           python3 inject_gtag.py   # re-add GA4 tag to newly generated pages
           python3 inject_lead_form_js.py   # pages with a lead form must load lead-form.js
           python3 inject_favicon.py   # re-add favicon tags to regenerated pages

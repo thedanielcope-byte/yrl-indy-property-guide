@@ -47,6 +47,7 @@
  },
  { "@type": "DefinedTerm", "name": "MIBOR", "description": "MIBOR REALTOR Association is the regional trade association for real estate professionals in Central Indiana, and it operates the area's Multiple Listing Service.", "inDefinedTermSet": "https://yourrealtylink.com/glossary/" },
  { "@type": "FAQPage", "mainEntity": [
+{ "@type": "Question", "name": "Can I search the MIBOR MLS myself?", "acceptedAnswer": { "@type": "Answer", "text": "Not directly. Access to the MLS is limited to users its rules authorize, generally brokers and the licensees who work for them. You can see the same listings through IDX searches on brokerage websites, like our home search, or through MIBOR's own free public search at property.mibor.com." } },
 { "@type": "Question", "name": "Is MIBOR the same as the MLS?", "acceptedAnswer": { "@type": "Answer", "text": "No. MIBOR is the association; the MLS is the database it operates. People often use the names interchangeably." } },
 { "@type": "Question", "name": "Do I need to be a MIBOR member to buy or sell a home?", "acceptedAnswer": { "@type": "Answer", "text": "No. Only licensed agents and brokers join MIBOR. As a buyer or seller, you simply work with a member agent." } },
 { "@type": "Question", "name": "Does MIBOR cover all of Indiana?", "acceptedAnswer": { "@type": "Answer", "text": "No, MIBOR's MLS covers Indianapolis and a number of surrounding Central Indiana counties, not the whole state." } }
@@ -152,8 +153,23 @@
 
 <section class="page-hero">
  <div class="container">
- <h1>What Is MIBOR?</h1>
- <p class="hero-sub">The Realtor association that runs the MLS Central Indiana agents rely on every day.</p>
+ <h1>MIBOR Listings and What MIBOR Is</h1>
+ <!-- MIBOR-SEARCH -->
+ <p class="hero-sub">Search every active MIBOR MLS listing in Central Indiana, updated daily.</p>
+ <form class="hero-search-bar mibor-search" role="search" onsubmit="event.preventDefault(); var q=this.querySelector('input').value.trim(); window.location.href='/search/'+(q?'?q='+encodeURIComponent(q):'');">
+ <input type="text" placeholder="Address, city, ZIP or MLS #" aria-label="Search MIBOR listings by address, city, ZIP code or MLS number" autocomplete="off">
+ <button type="submit">Search</button>
+ </form>
+ <p class="mibor-search-cta"><a href="/search/" class="btn btn-primary">Search all MIBOR listings &rarr;</a></p>
+ <style>
+ .mibor-search{display:flex;width:100%;max-width:560px;margin:0 0 14px;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,.2)}
+ .mibor-search:focus-within{outline:3px solid rgba(255,255,255,.6);outline-offset:2px}
+ .mibor-search input{flex:1;min-width:0;border:none;outline:none;padding:15px 18px;font-size:1rem;font-family:inherit;color:#1a1a1a;background:transparent}
+ .mibor-search button{border:none;background:var(--red);color:#fff;font-weight:700;font-size:1rem;font-family:inherit;padding:0 22px;cursor:pointer}
+ .mibor-search button:hover{background:var(--red-dark)}
+ .mibor-search-cta{margin:0 0 1.25rem}
+ </style>
+<!-- /MIBOR-SEARCH -->
  <div class="hero-badges">
  <span class="hero-badge">📘 Real Estate Term</span>
  <span class="hero-badge">📍 Indiana</span>
@@ -174,15 +190,28 @@
 </div>
 
 <!-- QA-END -->
-<!-- MIBOR-CTA -->
- <div class="info-box"><strong>Search MIBOR listings:</strong> browse every active MIBOR MLS listing in Indianapolis and Central Indiana, updated daily, on our <a href="/search/">home search</a>.</div>
-<!-- /MIBOR-CTA -->
  <h2>What MIBOR Does</h2>
  <p>MIBOR is a regional trade association, not a government body. It sets professional standards, offers continuing education, and maintains the Multiple Listing Service that member agents use to enter and search listings across Central Indiana.</p>
  <p>Membership means an agent has agreed to a code of ethics and has access to the same shared listing data as every other MIBOR member, which is part of what makes local searches consistent from one agent to the next.</p>
  <h2>MIBOR and the MLS</h2>
  <p>The MLS is the actual database of active, pending, and sold listings. MIBOR is the organization that owns and operates it for this market, similar to how other regions have their own local Realtor association running their own MLS.</p>
  <p>Because listings are entered by member agents under MIBOR's rules, buyers get accurate, up-to-date information rather than stale data scraped from elsewhere.</p>
+<!-- MIBOR-HOWTO -->
+ <h2 id="how-to-search">How to Search MIBOR Listings</h2>
+ <p>Our <a href="/search/">MIBOR listing search</a> covers active listings in the MIBOR Broker Listing Cooperative&reg; (BLC&reg;), the MLS MIBOR runs for Central Indiana, in a map or list view. Use the search box at the top of this page, or go straight to results with a link like <a href="/search/?q=Greenwood">yourrealtylink.com/search/?q=Greenwood</a>. The search understands:</p>
+ <ul>
+ <li><strong>An address.</strong> A house number and street name are enough. You can skip the direction (N, S, E, W) and the street type (Rd, Ave, Dr).</li>
+ <li><strong>A city or town</strong>, such as <a href="/search/?q=Fishers">Fishers</a> or <a href="/search/?q=Beech%20Grove">Beech Grove</a>.</li>
+ <li><strong>A ZIP code</strong>, such as <a href="/search/?q=46227">46227</a> on the south side.</li>
+ <li><strong>An MLS number.</strong> Type the eight-digit listing number, with or without &ldquo;MLS #,&rdquo; to jump straight to that home.</li>
+ </ul>
+ <p>You can combine them, such as a street name plus a city or ZIP. From the results you can narrow by price, bedrooms, bathrooms and property type. A free account on the search page lets you save homes and get email alerts for new listings, or our team can set up a search for you and send new matches.</p>
+ <h3>Why you can&rsquo;t log into the MLS yourself</h3>
+ <p>The BLC is a members-only system: MLS policy limits access to the people its rules authorize, generally brokers and the licensees who work for them. The public sees the same listings through <strong>IDX</strong> (Internet Data Exchange), the MLS policy that lets brokerages show each other&rsquo;s listings on their websites. IDX displays must refresh at least every 12 hours and name the listing brokerage, and a seller can choose to keep a listing off the internet. Our home search is an IDX feed of BLC listings, powered by Displet.</p>
+ <h3>MIBOR&rsquo;s own public search</h3>
+ <p>MIBOR&rsquo;s website also links to a free listing search at property.mibor.com. For open houses, our <a href="/services/open-houses/">open houses page</a> links to an upcoming open-house view of MIBOR&rsquo;s search. The listings come from the same BLC data either way; on a brokerage site, an agent can confirm a home&rsquo;s status in the MLS and book the showing.</p>
+ <p style="font-size:.85rem;color:var(--gray);">Sources: <a href="https://www.nar.realtor/about-nar/policies/internet-data-exchange-idx" target="_blank" rel="noopener">NAR, Internet Data Exchange (IDX) policy</a> &middot; <a href="https://www.mibor.com/buyers-sellers/" target="_blank" rel="noopener">MIBOR, Buyers &amp; Sellers</a> &middot; <a href="https://www.mibor.com/join-mibor/broker-listings-cooperative/" target="_blank" rel="noopener">MIBOR, Broker Listing Cooperative&reg;</a></p>
+<!-- /MIBOR-HOWTO -->
  <h2>Why It Matters to You</h2>
  <p>You won't deal with MIBOR directly, but its rules shape how your transaction works, from how quickly a listing has to be entered to what disclosures are required. Working with a Realtor means working with someone who has agreed to MIBOR's standards.</p>
  <p>Your Realty Link agents pull directly from the MIBOR MLS, so the listings you see through our <a href="/search/">property search</a> reflect the same real-time data every other member agent sees.</p>
@@ -202,9 +231,15 @@
 
 
  <section class="faq-section">
-  <p><strong>Want to search MIBOR listings yourself?</strong> Our guide to <a href="/blog/mibor-listings-how-to-search-central-indiana-homes/">MIBOR listings and how to search them</a> explains the BLC MLS, why the public can&rsquo;t log into it, and how to search Central Indiana homes by address, city, ZIP or MLS number.</p>
 
  <h2>Frequently Asked Questions — MIBOR</h2>
+
+  <details class="faq-item">
+ <summary>Can I search the MIBOR MLS myself?</summary>
+ <div class="faq-answer">
+ <p>Not directly. Access to the MLS is limited to users its rules authorize, generally brokers and the licensees who work for them. You can see the same listings through IDX searches on brokerage websites, like our home search, or through MIBOR's own free public search at property.mibor.com.</p>
+ </div>
+ </details>
 
   <details class="faq-item">
  <summary>Is MIBOR the same as the MLS?</summary>
