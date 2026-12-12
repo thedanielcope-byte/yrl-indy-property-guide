@@ -40,7 +40,7 @@ FL = "https://codes.findlaw.com/in/"
 
 POST = dict(
  slug="selling-a-house-when-moving-out-of-state-indianapolis",
- title="Selling a House When Moving Out of State From Indianapolis",
+ title="Moving Out of State From Indianapolis? How to Sell",
  headline="Selling a House When Moving Out of State From Indianapolis",
  crumb="Selling When Moving Out of State",
  h1_html="Moving Out of State? <em>How to Sell Your Indianapolis House</em>",
@@ -55,11 +55,10 @@ POST = dict(
  card_title="Selling a House When Moving Out of State",
  card_sub="Timing, remote closings, vacant homes and taxes.",
  qa_heading="Selling When You&rsquo;re Moving Out of State",
- qa_lead=("<strong>Can you sell your Indianapolis house after you move out of state?</strong> Yes. With a listing agent "
-          "handling showings on the ground and a title company that can arrange a mail-away or remote closing, many sellers "
-          "never have to come back. The bigger decisions are timing (sell first, move first, or rent it out), protecting the "
-          "house if it sits empty, and taxes: owners who lived in the home 2 of the last 5 years can generally exclude up to "
-          "$250,000 of gain ($500,000 married filing jointly), while moving costs are no longer deductible for most people."),
+ qa_lead=("<strong>Can you sell your Indianapolis house after you move out of state?</strong> Yes. "
+             "A listing agent handles showings on the ground, and a title company can arrange a mail-away or remote "
+             "closing, so many sellers never come back. The big decisions are timing (sell first, move first, or rent "
+             "it out), protecting an empty house, and taxes."),
  qa_facts=[
   ("Home sale exclusion", "Up to $250,000 ($500,000 married filing jointly), IRS Pub. 523"),
   ("Ownership &amp; use test", "2 of the 5 years before the sale; partial exclusion possible for a job move"),
@@ -199,6 +198,11 @@ POST = dict(
    'Moving out of state and weighing your options? Our guide to <a href="/blog/selling-a-house-when-moving-out-of-state-indianapolis/">selling a house when moving out of state</a> covers timing, remote closings, vacant-home insurance and the tax rules.'),
   ("services/vacant-home-sale/index.html",
    'Already moved away? Read <a href="/blog/selling-a-house-when-moving-out-of-state-indianapolis/">selling your Indianapolis house when moving out of state</a> for remote closing options, insurance and winterizing tips, and how showings work while you&rsquo;re gone.'),
+  # Dec 2026 brief S-2: placed by hand in context; listed here so a rebuild of those pages can restore them.
+  ("services/relocation-buyers/index.html",
+   '<strong>Leaving Indianapolis instead?</strong> See our guide to <a href="/blog/selling-a-house-when-moving-out-of-state-indianapolis/">selling a house when you&rsquo;re moving out of state</a>.'),
+  ("services/sell-my-home/index.html",
+   'Moving out of state? Read <a href="/blog/selling-a-house-when-moving-out-of-state-indianapolis/">how to sell your Indianapolis house when you&rsquo;re moving out of state</a>.'),
  ],
  about={"@type": "City", "name": "Indianapolis", "containedInPlace": {"@type": "State", "name": "Indiana"}},
 )
