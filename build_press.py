@@ -29,9 +29,9 @@ CSSHASH = re.search(r'style\.css\?v=([0-9a-f]+)', src).group(1)
 # Verified from CLAUDE.md. Boilerplate is a DRAFT pending Janet's sign-off.
 BOILERPLATE = ("Your Realty Link is a full-service real estate brokerage headquartered in "
   "Indianapolis, Indiana, and a member of the Metropolitan Indianapolis Board of Realtors "
-  "(MIBOR). Led by Principal Broker and Owner Janet Giles-Schultz, the independent brokerage "
+  "(MIBOR). Led by Principal Broker Janet Giles-Schultz, the independent brokerage "
   "serves buyers, sellers, and investors across Central Indiana.")
-CONTACT = dict(name="Janet Giles-Schultz", title="Principal Broker and Owner, Your Realty Link",
+CONTACT = dict(name="Janet Giles-Schultz", title="Principal Broker, Your Realty Link",
                email="janet@yourrealtylink.com", phone="317-997-7404", web="yourrealtylink.com")
 
 def esc(s):
