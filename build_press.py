@@ -89,6 +89,14 @@ def head(title, desc, canon, schema, ogtype="website"):
 <body>
 """
 
+def see_also(r):
+    """Optional "see_also": [[path, anchor], ...] -> one plain internal link line after "For more information"."""
+    links = r.get("see_also") or []
+    if not links:
+        return ""
+    return " <p>See also: " + " &middot; ".join(f'<a href="{h}">{esc(t)}</a>' for h, t in links) + ".</p>\n"
+
+
 def render_blocks(blocks, dateline):
     out, first = [], True
     for b in blocks:
@@ -129,7 +137,7 @@ def release_page(r):
  <div class="pr-body">
 {render_blocks(r['blocks'], dateline)}
  <p>For more information, visit <a href="{r['cta_url']}">{esc(r['cta_label'])}</a>.</p>
- </div>
+{see_also(r)} </div>
  <div class="pr-meta">
  <h2>About Your Realty Link</h2>
  <p>{esc(BOILERPLATE)}</p>
