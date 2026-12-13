@@ -22,10 +22,10 @@
 #   includes a condition check); HUD 203(k) page (Limited 203(k) up to $75,000 of repairs, Standard
 #   203(k) for major rehab, home at least a year old). Fannie Mae HomeStyle named, not linked (site
 #   blocks automated checks). VA/conventional stated generally ("can also call for repairs").
-# - Close times match /blog/how-long-does-it-take-to-close-on-a-house-in-indiana/ (30-45 days with
-#   a mortgage, often a couple of weeks with cash).
-# - Investor pricing: "about 70% of ARV minus repairs" is stated as a common flipper rule of thumb,
-#   not a measured figure. No net-proceeds numbers are invented.
+# - Close times are described in words (Dec 13 2026, brief N-1: no unsourced day counts) and link
+#   /blog/how-long-does-it-take-to-close-on-a-house-in-indiana/.
+# - Investor pricing is described in words (the old "about 70% of ARV" rule of thumb was removed Dec 13
+#   2026 per brief N-1). No net-proceeds numbers are invented.
 # - Service area: the south-central counties named all have county pages on the site.
 # General information, not legal advice.
 FL = "https://codes.findlaw.com/in/title-32-property/in-code-sect-"
@@ -38,7 +38,7 @@ POST = dict(
  h1_html="Selling a House As-Is in Indiana: <em>List It or Take a Cash Offer?</em>",
  desc=("Selling a house as-is in Indiana: what you still have to disclose, an as-is listing vs. a cash "
        "offer, and Indiana's 2024 law on \"we buy houses\" wholesalers."),
- date="2026-08-03", modified="2026-12-07", month="December 2026",
+ date="2026-08-03", modified="2026-12-13", month="December 2026",
  category="Selling a Home", eyebrow="SELLING A HOME",
  focus="sell my house as is indiana",
  hero_sub="What as-is really means under Indiana law, how an as-is MLS listing compares with a cash offer, and how to spot a &ldquo;we buy houses&rdquo; offer that isn&rsquo;t what it looks like.",
@@ -47,10 +47,9 @@ POST = dict(
  card_title="Selling a House As-Is in Indiana",
  card_sub="List it or take a cash offer, and what you still have to disclose.",
  qa_heading="Selling As-Is in Indiana at a Glance",
- qa_lead=("<strong>Can you sell a house as-is in Indiana?</strong> Yes. Selling as-is means you won&rsquo;t make repairs or give repair "
-          "credits, and the buyer takes the home in its current condition. It doesn&rsquo;t excuse you from Indiana&rsquo;s seller&rsquo;s "
-          "disclosure, and buyers can still inspect. You can sell as-is two ways: list the home on the MLS so every kind of buyer "
-          "can compete, or sell directly to a cash buyer for speed, usually at a lower price."),
+ qa_lead=("<strong>Can you sell a house as-is in Indiana?</strong> Yes. You can list it as-is on the MLS or take a cash offer "
+          "from an investor. Either way, you still owe the buyer Indiana&rsquo;s seller&rsquo;s disclosure. The trade-off is "
+          "speed versus price: a cash sale is faster and simpler, while a listing brings more buyers and usually a better price."),
  qa_facts=[
   ("As-is means", "No repairs or repair credits from the seller"),
   ("Disclosure", "Still required for most 1&ndash;4 unit homes (IC 32-21-5)"),
@@ -81,21 +80,23 @@ POST = dict(
 
  <h2 id="two-ways">Two Ways to Sell a House As-Is</h2>
  <h3>1. List it as-is on the MLS</h3>
- <p>Listing the home as-is on the MIBOR MLS puts it in front of every kind of buyer at once: owner-occupants who don&rsquo;t mind updating, investors and flippers, landlords, and buyers using renovation loans. When those buyers compete, the price goes up. You pay a listing commission that&rsquo;s agreed up front in your listing agreement, you&rsquo;ll have showings, and if the buyer is financing, their lender&rsquo;s appraisal comes into play. A financed purchase typically closes in 30 to 45 days.</p>
+ <p>Listing the home as-is on the MIBOR MLS puts it in front of every kind of buyer at once: owner-occupants who don&rsquo;t mind updating, investors and flippers, landlords, and buyers using renovation loans. When those buyers compete, the price goes up. You pay a listing commission that&rsquo;s agreed up front in your listing agreement, you&rsquo;ll have showings, and if the buyer is financing, their lender&rsquo;s appraisal comes into play. A financed purchase usually takes several weeks to close; our guide to <a href="/blog/how-long-does-it-take-to-close-on-a-house-in-indiana/">how long closing takes in Indiana</a> walks through each step.</p>
  <h3>2. Sell directly to a cash buyer</h3>
- <p>A direct sale to an investor trades price for speed and simplicity: no showings, no listing commission, and often a close in a couple of weeks once the title work is done. Many cash buyers shorten or skip the inspection period. The trade-off is the number. Investors work backward from what the house will be worth after it&rsquo;s fixed up, its <a href="/glossary/after-repair-value/">after-repair value</a>, minus repairs, holding and resale costs and their profit. A common rule of thumb among flippers is to pay no more than about 70% of after-repair value, minus repairs. That&rsquo;s a fair business model for them, but it usually leaves you well below what the house could bring on the open market.</p>
+ <p>A direct sale to an investor, usually through a <a href="/glossary/cash-offer/">cash offer</a>, trades price for speed and simplicity: no showings, no listing commission, and often a close in a couple of weeks once the title work is done. Many cash buyers shorten or skip the inspection period. The trade-off is the number. Investors work backward from what the house will be worth after it&rsquo;s fixed up, its <a href="/glossary/after-repair-value/">after-repair value</a>, minus repairs, holding and resale costs and their profit. That&rsquo;s a fair business model for them, but it usually leaves you well below what the house could bring on the open market.</p>
+ <h3>List as-is vs. cash offer</h3>
  <div style="overflow-x:auto;">
  <table class="data-table">
- <thead><tr><th></th><th>As-is MLS listing</th><th>Direct cash sale</th></tr></thead>
+ <thead><tr><th scope="col"></th><th scope="col">List as-is on the MLS</th><th scope="col">Take a cash offer</th></tr></thead>
  <tbody>
+ <tr><td>Who handles repairs</td><td>Nobody before closing; the buyer takes on the work</td><td>Nobody before closing; the investor takes on the work</td></tr>
  <tr><td>Who buys</td><td>Owner-occupants, investors, landlords and renovation-loan buyers, all competing</td><td>One investor or company</td></tr>
- <tr><td>Price</td><td>Set by competition among all buyers</td><td>Priced to leave room for repairs, costs and profit</td></tr>
- <tr><td>Time to close</td><td>Typically 30&ndash;45 days with a financed buyer, faster with cash</td><td>Often a couple of weeks once title work is done</td></tr>
- <tr><td>Repairs</td><td>None from you</td><td>None from you</td></tr>
+ <tr><td>Typical steps</td><td>Price from as-is sales, list, showings, offers, buyer&rsquo;s inspection and appraisal, closing</td><td>Walkthrough, written offer, title work, closing</td></tr>
+ <tr><td>Price</td><td>Set by competition among all buyers</td><td>Set to leave the investor room for repairs, costs and profit</td></tr>
+ <tr><td>Timeline</td><td>Usually several weeks with a financed buyer; faster with a cash buyer</td><td>Often a couple of weeks once title work is done</td></tr>
  <tr><td>Showings</td><td>Yes</td><td>Usually one walkthrough</td></tr>
- <tr><td>Commission and fees</td><td>Listing commission agreed up front, plus normal <a href="/services/closing-costs-sellers/">seller closing costs</a></td><td>Usually no listing commission; normal seller closing costs still apply</td></tr>
  <tr><td>Disclosure</td><td>Required unless an exemption applies</td><td>Required unless an exemption applies</td></tr>
- <tr><td>Deal risk</td><td>Buyer financing and appraisal can fall through</td><td>No loan, but ask for proof of funds</td></tr>
+ <tr><td>Commission and fees</td><td>Listing commission agreed up front, plus normal <a href="/services/closing-costs-sellers/">seller closing costs</a></td><td>Usually no listing commission; normal seller closing costs still apply</td></tr>
+ <tr><td>Deal risk</td><td>The buyer&rsquo;s financing and appraisal can fall through</td><td>No loan, but ask for proof of funds</td></tr>
  </tbody>
  </table>
  </div>
@@ -153,16 +154,16 @@ POST = dict(
  faqs=[
   ("Can I sell my house as-is in Indiana?",
    "Yes. Selling as-is means you won't make repairs or give repair credits, and the buyer accepts the home in its current condition. You can list the home as-is on the MLS or sell it directly to a cash buyer. Either way, Indiana's seller's disclosure still applies unless your sale fits one of the exemptions in IC 32-21-5-1."),
-  ("Do I have to disclose problems if I sell my house as-is in Indiana?",
-   "Yes. As-is is not an exemption from Indiana's disclosure law. For most homes with one to four units, you complete the Seller's Residential Real Estate Sales Disclosure (State Form 46234) and give it to the buyer before accepting an offer, reporting the defects you actually know about."),
-  ("Is it better to sell as-is to a cash buyer or list it?",
-   "It depends on the home and your timeline. Listing as-is on the MLS lets owner-occupants, investors and renovation-loan buyers compete, which usually brings a higher price. A direct cash sale is faster and simpler but is typically priced to leave the investor room for repairs and profit. Compare the net proceeds of both before you decide."),
+  ("Do I still need a seller's disclosure if I sell as-is?",
+   "Yes. Selling as-is is not one of the exemptions in Indiana's disclosure law. For most homes with one to four units, you complete the Seller's Residential Real Estate Sales Disclosure (State Form 46234) and give it to the buyer before you accept an offer, reporting the problems you actually know about."),
+  ("Is a cash offer better than listing?",
+   "Not always. A cash offer is faster and simpler, with no showings and usually no listing commission, but it's priced to leave the investor room for repairs and profit. Listing as-is lets owner-occupants, investors and renovation-loan buyers compete, which usually brings a higher price. Compare what you'd net from each before you decide."),
+  ("Does selling as-is mean I can't negotiate repairs?",
+   "No. As-is tells buyers up front that you won't make repairs, but the sale is still a negotiation. A buyer can still inspect and, if the purchase agreement allows, ask for a lower price, a credit or a repair, or walk away. You can say yes, counter or say no, and the price and closing date stay negotiable too."),
   ("How fast can I sell a house as-is for cash in Indiana?",
-   "A cash sale can often close in a couple of weeks once the title company finishes its title work. A sale to a buyer with a mortgage typically takes 30 to 45 days from accepted offer to closing."),
+   "A cash sale can often close in a couple of weeks once the title company finishes its title work. A sale to a buyer with a mortgage usually takes several weeks, because the lender needs an appraisal and underwriting before closing. Either way, the clock starts when you accept an offer, so pricing the home right matters."),
   ("What is Indiana's law on \"we buy houses\" wholesalers?",
-   "Under IC 32-21-16.5, for agreements made after June 30, 2024, an unlicensed real estate solicitor must include the statement \"This solicitation is not from a licensed real estate professional,\" along with their legal name and the legal name of the expected buyer. If the disclosure doesn't meet the law's requirements, the homeowner can cancel within two days by written rescission, and a violation is a deceptive act enforceable by the Indiana Attorney General."),
-  ("Can a buyer back out of an as-is purchase after the inspection?",
-   "Often, yes, if the purchase agreement gives the buyer an inspection period or contingency. As-is means you won't make repairs; it doesn't remove the buyer's rights under the contract. Some cash buyers shorten or waive the inspection period, so read the terms of each offer."),
+   "Under IC 32-21-16.5, for agreements made after June 30, 2024, an unlicensed real estate solicitor must state \"This solicitation is not from a licensed real estate professional\" and give their legal name and the expected buyer's. If the disclosure falls short, the homeowner can cancel within two days by written rescission, and the Indiana Attorney General can enforce a violation as a deceptive act."),
  ],
  sources=[
   ("IC 32-21-5-1, disclosure law and exemptions", FL + "32-21-5-1.html"),

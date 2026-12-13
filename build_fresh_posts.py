@@ -12,7 +12,8 @@ in link_from.
   python3 build_fresh_posts.py SLUG [SLUG...]  build only these
   python3 build_fresh_posts.py --check SLUG    validate + render to /tmp only (touches no site files)
 
-Re-runnable. Afterwards run inject_gtag.py, inject_favicon.py, gloss_autolink.py . --apply.
+Re-runnable. Afterwards run inject_page_cta.py, inject_gtag.py, inject_favicon.py,
+gloss_autolink.py . --apply (and the rest of the publish-blog.yml chain).
 """
 import base64, glob, html, importlib.util, json, os, re, subprocess, sys
 
@@ -129,6 +130,13 @@ def page(P):
     body = (f"\n{qa}\n{P['body'].strip()}\n\n <!-- FAQ -->\n <h2 id=\"faq\">Frequently Asked Questions</h2>\n{faq}\n\n"
             f' <p style="font-size:.85rem;color:var(--gray);">Sources: {src_line}</p>\n\n ')
     i = s.index("</div>", s.index('<div class="post-meta">')) + len("</div>")
+    if "<!-- CTA -->" not in s:
+        # Since C-4 (Dec 2026) the template carries inject_page_cta.py's END-CTA block instead of
+        # a cta-block. Put an empty cta-block in its place for the post's own CTA below;
+        # inject_page_cta.py (run after this) swaps it for the right end CTA for the post type.
+        m = re.search(r"<!-- END-CTA -->.*?<!-- /END-CTA -->\n?", s, flags=re.S)
+        s = (s[:m.start()] + '<!-- CTA -->\n <div class="cta-block">\n <h3></h3>\n <p></p>\n'
+             ' <div class="btn-group">\n </div>\n </div>\n' + s[m.end():])
     j = s.index("<!-- CTA -->")
     s = s[:i] + "\n" + body + s[j:]
     h3, p, btns = P["cta"]
