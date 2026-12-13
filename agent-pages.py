@@ -225,6 +225,7 @@ def hub_page(agents):
  <a href="{SEARCH_URL}" target="_blank" rel="noopener" class="btn btn-outline">Search Homes</a>
  </div>
  </div>
+ <p class="agents-join" style="margin:28px 0 0;text-align:center;color:#6e6e70;">Licensed agent? <a href="/services/join-yrl/" style="color:#c03926;font-weight:600;">See what joining Your Realty Link looks like &rarr;</a></p>
  </div>
  </section>
 </main>
