@@ -360,6 +360,12 @@
  </dl>
 </div>
 <!-- QA-END -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Thinking about selling?</strong> See what your home could sell for in today&rsquo;s market.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/services/free-home-valuation/">Get a free home valuation &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
 
 <p>If you&rsquo;re selling a house in Indiana, one of the first documents your listing broker will hand you is the Seller&rsquo;s Residential Real Estate Sales Disclosure: four pages of checkboxes covering everything from the furnace to the foundation. Here&rsquo;s how it works under Indiana law, what you do and don&rsquo;t have to disclose, and how to fill it out without creating problems for yourself later.</p>
  <p><em>This is general information, not legal advice; talk to a real estate attorney about your situation.</em> Statute references are to the 2026 Indiana Code.</p>
@@ -460,15 +466,33 @@
 
  <p style="font-size:.85rem;color:var(--gray);">Sources: <a href="https://iga.in.gov/" target="_blank" rel="noopener">Indiana General Assembly, Indiana Code (official)</a> &middot; <a href="https://codes.findlaw.com/in/title-32-property/in-code-sect-32-21-5-1.html" target="_blank" rel="noopener">IC 32-21-5-1, applicability and exemptions</a> &middot; <a href="https://codes.findlaw.com/in/title-32-property/in-code-sect-32-21-5-7.html" target="_blank" rel="noopener">IC 32-21-5-7, form contents</a> &middot; <a href="https://codes.findlaw.com/in/title-32-property/in-code-sect-32-21-5-8-5.html" target="_blank" rel="noopener">IC 32-21-5-8.5, HOA disclosures</a> &middot; <a href="https://codes.findlaw.com/in/title-32-property/in-code-sect-32-21-5-10.html" target="_blank" rel="noopener">IC 32-21-5-10, delivery before an offer is accepted</a> &middot; <a href="https://codes.findlaw.com/in/title-32-property/in-code-sect-32-21-5-11.html" target="_blank" rel="noopener">IC 32-21-5-11, seller liability</a> &middot; <a href="https://codes.findlaw.com/in/title-32-property/in-code-sect-32-21-5-12.html" target="_blank" rel="noopener">IC 32-21-5-12, changes before closing</a> &middot; <a href="https://codes.findlaw.com/in/title-32-property/in-code-sect-32-21-5-13.html" target="_blank" rel="noopener">IC 32-21-5-13, buyer's right to cancel</a> &middot; <a href="https://codes.findlaw.com/in/title-32-property/in-code-sect-32-21-6-6.html" target="_blank" rel="noopener">IC 32-21-6-3 and 32-21-6-6, psychologically affected property</a> &middot; <a href="https://forms.in.gov/Download.aspx?id=16805" target="_blank" rel="noopener">State of Indiana forms catalog, State Form 46234 (R10, 9-26)</a> &middot; <a href="https://www.in.gov/pla/rulesingov/lsa-document-25-627/" target="_blank" rel="noopener">Indiana Real Estate Commission, LSA Document #25-627 (State Form 46234, R9)</a> &middot; <a href="https://www.epa.gov/lead/real-estate-disclosure" target="_blank" rel="noopener">EPA, lead-based paint real estate disclosure</a> &middot; <a href="https://www.in.gov/meth/clan-lab-addresses/" target="_blank" rel="noopener">Indiana State Police, clandestine lab addresses</a> &middot; <a href="https://www.in.gov/dlgf/files/memos/210526-Bennett-Memo-Legislative-Changes-Regarding-the-Sales-Disclosure-Form.pdf" target="_blank" rel="noopener">Indiana DLGF memo on the Sales Disclosure Form (May 2021)</a> &middot; <a href="https://codes.findlaw.com/in/title-6-taxation/in-code-sect-6-1-1-12-44.html" target="_blank" rel="noopener">IC 6-1.1-12-44, sales disclosure form as a deduction application</a> &middot; <a href="https://hancockin.gov/170/Sales-Disclosure" target="_blank" rel="noopener">Hancock County, Sales Disclosure (State Form 46021)</a></p>
 
- <!-- CTA -->
- <div class="cta-block">
- <h3>Getting Ready to Sell?</h3>
- <p>We&rsquo;ll walk you through the disclosure form, price your home for today&rsquo;s market, and help you get ahead of anything a buyer&rsquo;s inspector might find.</p>
- <div class="btn-group">
- <a href="/services/free-home-valuation/" class="btn btn-white">Get a Free Home Valuation →</a>
- <a href="/schedule/" class="btn btn-outline">Book a Call With Our Team</a>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a listing agent</h2>
+ <p>Tell us about your home and your timing. A Your Realty Link listing agent will follow up with next steps, no pressure.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="seller">
+ <input type="hidden" name="source_page" value="blog/indiana-seller-disclosure-form">
+ <input type="hidden" name="interest_type" value="Sell a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">Anything we should know?</label>
+ <textarea id="ec-msg" name="message" placeholder="Address, timing, questions"></textarea>
+ <button type="submit">Talk to a listing agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+</section>
+<!-- /END-CTA -->
 
  <hr class="divider">
  <h3>Related Resources</h3>
@@ -616,6 +640,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

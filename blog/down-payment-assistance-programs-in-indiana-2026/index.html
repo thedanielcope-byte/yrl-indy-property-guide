@@ -268,6 +268,12 @@
  <p><em>Important note: Down payment assistance programs change regularly — eligibility requirements, funding availability, and program terms are updated by administering agencies. Always verify current program details directly with a participating lender or the program administrator before making decisions based on this information.</em></p>
 
  <!-- SECTION 1 -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Ready to look at homes?</strong> Search active MLS listings across Central Indiana.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/">Search homes &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
  <h2 id="not-20-percent">You May Not Need 20% Down — Here's Why</h2>
  <p>The 20% down payment figure comes from a real place: putting down 20% on a <a href="/glossary/conventional-loan/" class="gloss-link">conventional loan</a> means you avoid <a href="/glossary/private-mortgage-insurance/" class="gloss-link">private mortgage insurance</a> (PMI), which adds to your monthly payment. But avoiding PMI isn't the only way to make homeownership work financially — and for many buyers, waiting to save 20% costs more in rising home prices and continued rent than the PMI would have.</p>
  <p>Conventional loans are available with as little as 3% down for qualified buyers. FHA loans require as little as 3.5% down. VA loans for eligible veterans and service members require no down payment at all. USDA loans for eligible rural and suburban properties are also zero-down. And several Indiana-specific programs are specifically designed to help buyers bridge the gap between what they've saved and what they need to close.</p>
@@ -325,14 +331,34 @@
  <!-- /POST-FAQ -->
 
  <!-- CTA BLOCK -->
- <div class="cta-block">
- <h3>Ready to Explore Your Homebuying Options in Indiana?</h3>
- <p>Your Realty Link connects Indianapolis-area buyers with knowledgeable agents and trusted local lenders. Start with a free conversation — no obligation, no pressure.</p>
- <div class="btn-group">
- <a href="/services/mortgages/" class="btn btn-white" target="_blank" rel="noopener">Try the Mortgage Calculator →</a>
- <a href="/contact/" class="btn btn-outline">Talk to an Agent</a>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a buyer&rsquo;s agent</h2>
+ <p>Tell us what you&rsquo;re looking for (area, budget, timing) and a Your Realty Link buyer&rsquo;s agent will follow up.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="buyer">
+ <input type="hidden" name="source_page" value="blog/down-payment-assistance-programs-in-indiana-2026">
+ <input type="hidden" name="interest_type" value="Buy a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What are you looking for?</label>
+ <textarea id="ec-msg" name="message" placeholder="Area, budget, timing"></textarea>
+ <button type="submit">Talk to a buyer&rsquo;s agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+ <p class="end-cta-more">Related: <a href="/services/mortgages/">Try the Mortgage Calculator</a></p>
+</section>
+<!-- /END-CTA -->
 
  <!-- INTERNAL LINKS -->
  <hr class="divider">
@@ -390,7 +416,7 @@
 
  <!-- Contact -->
  <div class="sidebar-card">
- <div class="sidebar-card-header">Talk to Daniel</div>
+ <div class="sidebar-card-header">Talk to Our Team</div>
  <div class="sidebar-card-body">
  <p>Questions about buying your first home in Indiana? We'll connect you with the right people.</p>
  <ul class="contact-list">
@@ -495,6 +521,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

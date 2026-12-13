@@ -238,6 +238,12 @@
 
    
 <figure class="market-snapshot" style="margin:24px auto;max-width:480px;text-align:center;"><a href="/market-updates/"><img src="/assets/img/market-reports/latest/marion-county.png" alt="Marion County real estate market snapshot — median price, closed sales, days on market, and months of supply" loading="lazy" style="width:100%;height:auto;border-radius:16px;box-shadow:0 8px 26px rgba(0,0,0,.10);"></a><figcaption style="font-size:13px;color:#6e6e70;margin-top:8px;">Current Marion County market &middot; Source: MIBOR. <a href="/market-updates/">Full report &rarr;</a></figcaption></figure>
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Shopping in Broad Ripple?</strong> Browse active MLS listings there.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/?q=46220">See homes for sale in Broad Ripple &rarr;</a><a class="page-cta-alt" href="/services/free-home-valuation/">Selling? See what your home is worth</a></div>
+</div>
+<!-- /PAGE-CTA -->
 <h2 id="village">The Village: Dining &amp; Nightlife</h2>
    <p>The commercial heart of the neighborhood is Broad Ripple Village — a walkable strip along Broad Ripple Avenue packed with independently owned restaurants, coffee shops, bars, and live-music venues. It's one of the most active dining and nightlife destinations in Indianapolis, and the mix leans local rather than chain.</p>
    <p>That density of walkable, locally owned businesses is exactly what draws people to <a href="/neighborhoods/broad-ripple-indianapolis/">Broad Ripple</a> — you can park the car on Friday and not touch it again until Monday.</p>
@@ -275,14 +281,32 @@
    <details class="faq-item"><summary>Is Broad Ripple a good place to live without a car?</summary><div class="faq-answer"><p>It can be. The Village is walkable, and the Monon Trail connects Broad Ripple to Midtown, downtown, and Carmel on a car-free path. The Central Canal towpath adds another route for walking and biking.</p></div></details>
    <!-- /POST-FAQ -->
 
-   <div class="cta-block">
-   <h3>Curious About Living in Broad Ripple?</h3>
-   <p>From walkable bungalows to canal-side homes, we can help you find your place in Broad Ripple. Reach out for a no-pressure conversation about buying or selling in the neighborhood.</p>
-   <div class="btn-group">
-   <a href="/search/" class="btn btn-white" target="_blank" rel="noopener">Search Indianapolis Homes &rarr;</a>
-   <a href="/contact/" class="btn btn-outline">Contact Your Realty Link</a>
-   </div>
-   </div>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to an agent who works Broad Ripple</h2>
+ <p>Buying or selling in Broad Ripple? Tell us what you have in mind and a Your Realty Link agent who knows the area will get back to you.</p>
+ <form class="ipg-lead-form" data-form-type="city">
+ <input type="hidden" name="source_page" value="blog/exploring-broad-ripple-village-indianapolis">
+ <input type="hidden" name="interest_type" value="Real Estate in Broad Ripple">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
+ </div>
+ </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What do you have in mind?</label>
+ <textarea id="ec-msg" name="message" placeholder="Buying, selling, timing, questions"></textarea>
+ <button type="submit">Talk to a local agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+</section>
+<!-- /END-CTA -->
    <hr class="divider">
    <h3>Related Resources</h3>
    <ul>
@@ -326,8 +350,8 @@
     <li><a href="#nearby">Beyond the Village</a></li>
  <!-- POST-FAQ-TOC --><li><a href="#faq">FAQ</a></li><!-- /POST-FAQ-TOC -->
  </ol></div>
- <div class="sidebar-card"><div class="sidebar-card-header">Talk to Daniel</div><div class="sidebar-card-body">
- <p>Questions about living in Broad Ripple? Daniel can help &mdash; no pressure.</p>
+ <div class="sidebar-card"><div class="sidebar-card-header">Talk to Our Team</div><div class="sidebar-card-body">
+ <p>Questions about living in Broad Ripple? Our team can help &mdash; no pressure.</p>
  <ul class="contact-list"><li><span class="icon">&#128222;</span> <a href="tel:3179977404">317-997-7404</a></li>
  <li><span class="icon">&#9993;&#65039;</span> <a href="mailto:indy@yourrealtylink.com">indy@yourrealtylink.com</a></li></ul>
  <a href="/contact/" class="btn btn-primary btn-sm btn-full">Send a Message</a>
@@ -403,6 +427,7 @@ document.addEventListener('click', function(e) {
  if (dd && window.innerWidth <= 960) { var nav = dd.closest('.site-nav'); if (nav && nav.classList.contains('open')) { e.preventDefault(); dd.classList.toggle('open'); } }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

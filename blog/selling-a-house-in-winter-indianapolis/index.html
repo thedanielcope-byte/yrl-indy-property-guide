@@ -364,6 +364,12 @@
  </dl>
 </div>
 <!-- QA-END -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Thinking about selling?</strong> See what your home could sell for in today&rsquo;s market.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/services/free-home-valuation/">Get a free home valuation &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
 
 <p>Most sellers have heard the same advice: wait for spring. Sometimes that&rsquo;s right. But a lot of Central Indiana homeowners don&rsquo;t have the luxury of waiting, because of a job change, a new home that&rsquo;s already under construction, or two mortgages they don&rsquo;t want to carry until April. Here&rsquo;s what the numbers say about selling a house in winter in Indianapolis, who it works for, and how to set your home up to sell when the yard is brown and the sun sets before dinner.</p>
 
@@ -483,15 +489,33 @@
 
  <p style="font-size:.85rem;color:var(--gray);">Sources: <a href="https://fred.stlouisfed.org/series/NEWLISCOU26900" target="_blank" rel="noopener">Realtor.com new listings, Indianapolis-Carmel-Anderson metro (via FRED)</a> &middot; <a href="https://fred.stlouisfed.org/series/ACTLISCOU26900" target="_blank" rel="noopener">Realtor.com active listings (via FRED)</a> &middot; <a href="https://fred.stlouisfed.org/series/MEDDAYONMAR26900" target="_blank" rel="noopener">Realtor.com median days on market (via FRED)</a> &middot; <a href="https://www.mibor.com/wp-content/uploads/2026/01/MIBOR-Market-Insights-Report-2025_12.pdf" target="_blank" rel="noopener">MIBOR Market Insights, December 2025</a> &middot; <a href="https://www.mibor.com/wp-content/uploads/2026/02/MIBOR-Market-Insights-Report-January_2026.pdf" target="_blank" rel="noopener">MIBOR Market Insights, January 2026</a> &middot; <a href="https://www.mibor.com/wp-content/uploads/2026/07/MIBOR-Monthly-Market-Report-June.pdf" target="_blank" rel="noopener">MIBOR Monthly Market Report, June 2026</a> &middot; <a href="https://sunrise-sunset.org/us/indianapolis-in" target="_blank" rel="noopener">Sunrise-Sunset.org, Indianapolis</a> &middot; <a href="https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/winter-storm/frozen-pipes.html" target="_blank" rel="noopener">American Red Cross, frozen pipes</a></p>
 
- <!-- CTA -->
- <div class="cta-block">
- <h3>Thinking About Listing This Winter?</h3>
- <p>We&rsquo;ll give you a realistic price for today&rsquo;s market, a spring comparison, and a plan for getting your home ready, so you can decide on timing with real numbers.</p>
- <div class="btn-group">
- <a href="/services/free-home-valuation/" class="btn btn-white">Get a Free Home Valuation →</a>
- <a href="/schedule/" class="btn btn-outline">Book a Call With Our Team</a>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a listing agent</h2>
+ <p>Tell us about your home and your timing. A Your Realty Link listing agent will follow up with next steps, no pressure.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="seller">
+ <input type="hidden" name="source_page" value="blog/selling-a-house-in-winter-indianapolis">
+ <input type="hidden" name="interest_type" value="Sell a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">Anything we should know?</label>
+ <textarea id="ec-msg" name="message" placeholder="Address, timing, questions"></textarea>
+ <button type="submit">Talk to a listing agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+</section>
+<!-- /END-CTA -->
 
  <hr class="divider">
  <h3>Related Resources</h3>
@@ -639,6 +663,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

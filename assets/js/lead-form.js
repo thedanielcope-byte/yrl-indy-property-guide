@@ -218,6 +218,9 @@
         continue;
       }
       data[el.name] = el.value;
+      // Other fields with data-note (e.g. "Moving from", "Timeframe") also ride along in the
+      // message, since capture-lead keeps only its fixed fields.
+      if (el.getAttribute('data-note') && el.value.trim()) notes.push(el.getAttribute('data-note') + ': ' + el.value.trim());
     }
     if (data.company) notes.unshift('Current brokerage: ' + data.company);
     if (notes.length) data.message = (data.message ? data.message + '\n' : '') + notes.join('\n');

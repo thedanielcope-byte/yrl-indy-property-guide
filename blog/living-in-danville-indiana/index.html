@@ -248,6 +248,12 @@
  <!-- section -->
  
 <figure class="market-snapshot" style="margin:24px auto;max-width:480px;text-align:center;"><a href="/market-updates/"><img src="/assets/img/market-reports/latest/hendricks-county.png" alt="Hendricks County real estate market snapshot — median price, closed sales, days on market, and months of supply" loading="lazy" style="width:100%;height:auto;border-radius:16px;box-shadow:0 8px 26px rgba(0,0,0,.10);"></a><figcaption style="font-size:13px;color:#6e6e70;margin-top:8px;">Current Hendricks County market &middot; Source: MIBOR. <a href="/market-updates/">Full report &rarr;</a></figcaption></figure>
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Shopping in Danville?</strong> Browse active MLS listings there.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/?q=Danville">See homes for sale in Danville &rarr;</a><a class="page-cta-alt" href="/services/free-home-valuation/">Selling? See what your home is worth</a></div>
+</div>
+<!-- /PAGE-CTA -->
 <h2 id="character">The Town’s Character</h2>
  <p>Danville has one of the strongest small-city downtowns in the Indianapolis metro, and it is impossible to miss the reason: the Hendricks County Courthouse, a Romanesque limestone landmark completed in 1914, towers over a square ringed with restored brick storefronts. Independent restaurants like the long-running Mayberry Cafe and Frank’s, plus shops, breweries, and the historic Royal Theater for live entertainment, keep the square busy day and night.</p>
  <p>Beyond downtown, Ellis Park offers a pool, sports, and event space, and the Vandalia Trail along the historic National Road adds walking and biking miles. The Hendricks County 4-H Fair, the Mayberry Festival, and the fall Heartland Apple Festival at nearby Beasley’s Orchard keep the calendar full. To see how the housing fits around all this, browse our <a href="/cities/hendricks-county/danville-indiana-real-estate/">Danville real estate</a> guide.</p>
@@ -284,15 +290,32 @@
  <details class="faq-item"><summary>What schools serve Danville?</summary><div class="faq-answer"><p>Danville is served by the Danville Community School Corporation, including Danville Community High School, Danville Community Middle School, and feeder elementary schools known for strong academics and athletics.</p></div></details>
  <details class="faq-item"><summary>How far is Danville from Indianapolis?</summary><div class="faq-answer"><p>US-36 runs straight east into the metro, so downtown Indianapolis is about 20 miles and roughly 30 minutes away, with Avon and Brownsburg only 10 to 15 minutes east.</p></div></details>
 
- <!-- CTA -->
- <div class="cta-block">
- <h3>Thinking About Living in Danville?</h3>
- <p>Our team will help you compare Danville with nearby Hendricks County towns, find the right neighborhood, and move with confidence. Start with a free home valuation or reach out with your questions.</p>
- <div class="btn-group">
- <a href="/services/free-home-valuation/" class="btn btn-white" target="_blank" rel="noopener">Get a Free Home Valuation →</a>
- <a href="/contact/" class="btn btn-outline">Talk to Our Team</a>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to an agent who works Danville</h2>
+ <p>Buying or selling in Danville? Tell us what you have in mind and a Your Realty Link agent who knows the area will get back to you.</p>
+ <form class="ipg-lead-form" data-form-type="city">
+ <input type="hidden" name="source_page" value="blog/living-in-danville-indiana">
+ <input type="hidden" name="interest_type" value="Real Estate in Danville">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What do you have in mind?</label>
+ <textarea id="ec-msg" name="message" placeholder="Buying, selling, timing, questions"></textarea>
+ <button type="submit">Talk to a local agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+</section>
+<!-- /END-CTA -->
 
  <hr class="divider">
  <h3>Related Resources</h3>
@@ -438,6 +461,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

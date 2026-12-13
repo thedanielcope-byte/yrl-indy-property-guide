@@ -33,6 +33,7 @@ jobs:
       - name: Build published blog posts
         run: |
           python3 build-blog.py
+          python3 inject_page_cta.py   # one early box + one end CTA per page type (C-4); before inject_lead_form_js
           python3 inject_gtag.py   # re-add GA4 tag to newly generated blog pages
           python3 inject_lead_form_js.py   # pages with a lead form must load lead-form.js
           python3 inject_favicon.py   # re-add favicon tags to regenerated pages

@@ -245,6 +245,12 @@
  <p>Your offer was accepted &mdash; congratulations! You're now &ldquo;under contract,&rdquo; and a clock starts ticking on a handful of important steps. This is where a good agent earns their keep, because the under-contract period is full of details and a few possible surprises. Here's what to expect, and how we protect you through it. This is Step 3 of the <a href="/services/home-buying-process/">home buying process</a>.</p>
 
  <!-- section -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Ready to look at homes?</strong> Search active MLS listings across Central Indiana.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/">Search homes &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
  <h2 id="inspection">The Home Inspection</h2>
  <p>Within days of going under contract, you'll schedule an independent <strong><a href="/glossary/home-inspection/" class="gloss-link">home inspection</a></strong>. A licensed inspector examines the roof, foundation, systems, and more, then gives you a detailed report. This is your window to learn what you're really buying &mdash; and, if needed, to renegotiate. We connect you with <a href="/vendors/#home-inspectors">trusted local inspectors</a>.</p>
 
@@ -271,15 +277,34 @@
  <details class="faq-item"><summary>Do I have to use the inspector my agent suggests?</summary><div class="faq-answer"><p>No. You choose your inspector. We keep a list of trusted, licensed local inspectors as a convenience, but you're free to hire anyone. What matters is getting a thorough, independent inspection.</p></div></details>
  <details class="faq-item"><summary>What happens if the appraisal comes in low?</summary><div class="faq-answer"><p>A low appraisal doesn't automatically kill the deal. You can renegotiate the price, make up the difference in cash, ask the seller to meet in the middle, or dispute the appraisal. We'll advise on the best move for your situation.</p></div></details>
 
- <!-- CTA -->
- <div class="cta-block">
- <h3>Under Contract and Have Questions?</h3>
- <p>Every home and every inspection is different. Lean on us to interpret the report, negotiate repairs, and keep your closing on track.</p>
- <div class="btn-group">
- <a href="/services/home-buying-process/" class="btn btn-white" target="_blank" rel="noopener">See the Full Buying Process →</a>
- <a href="/vendors/#home-inspectors" class="btn btn-outline">Find a Home Inspector</a>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a buyer&rsquo;s agent</h2>
+ <p>Tell us what you&rsquo;re looking for (area, budget, timing) and a Your Realty Link buyer&rsquo;s agent will follow up.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="buyer">
+ <input type="hidden" name="source_page" value="blog/home-inspection-under-contract-what-to-expect-indianapolis">
+ <input type="hidden" name="interest_type" value="Buy a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What are you looking for?</label>
+ <textarea id="ec-msg" name="message" placeholder="Area, budget, timing"></textarea>
+ <button type="submit">Talk to a buyer&rsquo;s agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+ <p class="end-cta-more">Related: <a href="/services/home-buying-process/">See the Full Buying Process</a> &middot; <a href="/vendors/#home-inspectors">Find a Home Inspector</a></p>
+</section>
+<!-- /END-CTA -->
 
  <hr class="divider">
  <h3>Related Resources</h3>
@@ -423,6 +448,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

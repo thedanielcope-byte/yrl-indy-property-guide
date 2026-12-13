@@ -359,6 +359,12 @@
  </dl>
 </div>
 <!-- QA-END -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Thinking about selling?</strong> See what your home could sell for in today&rsquo;s market.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/services/free-home-valuation/">Get a free home valuation &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
 
 <p>Maybe you inherited a house you can&rsquo;t take care of from out of state. Maybe you&rsquo;re a landlord who&rsquo;s done, or the home needs a roof, a furnace and a kitchen you don&rsquo;t have the money or the energy for. Selling <a href="/glossary/as-is-sale/">as-is</a> is a normal, legitimate way to sell a house in Indiana, and you have more options than the &ldquo;we buy houses&rdquo; signs suggest. Here&rsquo;s what as-is means under Indiana law, how listing as-is compares with taking a cash offer, and how to come out ahead either way.</p>
  <p><em>This is general information, not legal advice; talk to a real estate attorney about your situation.</em> Statute references are to the 2026 Indiana Code.</p>
@@ -488,15 +494,33 @@
 
  <p style="font-size:.85rem;color:var(--gray);">Sources: <a href="https://codes.findlaw.com/in/title-32-property/in-code-sect-32-21-5-1.html" target="_blank" rel="noopener">IC 32-21-5-1, disclosure law and exemptions</a> &middot; <a href="https://codes.findlaw.com/in/title-32-property/in-code-sect-32-21-5-10.html" target="_blank" rel="noopener">IC 32-21-5-10, delivery before an offer is accepted</a> &middot; <a href="https://codes.findlaw.com/in/title-32-property/in-code-sect-32-21-16-5-3.html" target="_blank" rel="noopener">IC 32-21-16.5-3, unlicensed real estate solicitor</a> &middot; <a href="https://codes.findlaw.com/in/title-32-property/in-code-sect-32-21-16-5-4.html" target="_blank" rel="noopener">IC 32-21-16.5-4, required disclosure</a> &middot; <a href="https://codes.findlaw.com/in/title-32-property/in-code-sect-32-21-16-5-6.html" target="_blank" rel="noopener">IC 32-21-16.5-6, right to cancel and enforcement</a> &middot; <a href="https://forms.in.gov/Download.aspx?id=16805" target="_blank" rel="noopener">State of Indiana forms catalog, State Form 46234</a> &middot; <a href="https://www.hud.gov/sites/dfiles/SFH/documents/Handbook-4000-1-Overview.pdf" target="_blank" rel="noopener">HUD Handbook 4000.1 overview</a> &middot; <a href="https://www.hud.gov/program_offices/housing/sfh/203k/203k--df" target="_blank" rel="noopener">HUD 203(k) rehabilitation mortgage insurance</a> &middot; <a href="https://www.epa.gov/lead/real-estate-disclosure" target="_blank" rel="noopener">EPA, lead-based paint real estate disclosure</a> &middot; <a href="/blog/how-long-does-it-take-to-close-on-a-house-in-indiana/">How long it takes to close in Indiana</a></p>
 
- <!-- CTA -->
- <div class="cta-block">
- <h3>Thinking About Selling As-Is?</h3>
- <p>We&rsquo;ll show you what the house is worth as-is, what cash buyers are likely to offer, and what you&rsquo;d net either way, so you can decide with real numbers.</p>
- <div class="btn-group">
- <a href="/services/free-home-valuation/" class="btn btn-white">Get Your As-Is Value →</a>
- <a href="/schedule/" class="btn btn-outline">Book a Call With Our Team</a>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a listing agent</h2>
+ <p>Tell us about your home and your timing. A Your Realty Link listing agent will follow up with next steps, no pressure.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="seller">
+ <input type="hidden" name="source_page" value="blog/selling-a-house-as-is-in-indiana">
+ <input type="hidden" name="interest_type" value="Sell a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">Anything we should know?</label>
+ <textarea id="ec-msg" name="message" placeholder="Address, timing, questions"></textarea>
+ <button type="submit">Talk to a listing agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+</section>
+<!-- /END-CTA -->
 
  <hr class="divider">
  <h3>Related Resources</h3>
@@ -644,6 +668,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

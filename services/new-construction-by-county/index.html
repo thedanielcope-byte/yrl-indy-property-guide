@@ -287,6 +287,12 @@
  </dl>
 </div>
 <!-- QA-END -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Ready to look at homes?</strong> Search active MLS listings across Central Indiana.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/">Search homes &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
 
  <div class="service-wrap">
 
@@ -398,15 +404,6 @@
  <p>Many buyers walk into a model home alone, sign the builder's contract, and don't realize until later what they missed. Your Realty Link prevents that. Our team has worked with buyers purchasing new construction across all four of these counties and knows the builders, the communities, and the contract terms you need to watch for. We're a MIBOR-member brokerage with access to every new-construction listing on the Indiana MLS, plus direct relationships with builder sales teams across <a href="/indianapolis-real-estate/">Central Indiana</a>. Builders typically pay our compensation, and our only goal is making sure you get the best possible home at the best possible price with the fewest possible headaches.</p>
 
  <!-- PRIMARY CTA -->
- <div class="cta-block">
- <h3>Ready to Explore New Construction?</h3>
- <p>Call us before you visit your first model home. Having representation from the start protects your negotiating position.</p>
- <div class="btn-group">
- <a href="tel:3179977404" class="btn btn-white">Call 317-997-7404</a>
- <a href="/contact/" class="btn btn-outline">Send a Message &rarr;</a>
- <a href="/services/new-construction/" class="btn btn-outline" target="_blank" rel="noopener">Search New Homes on YRL &rarr;</a>
- </div>
- </div>
 
  <!-- FAQ -->
  <section class="faq-section">
@@ -442,14 +439,6 @@
  </section>
 
  <!-- SECONDARY CTA -->
- <div class="cta-block cta-block-light">
- <h3>Learn More About New Construction Buying</h3>
- <p>Read our full guide to buying new construction in Central Indiana, or learn about our builder representation services.</p>
- <div class="btn-group">
- <a href="/services/new-construction/" class="btn btn-primary">New Construction Guide</a>
- <a href="/services/builder-representation/" class="btn btn-outline">Builder Representation</a>
- </div>
- </div>
 
  <!-- INTERNAL LINKS -->
  <hr class="divider">
@@ -466,32 +455,36 @@
 
 <!-- ══ FOOTER ══ -->
 
-<section class="cta-form-section">
- <div class="container">
- <h2>Ready to Take the Next Step?</h2>
- <p>Fill out the form below and a Your Realty Link agent will reach out — no obligation, no pressure.</p>
- <form class="ipg-lead-form">
+<!-- END-CTA -->
+<div class="container" style="max-width:860px;">
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a buyer&rsquo;s agent</h2>
+ <p>Tell us what you&rsquo;re looking for (area, budget, timing) and a Your Realty Link buyer&rsquo;s agent will follow up.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="buyer">
  <input type="hidden" name="source_page" value="services/new-construction-by-county">
- <input type="hidden" name="interest_type" value="New Construction Buyer">
+ <input type="hidden" name="interest_type" value="Buy a Home">
  <div class="form-row">
  <div>
- <label for="sv-name">Name *</label>
- <input type="text" id="sv-name" name="name" required placeholder="Your name">
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
  </div>
  <div>
- <label for="sv-phone">Phone *</label>
- <input type="tel" id="sv-phone" name="phone" required placeholder="317-555-1234">
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
- <label for="sv-email">Email *</label>
- <input type="email" id="sv-email" name="email" required placeholder="you@example.com">
- <label for="sv-message">How can we help?</label>
- <textarea id="sv-message" name="message" placeholder="Which county or community are you interested in?"></textarea>
- <button type="submit">Send Message &rarr;</button>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What are you looking for?</label>
+ <textarea id="ec-msg" name="message" placeholder="Area, budget, timing"></textarea>
+ <button type="submit">Talk to a buyer&rsquo;s agent &rarr;</button>
  <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
  </form>
- </div>
+ <p class="end-cta-more">Related: <a href="/services/new-construction/">Search New Homes on YRL</a> &middot; <a href="/services/builder-representation/">Builder Representation</a></p>
 </section>
+</div>
+<!-- /END-CTA -->
 
 <!-- KEY-TERMS -->
  <hr class="divider">

@@ -245,6 +245,12 @@
  <p><a href="/glossary/closing-day/" class="gloss-link">Closing day</a> is the moment it all becomes real &mdash; you sign, you pay, and you get the keys. It's exciting, and if you know what's coming, it's smooth and low-stress. Here's exactly what happens when you close on a home in Central Indiana, and how to be ready. This is Step 4 of the <a href="/services/home-buying-process/">home buying process</a>.</p>
 
  <!-- section -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Ready to look at homes?</strong> Search active MLS listings across Central Indiana.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/">Search homes &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
  <h2 id="walkthrough">The Final Walkthrough</h2>
  <p>Usually within 24 hours of closing, you and your agent do a <strong><a href="/glossary/final-walk-through/" class="gloss-link">final walkthrough</a></strong>. You're confirming the home is in the agreed condition, agreed-upon repairs were made, and nothing new has gone wrong since the inspection. It's not another inspection &mdash; it's a last check that you're getting what you're paying for.</p>
 
@@ -270,15 +276,34 @@
  <details class="faq-item"><summary>Can I close remotely or do a mobile signing?</summary><div class="faq-answer"><p>Often, yes. Many closings can be handled with a mobile notary or remote online notarization, which is especially helpful for relocating buyers. Ask the title company what's available for your transaction.</p></div></details>
  <details class="faq-item"><summary>When do I actually get the keys?</summary><div class="faq-answer"><p>In most Indiana transactions, possession &mdash; and the keys &mdash; transfer at closing once the sale records and funds disburse. If the contract calls for a rent-back or delayed possession, that's spelled out in advance.</p></div></details>
 
- <!-- CTA -->
- <div class="cta-block">
- <h3>Closing Soon? We&#x27;ll Get You to the Finish Line</h3>
- <p>From the final walkthrough to the keys in your hand, we make sure closing day goes smoothly. Have questions? We're one call away.</p>
- <div class="btn-group">
- <a href="/services/home-buying-process/" class="btn btn-white" target="_blank" rel="noopener">See the Full Buying Process →</a>
- <a href="/services/closing-costs-buyers/" class="btn btn-outline">Buyer Closing Costs</a>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a buyer&rsquo;s agent</h2>
+ <p>Tell us what you&rsquo;re looking for (area, budget, timing) and a Your Realty Link buyer&rsquo;s agent will follow up.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="buyer">
+ <input type="hidden" name="source_page" value="blog/closing-day-what-to-expect-buying-a-home-indianapolis">
+ <input type="hidden" name="interest_type" value="Buy a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What are you looking for?</label>
+ <textarea id="ec-msg" name="message" placeholder="Area, budget, timing"></textarea>
+ <button type="submit">Talk to a buyer&rsquo;s agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+ <p class="end-cta-more">Related: <a href="/services/home-buying-process/">See the Full Buying Process</a> &middot; <a href="/services/closing-costs-buyers/">Buyer Closing Costs</a></p>
+</section>
+<!-- /END-CTA -->
 
  <hr class="divider">
  <h3>Related Resources</h3>
@@ -422,6 +447,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

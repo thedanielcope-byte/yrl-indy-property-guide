@@ -244,6 +244,12 @@
  <p>You have found a few Indianapolis homes worth a closer look. Do you spend your Saturday driving to open houses, or tour them from your couch on a video call? In 2026, both are real options — and the best answer usually depends on where you are in your search, how far away the homes are, and how much time you have. This guide breaks down the honest pros and cons of <strong>traditional in-person open houses</strong> versus <strong>virtual open houses</strong>, so you can use each one where it actually helps. If you would rather just talk it through, our team hosts <a href="/services/open-houses/">both kinds of showings</a> across Central Indiana.</p>
 
  <!-- section -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Ready to look at homes?</strong> Search active MLS listings across Central Indiana.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/">Search homes &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
  <h2 id="traditional">What a Traditional Open House Gives You</h2>
  <p>A traditional open house is the classic version: a listed home opened to the public for a couple of hours, usually on a weekend, where anyone can walk through without an appointment. Its biggest advantage is simple — you are actually there. You feel the flow between rooms, the ceiling height, how the light falls in the afternoon, the sounds of the street, and whether the layout fits how you really live. Photos and video can hide all of that.</p>
  <p>In-person open houses are especially good early in your search, when you are still figuring out neighborhoods and what your budget buys. You can tour several homes in an afternoon and compare them while the details are fresh. The trade-off: you are locked into the host's day and time, you have to travel, and the agent running it works for the seller — not for you.</p>
@@ -269,15 +275,34 @@
  <details class="faq-item"><summary>Do I have to pay for a virtual showing?</summary><div class="faq-answer"><p>No. Like a traditional open house, a private live-video showing from Your Realty Link is free. Just tell us which home you want to see and we will set up a time.</p></div></details>
  <details class="faq-item"><summary>Which is better if I am relocating to Indianapolis?</summary><div class="faq-answer"><p>Virtual showings are a huge help for relocation buyers. You can tour many homes remotely, shortlist the best, and save your in-person trip for the true contenders. See our relocation guidance for more.</p></div></details>
 
- <!-- CTA -->
- <div class="cta-block">
- <h3>See Any Home — In Person or on Video</h3>
- <p>Tell us which Central Indiana homes you want to tour, and we will set up an in-person visit or a private live-video showing — whichever fits your life.</p>
- <div class="btn-group">
- <a href="/services/open-houses/" class="btn btn-white" target="_blank" rel="noopener">Request a Showing →</a>
- <a href="/contact/" class="btn btn-outline">Talk to Our Team</a>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a buyer&rsquo;s agent</h2>
+ <p>Tell us what you&rsquo;re looking for (area, budget, timing) and a Your Realty Link buyer&rsquo;s agent will follow up.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="buyer">
+ <input type="hidden" name="source_page" value="blog/traditional-vs-virtual-open-houses-indianapolis">
+ <input type="hidden" name="interest_type" value="Buy a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What are you looking for?</label>
+ <textarea id="ec-msg" name="message" placeholder="Area, budget, timing"></textarea>
+ <button type="submit">Talk to a buyer&rsquo;s agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+ <p class="end-cta-more">Related: <a href="/services/open-houses/">Request a Showing</a></p>
+</section>
+<!-- /END-CTA -->
 
  <hr class="divider">
  <h3>Related Resources</h3>
@@ -421,6 +446,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

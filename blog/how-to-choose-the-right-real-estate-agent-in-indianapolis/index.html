@@ -266,6 +266,12 @@
  <p>Indiana has tens of thousands of licensed real estate agents. The Indianapolis metro area alone has a large and active pool of agents working in residential real estate. So how do you find the right one? The honest answer is that the process of choosing a <strong>real estate agent in Indianapolis</strong> deserves more intentionality than most buyers and sellers give it. People spend weeks researching cars or televisions and pick their agent in a 15-minute conversation. Given that real estate is the largest financial transaction most people ever make, that imbalance is worth correcting. This guide is our attempt to give you the framework to choose well — regardless of whether that means working with Your Realty Link or someone else.</p>
 
  <!-- SECTION 1 -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Ready to look at homes?</strong> Search active MLS listings across Central Indiana.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/">Search homes &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
  <h2 id="why-choice-matters">Why Your Agent Choice Matters More Than You Think</h2>
  <p>The difference between a good agent and a mediocre one is not just about personality or likability. It shows up in real, measurable ways: the price you get for your home, the price you pay for a home you're buying, how smoothly the transaction navigates inspection issues and financing <a href="/glossary/contingency/" class="gloss-link">contingencies</a>, and whether the deal closes at all.</p>
  <p>A skilled listing agent knows how to price a home strategically — not just look at comps and pick a number, but understand buyer psychology and market timing well enough to generate maximum competition. A skilled buyer's agent knows how to write an offer that wins in a competitive situation without overpaying, and how to negotiate inspection items in a way that protects your interests without killing the deal.</p>
@@ -332,14 +338,33 @@
  <!-- /POST-FAQ -->
 
  <!-- CTA BLOCK -->
- <div class="cta-block">
- <h3>Ready to Connect with a Local Indianapolis Agent?</h3>
- <p>Your Realty Link serves buyers and sellers across Central Indiana. Contact us for a no-pressure consultation — or browse active listings to start your search.</p>
- <div class="btn-group">
- <a href="/contact/" class="btn btn-white">Contact Your Realty Link →</a>
- <a href="/search/" class="btn btn-outline" target="_blank" rel="noopener">Search Indianapolis Homes</a>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a buyer&rsquo;s agent</h2>
+ <p>Tell us what you&rsquo;re looking for (area, budget, timing) and a Your Realty Link buyer&rsquo;s agent will follow up.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="buyer">
+ <input type="hidden" name="source_page" value="blog/how-to-choose-the-right-real-estate-agent-in-indianapolis">
+ <input type="hidden" name="interest_type" value="Buy a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What are you looking for?</label>
+ <textarea id="ec-msg" name="message" placeholder="Area, budget, timing"></textarea>
+ <button type="submit">Talk to a buyer&rsquo;s agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+</section>
+<!-- /END-CTA -->
 
  <!-- INTERNAL LINKS -->
  <hr class="divider">
@@ -398,9 +423,9 @@
 
  <!-- Contact -->
  <div class="sidebar-card">
- <div class="sidebar-card-header">Talk to Daniel</div>
+ <div class="sidebar-card-header">Talk to Our Team</div>
  <div class="sidebar-card-body">
- <p>Ready to connect with a local Indianapolis real estate expert? Reach Daniel directly — no scripts, no pressure.</p>
+ <p>Ready to connect with a local Indianapolis real estate expert? Reach our team directly — no scripts, no pressure.</p>
  <ul class="contact-list">
  <li><span class="icon">📞</span> <a href="tel:3179977404">317-997-7404</a></li>
  <li><span class="icon">✉️</span> <a href="mailto:indy@yourrealtylink.com">indy@yourrealtylink.com</a></li>
@@ -503,6 +528,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

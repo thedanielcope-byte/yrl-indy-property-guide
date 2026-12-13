@@ -364,6 +364,12 @@
  </dl>
 </div>
 <!-- QA-END -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Thinking about selling?</strong> See what your home could sell for in today&rsquo;s market.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/services/free-home-valuation/">Get a free home valuation &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
 
 <p>Moving out of state from Indianapolis means juggling two big projects at once: starting over somewhere new and selling the house you&rsquo;re leaving behind. The good news is that it&rsquo;s practical to sell an Indiana home from a distance. Here&rsquo;s how to decide on timing, close without flying back, keep an empty house safe, and understand the tax rules before you go.</p>
  <p><em>This is general information, not legal, tax or lending advice. Talk to a tax professional, real estate attorney or lender about your own situation.</em> Statute references are to the 2026 Indiana Code; federal tax references are to IRS Publication 523 (for 2025 returns).</p>
@@ -481,15 +487,33 @@
 
  <p style="font-size:.85rem;color:var(--gray);">Sources: <a href="https://www.irs.gov/publications/p523" target="_blank" rel="noopener">IRS Publication 523, Selling Your Home (for 2025 returns)</a> &middot; <a href="https://www.irs.gov/taxtopics/tc701" target="_blank" rel="noopener">IRS Tax Topic 701, Sale of your home</a> &middot; <a href="https://www.irs.gov/pub/irs-drop/n-26-10.pdf" target="_blank" rel="noopener">IRS Notice 2026-10 (moving expense disallowance made permanent)</a> &middot; <a href="https://www.irs.gov/taxtopics/tc455" target="_blank" rel="noopener">IRS Topic 455, Moving expenses for the Armed Forces and Intelligence Community</a> &middot; <a href="https://www.irs.gov/publications/p15b" target="_blank" rel="noopener">IRS Publication 15-B (2026), moving expense reimbursements</a> &middot; <a href="https://codes.findlaw.com/in/title-33-courts-and-court-officers/in-code-sect-33-42-17-2/" target="_blank" rel="noopener">IC 33-42-17-2, remote notary registration</a> &middot; <a href="https://codes.findlaw.com/in/title-33-courts-and-court-officers/in-code-sect-33-42-17-3/" target="_blank" rel="noopener">IC 33-42-17-3, remote notarial acts</a> &middot; <a href="https://codes.findlaw.com/in/title-33-courts-and-court-officers/in-code-sect-33-42-9-8/" target="_blank" rel="noopener">IC 33-42-9-8, notarial acts in another state</a> &middot; <a href="https://codes.findlaw.com/in/title-30-trusts-and-fiduciaries/in-code-sect-30-5-3-3/" target="_blank" rel="noopener">IC 30-5-3-3, recording a power of attorney</a> &middot; <a href="https://codes.findlaw.com/in/title-6-taxation/in-code-sect-6-1-1-12-37.html" target="_blank" rel="noopener">IC 6-1.1-12-37, homestead deduction and change in use</a> &middot; <a href="https://www.in.gov/dlgf/files/2026-memos/260527-Cockerill-Memo-Legislation-Affecting-Deductions-Credits-and-Exemptions.pdf" target="_blank" rel="noopener">Indiana DLGF memo on 2026 legislation (HEA 1210), May 27, 2026</a> &middot; <a href="https://codes.findlaw.com/in/title-32-property/in-code-sect-32-21-5-10.html" target="_blank" rel="noopener">IC 32-21-5-10, seller's disclosure before an offer is accepted</a> &middot; <a href="https://secure.in.gov/oucc/watersewer/tips-and-publications/preventing-frozen-pipes" target="_blank" rel="noopener">Indiana Office of Utility Consumer Counselor, preventing frozen pipes</a> &middot; <a href="https://www.irmi.com/articles/expert-commentary/managing-the-risks-of-a-vacant-home" target="_blank" rel="noopener">IRMI, Managing the Risks of a Vacant Home</a> &middot; <a href="https://www.northamerican.com/corporate-relocation/resources/guides/ultimate-guide-to-home-sale-programs" target="_blank" rel="noopener">North American Van Lines, guide to corporate home sale programs</a></p>
 
- <!-- CTA -->
- <div class="cta-block">
- <h3>Moving Out of State?</h3>
- <p>Tell us your moving date and we&rsquo;ll build a plan around it: a realistic price, a prep list, and a team on the ground for showings and closing while you settle in somewhere new.</p>
- <div class="btn-group">
- <a href="/services/free-home-valuation/" class="btn btn-white">Get a Free Home Valuation →</a>
- <a href="/schedule/" class="btn btn-outline">Book a Call With Our Team</a>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a listing agent</h2>
+ <p>Tell us about your home and your timing. A Your Realty Link listing agent will follow up with next steps, no pressure.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="seller">
+ <input type="hidden" name="source_page" value="blog/selling-a-house-when-moving-out-of-state-indianapolis">
+ <input type="hidden" name="interest_type" value="Sell a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">Anything we should know?</label>
+ <textarea id="ec-msg" name="message" placeholder="Address, timing, questions"></textarea>
+ <button type="submit">Talk to a listing agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+</section>
+<!-- /END-CTA -->
 
  <hr class="divider">
  <h3>Related Resources</h3>
@@ -637,6 +661,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

@@ -268,6 +268,12 @@
  <!-- SECTION 1 -->
  
 <figure class="market-snapshot" style="margin:24px auto;max-width:480px;text-align:center;"><a href="/market-updates/"><img src="/assets/img/market-reports/latest/johnson-county.png" alt="Johnson County real estate market snapshot — median price, closed sales, days on market, and months of supply" loading="lazy" style="width:100%;height:auto;border-radius:16px;box-shadow:0 8px 26px rgba(0,0,0,.10);"></a><figcaption style="font-size:13px;color:#6e6e70;margin-top:8px;">Current Johnson County market &middot; Source: MIBOR. <a href="/market-updates/">Full report &rarr;</a></figcaption></figure>
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Thinking about selling?</strong> See what your home could sell for in today&rsquo;s market.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/services/free-home-valuation/">Get a free home valuation &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
 <h2 id="pricing">Price It Right From Day One</h2>
  <p>Nothing kills momentum like an overpriced listing. In the Greenwood market, buyers are active and informed — they've been watching comparable homes for weeks or months, and they know when something is priced above market. An overpriced home doesn't just fail to sell; it actively trains buyers to assume something is wrong with it.</p>
  <p>The right list price isn't the highest number you can imagine — it's the number that creates competition. In a healthy market, a correctly priced home often generates multiple offers that push the final sale price above list. An overpriced home, by contrast, typically ends up with price reductions that signal desperation and ultimately closes below what a well-priced listing would have achieved from the start.</p>
@@ -318,14 +324,33 @@
  <!-- /POST-FAQ -->
 
  <!-- CTA BLOCK -->
- <div class="cta-block">
- <h3>Ready to Sell Your Home in Greenwood?</h3>
- <p>Get a free home valuation from Your Realty Link. Daniel Cope and our Johnson County team will give you a straightforward market analysis and walk you through our full seller marketing plan — no pressure, no obligation.</p>
- <div class="btn-group">
- <a href="/services/free-home-valuation/" class="btn btn-white" target="_blank" rel="noopener">Get My Free Valuation →</a>
- <a href="/contact/" class="btn btn-outline">Talk to Daniel</a>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a listing agent</h2>
+ <p>Tell us about your home and your timing. A Your Realty Link listing agent will follow up with next steps, no pressure.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="seller">
+ <input type="hidden" name="source_page" value="blog/how-to-sell-your-home-fast-in-greenwood-indiana">
+ <input type="hidden" name="interest_type" value="Sell a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">Anything we should know?</label>
+ <textarea id="ec-msg" name="message" placeholder="Address, timing, questions"></textarea>
+ <button type="submit">Talk to a listing agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+</section>
+<!-- /END-CTA -->
 
  <!-- INTERNAL LINKS -->
  <hr class="divider">
@@ -487,6 +512,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

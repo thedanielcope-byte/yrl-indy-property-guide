@@ -244,6 +244,12 @@
  <p>Not long ago, seeing a home meant getting in the car. Today, a growing share of Central Indiana buyers take their first tour without leaving the house — through a <strong>virtual open house</strong>. But virtual can mean several different things, and they are not all equally useful. This guide explains what a virtual open house actually is, the formats you will run into, and how Your Realty Link runs ours as <a href="/services/open-houses/">private, live-video showings</a> so you get a real tour with real answers, wherever you are.</p>
 
  <!-- section -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Ready to look at homes?</strong> Search active MLS listings across Central Indiana.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/">Search homes &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
  <h2 id="definition">What a Virtual Open House Is</h2>
  <p>A virtual open house is simply a way to tour a home remotely, over video, instead of walking through it in person. The goal is the same as a traditional open house — see the home, get your questions answered, and decide whether it is worth pursuing — but you attend from your phone, tablet, or laptop. That means you can tour a Fishers home from a hotel in Denver, or a Greenwood ranch from your office on a break.</p>
 
@@ -268,15 +274,34 @@
  <details class="faq-item"><summary>Can I see any home virtually, or only certain ones?</summary><div class="faq-answer"><p>We can arrange a private live-video showing of essentially any home on the market in Central Indiana, not just our own listings. If it is available to tour, we can show it to you on video.</p></div></details>
  <details class="faq-item"><summary>Is a virtual tour enough to make an offer?</summary><div class="faq-answer"><p>It can be — many buyers, especially those relocating, do exactly that. But whenever possible we recommend an in-person visit (or a trusted local set of eyes) before closing, so there are no surprises. A live-video showing is a strong basis for the decision, and we will always give you our honest read.</p></div></details>
 
- <!-- CTA -->
- <div class="cta-block">
- <h3>Tour a Home From Anywhere</h3>
- <p>Pick a home and a time — one of our agents will walk you through it live, on video, and answer every question in real time.</p>
- <div class="btn-group">
- <a href="/services/open-houses/" class="btn btn-white" target="_blank" rel="noopener">Book a Live-Video Showing →</a>
- <a href="/contact/" class="btn btn-outline">Contact Your Realty Link</a>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a buyer&rsquo;s agent</h2>
+ <p>Tell us what you&rsquo;re looking for (area, budget, timing) and a Your Realty Link buyer&rsquo;s agent will follow up.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="buyer">
+ <input type="hidden" name="source_page" value="blog/what-is-a-virtual-open-house-indianapolis">
+ <input type="hidden" name="interest_type" value="Buy a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What are you looking for?</label>
+ <textarea id="ec-msg" name="message" placeholder="Area, budget, timing"></textarea>
+ <button type="submit">Talk to a buyer&rsquo;s agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+ <p class="end-cta-more">Related: <a href="/services/open-houses/">Book a Live-Video Showing</a></p>
+</section>
+<!-- /END-CTA -->
 
  <hr class="divider">
  <h3>Related Resources</h3>
@@ -420,6 +445,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

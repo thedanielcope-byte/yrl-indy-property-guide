@@ -283,6 +283,12 @@
  </dl>
 </div>
 <!-- QA-END -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Ready to look at homes?</strong> Search active MLS listings across Central Indiana.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/">Search homes &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
 
  <div class="service-wrap">
 
@@ -366,15 +372,6 @@
  <p>Your Realty Link is not a generic residential brokerage that treats investors as an afterthought. Our team understands the difference between a property that looks like a deal and one that actually generates reliable monthly income. We approach every investment property search with the numbers first — cap rate, cash-on-cash return, gross rent multiplier, and realistic expense ratios. We have deep knowledge of rental markets across Marion, Hamilton, Johnson, Hendricks, and Hancock counties, and we stay connected to the local investor community. Whether you're buying your first rental or adding your twentieth unit, Your Realty Link gives you a local partner who thinks like an investor.</p>
 
  <!-- PRIMARY CTA -->
- <div class="cta-block">
- <h3>Ready to Find Your Next Cash Flow Property?</h3>
- <p>Call us to discuss what you're looking for. We'll help you find properties that actually perform.</p>
- <div class="btn-group">
- <a href="tel:3179977404" class="btn btn-white">📞 Call 317-997-7404</a>
- <a href="/contact/" class="btn btn-outline">Send a Message →</a>
- <a href="/search/" class="btn btn-outline" target="_blank" rel="noopener">Search Properties →</a>
- </div>
- </div>
 
  <!-- FAQ -->
  <section class="faq-section">
@@ -410,14 +407,6 @@
  </section>
 
  <!-- SECONDARY CTA -->
- <div class="cta-block cta-block-light">
- <h3>Own a Rental? Get a Free Property Valuation</h3>
- <p>Find out what your current investment property is worth — whether you're thinking about selling, refinancing, or planning a 1031 exchange.</p>
- <div class="btn-group">
- <a href="/services/free-home-valuation/" class="btn btn-primary">Get My Free Valuation</a>
- <a href="/contact/" class="btn btn-outline">Contact Your Realty Link</a>
- </div>
- </div>
 
  <!-- INTERNAL LINKS -->
  <hr class="divider">
@@ -434,32 +423,35 @@
 
 <!-- ══ FOOTER ══ -->
 
-<section class="cta-form-section">
- <div class="container">
- <h2>Ready to Take the Next Step?</h2>
- <p>Fill out the form below and a Your Realty Link agent will reach out — no obligation, no pressure.</p>
- <form class="ipg-lead-form">
+<!-- END-CTA -->
+<div class="container" style="max-width:860px;">
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a buyer&rsquo;s agent</h2>
+ <p>Tell us what you&rsquo;re looking for (area, budget, timing) and a Your Realty Link buyer&rsquo;s agent will follow up.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="buyer">
  <input type="hidden" name="source_page" value="services/cash-flow-properties">
- <input type="hidden" name="interest_type" value="Cash Flow Properties">
+ <input type="hidden" name="interest_type" value="Buy a Home">
  <div class="form-row">
  <div>
- <label for="sv-name">Name *</label>
- <input type="text" id="sv-name" name="name" required placeholder="Your name">
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
  </div>
  <div>
- <label for="sv-phone">Phone *</label>
- <input type="tel" id="sv-phone" name="phone" required placeholder="317-555-1234">
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
- <label for="sv-email">Email *</label>
- <input type="email" id="sv-email" name="email" required placeholder="you@example.com">
- <label for="sv-message">How can we help?</label>
- <textarea id="sv-message" name="message" placeholder="Tell us about your investment goals…"></textarea>
- <button type="submit">Send Message →</button>
- <p class="form-note">No spam · No obligation · We respond personally</p>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What are you looking for?</label>
+ <textarea id="ec-msg" name="message" placeholder="Area, budget, timing"></textarea>
+ <button type="submit">Talk to a buyer&rsquo;s agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
  </form>
- </div>
 </section>
+</div>
+<!-- /END-CTA -->
 
 <!-- KEY-TERMS -->
  <hr class="divider">

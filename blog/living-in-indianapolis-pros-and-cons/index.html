@@ -356,6 +356,12 @@
  </dl>
 </div>
 <!-- QA-END -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Ready to look at homes?</strong> Search active MLS listings across Central Indiana.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/">Search homes &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
 
  <p>People ask us some version of this every week, usually from another state: <em>is Indianapolis actually a good place to live?</em> Here&rsquo;s our honest answer, with real numbers rather than slogans, and the downsides we&rsquo;d want to know about if we were the ones moving. If you&rsquo;ve already decided and want to know <em>where</em> to live, our relocation guide covers the <a href="/blog/moving-to-indianapolis-relocation-guide/">things to know before moving to Indianapolis</a>: the suburbs, schools and buying from out of state.</p>
 
@@ -447,15 +453,34 @@
 
  <p style="font-size:.85rem;color:var(--gray);">Sources: <a href="https://www.census.gov/programs-surveys/popest.html" target="_blank" rel="noopener">U.S. Census Bureau population estimates (2025)</a> &middot; <a href="https://www.census.gov/programs-surveys/acs/news/data-releases/2025/release.html" target="_blank" rel="noopener">American Community Survey 2025</a> &middot; <a href="https://fred.stlouisfed.org/series/RPPALL26900" target="_blank" rel="noopener">BEA Regional Price Parities (2024)</a> &middot; <a href="https://www.in.gov/dor/files/dn01.pdf" target="_blank" rel="noopener">Indiana Department of Revenue, 2026 tax rates</a> &middot; <a href="https://www.in.gov/dlgf/files/user-guides/251113-Fact-Sheet-Circuit-Breaker-Caps.pdf" target="_blank" rel="noopener">Indiana DLGF, property tax caps</a> &middot; <a href="https://www.weather.gov/media/ind/climate/INDnormalschange.pdf" target="_blank" rel="noopener">National Weather Service climate normals</a> &middot; <a href="https://www.ind.com/about/media/media-releases/travelers-name-indy-airport-no-1-for-the-14th-year-in-a-row" target="_blank" rel="noopener">Indianapolis Airport Authority (Feb 2026)</a> &middot; <a href="https://www.indygo.net/blue-line/" target="_blank" rel="noopener">IndyGo</a> &middot; <a href="https://www.walkscore.com/IN/Indianapolis" target="_blank" rel="noopener">Walk Score</a> &middot; home prices: MIBOR REALTOR&reg; Association via our <a href="/blog/indianapolis-market-update-october-2026/">market update</a>.</p>
 
- <!-- CTA -->
- <div class="cta-block">
- <h3>Planning a Move to Central Indiana?</h3>
- <p>Our team helps out-of-state buyers choose the right county and suburb and buy confidently from a distance. Tell us where you're coming from and what matters most.</p>
- <div class="btn-group">
- <a href="/services/relocation-buyers/" class="btn btn-white" target="_blank" rel="noopener">Explore Relocation Services →</a>
- <a href="/contact/" class="btn btn-outline">Talk to Our Team</a>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a buyer&rsquo;s agent</h2>
+ <p>Tell us what you&rsquo;re looking for (area, budget, timing) and a Your Realty Link buyer&rsquo;s agent will follow up.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="buyer">
+ <input type="hidden" name="source_page" value="blog/living-in-indianapolis-pros-and-cons">
+ <input type="hidden" name="interest_type" value="Buy a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What are you looking for?</label>
+ <textarea id="ec-msg" name="message" placeholder="Area, budget, timing"></textarea>
+ <button type="submit">Talk to a buyer&rsquo;s agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+ <p class="end-cta-more">Related: <a href="/services/relocation-buyers/">Explore Relocation Services</a></p>
+</section>
+<!-- /END-CTA -->
 
  <hr class="divider">
  <h3>Related Resources</h3>
@@ -601,6 +626,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

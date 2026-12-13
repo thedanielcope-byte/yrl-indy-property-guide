@@ -360,6 +360,12 @@
  </dl>
 </div>
 <!-- QA-END -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Thinking about selling?</strong> See what your home could sell for in today&rsquo;s market.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/services/free-home-valuation/">Get a free home valuation &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
 
 <p>The homestead deduction is the single biggest property tax break most Indiana homeowners get, and it isn&rsquo;t automatic. You have to file for it, once, with the county auditor. Plenty of buyers assume the <a href="/glossary/title-company/" class="gloss-link">title company</a> handled it at closing and find out a year later, when the first full tax bill arrives, that it didn&rsquo;t happen.</p>
  <p>This guide covers the filing itself: the deadline, what you&rsquo;ll need, and where to file in each of the 17 counties we serve, with links to each county&rsquo;s online form or paper process. For what the deduction is worth and how it&rsquo;s changing through 2031, see our <a href="/blog/indiana-homestead-exemption-lower-property-taxes/">Indiana homestead exemption explainer</a>.</p>
@@ -617,15 +623,34 @@
 
  <p style="font-size:.85rem;color:var(--gray);">Sources: <a href="https://forms.in.gov/Download.aspx?id=6049" target="_blank" rel="noopener">Indiana DLGF, State Form 5473 / Form HC10 (R21 / 7-25)</a> &middot; <a href="https://www.in.gov/dlgf/deductions-and-credits/" target="_blank" rel="noopener">Indiana DLGF, Deductions and Credits</a> &middot; <a href="https://forms.in.gov/Download.aspx?id=10282" target="_blank" rel="noopener">Indiana DLGF, Homestead Deduction Change of Use Form</a> &middot; <a href="#counties">County auditor and treasurer websites for the 17 counties above (checked November 2026)</a></p>
 
- <!-- CTA -->
- <div class="cta-block">
- <h3>Buying a Home in Central Indiana?</h3>
- <p>Our agents walk you through every step, from the offer to closing to making sure your homestead deduction is filed.</p>
- <div class="btn-group">
- <a href="/schedule/" class="btn btn-white">Schedule a Free Consultation &rarr;</a>
- <a href="/services/home-buying-process/" class="btn btn-outline">The Home Buying Process</a>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a listing agent</h2>
+ <p>Tell us about your home and your timing. A Your Realty Link listing agent will follow up with next steps, no pressure.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="seller">
+ <input type="hidden" name="source_page" value="blog/how-to-file-homestead-deduction-indiana-by-county">
+ <input type="hidden" name="interest_type" value="Sell a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">Anything we should know?</label>
+ <textarea id="ec-msg" name="message" placeholder="Address, timing, questions"></textarea>
+ <button type="submit">Talk to a listing agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+ <p class="end-cta-more">Related: <a href="/services/home-buying-process/">The Home Buying Process</a></p>
+</section>
+<!-- /END-CTA -->
 
  <hr class="divider">
  <h3>Related Resources</h3>
@@ -773,6 +798,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

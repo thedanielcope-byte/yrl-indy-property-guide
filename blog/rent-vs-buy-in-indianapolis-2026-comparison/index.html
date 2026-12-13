@@ -273,6 +273,12 @@
  </dl>
 </div>
  <!-- QA-END -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Ready to look at homes?</strong> Search active MLS listings across Central Indiana.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/">Search homes &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
 
 
  <!-- INTRO -->
@@ -336,14 +342,33 @@
  <!-- /POST-FAQ -->
 
  <!-- CTA BLOCK -->
- <div class="cta-block">
- <h3>Ready to See If Buying Makes Sense for You?</h3>
- <p>Browse all active Indianapolis-area listings or reach out to Your Realty Link for a no-pressure conversation about your options. We'll help you compare the real numbers for your situation.</p>
- <div class="btn-group">
- <a href="/search/" class="btn btn-white" target="_blank" rel="noopener">Search Indianapolis Homes &rarr;</a>
- <a href="/contact/" class="btn btn-outline">Contact Your Realty Link</a>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a buyer&rsquo;s agent</h2>
+ <p>Tell us what you&rsquo;re looking for (area, budget, timing) and a Your Realty Link buyer&rsquo;s agent will follow up.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="buyer">
+ <input type="hidden" name="source_page" value="blog/rent-vs-buy-in-indianapolis-2026-comparison">
+ <input type="hidden" name="interest_type" value="Buy a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What are you looking for?</label>
+ <textarea id="ec-msg" name="message" placeholder="Area, budget, timing"></textarea>
+ <button type="submit">Talk to a buyer&rsquo;s agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+</section>
+<!-- /END-CTA -->
 
  <!-- INTERNAL LINKS -->
  <hr class="divider">
@@ -403,7 +428,7 @@
 
  <!-- Contact -->
  <div class="sidebar-card">
- <div class="sidebar-card-header">Talk to Daniel</div>
+ <div class="sidebar-card-header">Talk to Our Team</div>
  <div class="sidebar-card-body">
  <p>Wondering whether to rent or buy? Daniel can walk you through the numbers for your situation &mdash; no pressure.</p>
  <ul class="contact-list">
@@ -508,6 +533,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

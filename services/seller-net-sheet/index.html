@@ -256,6 +256,12 @@
  </dl>
 </div>
 <!-- QA-END -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Thinking about selling?</strong> See what your home could sell for in today&rsquo;s market.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/services/free-home-valuation/">Get a free home valuation &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
 
  <div class="service-wrap">
 
@@ -378,21 +384,7 @@
  </div>
  </details>
 
- <div class="cta-block cta-red">
- <h3>Get Your Free Seller Net Sheet</h3>
- <p>Call us today. We'll prepare your free CMA and seller net sheet — so you know exactly what you'll walk away with before you make any decisions.</p>
- <div class="cta-buttons">
- <a href="tel:3179977404" class="btn btn-white">Call 317-997-7404</a>
- <a href="/contact/" class="btn btn-outline-white">Contact Your Realty Link</a>
- <a href="/schedule/seller-consultation/" class="btn btn-outline-white">📅 Schedule a Free Seller Consultation</a>
- </div>
- </div>
 
- <div class="cta-block cta-light">
- <h3>Start with a Free Home Valuation</h3>
- <p>Your seller net sheet starts with an accurate home valuation. Get yours free from Your Realty Link — no obligation required.</p>
- <a href="/services/free-home-valuation/" class="btn btn-red" target="_blank" rel="noopener">Get My Home's Value →</a>
- </div>
 
  <div class="related-links">
  <h3>Related Services</h3>
@@ -407,32 +399,35 @@
 </div>
 
 
-<section class="cta-form-section">
- <div class="container">
- <h2>Ready to Take the Next Step?</h2>
- <p>Fill out the form below and a Your Realty Link agent will reach out — no obligation, no pressure.</p>
- <form class="ipg-lead-form">
+<!-- END-CTA -->
+<div class="container" style="max-width:860px;">
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a listing agent</h2>
+ <p>Tell us about your home and your timing. A Your Realty Link listing agent will follow up with next steps, no pressure.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="seller">
  <input type="hidden" name="source_page" value="services/seller-net-sheet">
- <input type="hidden" name="interest_type" value="Seller Net Sheet — Know What You'll Walk Away With">
+ <input type="hidden" name="interest_type" value="Sell a Home">
  <div class="form-row">
  <div>
- <label for="sv-name">Name *</label>
- <input type="text" id="sv-name" name="name" required placeholder="Your name">
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
  </div>
  <div>
- <label for="sv-phone">Phone *</label>
- <input type="tel" id="sv-phone" name="phone" required placeholder="317-555-1234">
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
- <label for="sv-email">Email *</label>
- <input type="email" id="sv-email" name="email" required placeholder="you@example.com">
- <label for="sv-message">How can we help?</label>
- <textarea id="sv-message" name="message" placeholder="Tell us about your situation…"></textarea>
- <button type="submit">Send Message →</button>
- <p class="form-note">No spam · No obligation · We respond personally</p>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">Anything we should know?</label>
+ <textarea id="ec-msg" name="message" placeholder="Address, timing, questions"></textarea>
+ <button type="submit">Talk to a listing agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
  </form>
- </div>
 </section>
+</div>
+<!-- /END-CTA -->
 
 <!-- KEY-TERMS -->
  <hr class="divider">

@@ -266,6 +266,12 @@
  <p>Ask ten investors why they own real estate and you'll get ten variations on the same answer: <a href="/glossary/cash-flow/" class="gloss-link">cash flow</a>, appreciation, leverage, and the long-term wealth that comes from owning durable assets. Ask why they chose <strong>multi-family</strong> over single-family rentals and the answer narrows — multiple income streams under one roof, more efficient management, and resilience when a unit goes vacant. Indianapolis has been one of the more approachable markets in the Midwest for this kind of investing, and most of the reasons that have made it appealing are still in place in 2026. This post walks through why investors keep choosing multi-family in Indianapolis, how to think about the numbers, what to watch out for, and where to start.</p>
 
  <!-- SECTION 1 -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Ready to look at homes?</strong> Search active MLS listings across Central Indiana.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/">Search homes &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
  <h2 id="what-counts">What Counts as Multi-Family in Indianapolis</h2>
  <p>Multi-family is any residential property with more than one rentable unit. In practice, that splits into two camps in Indianapolis. <strong>Small multi-family</strong> — duplexes, triplexes, and fourplexes — finances similarly to single-family homes and is the natural entry point for most individual investors. <strong>Five-plus unit</strong> properties cross into commercial financing territory, with different lender requirements, valuation methods, and management expectations.</p>
  <p>This post focuses primarily on the small multi-family segment because it's where most Indianapolis investors actually transact, and where the math is most accessible for someone building their first one to ten doors. The principles scale, but the financing and operational reality shifts at five units.</p>
@@ -328,14 +334,33 @@
  <!-- /POST-FAQ -->
 
  <!-- CTA BLOCK -->
- <div class="cta-block">
- <h3>Thinking About Multi-Family in Indianapolis?</h3>
- <p>Get a confidential conversation about your investment goals, the markets that fit, and properties worth a closer look. No pressure, no obligation.</p>
- <div class="btn-group">
- <a href="/contact/" class="btn btn-white">Contact Your Realty Link →</a>
- <a href="tel:3179977404" class="btn btn-outline">📞 Call 317-997-7404</a>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a buyer&rsquo;s agent</h2>
+ <p>Tell us what you&rsquo;re looking for (area, budget, timing) and a Your Realty Link buyer&rsquo;s agent will follow up.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="buyer">
+ <input type="hidden" name="source_page" value="blog/multi-family-investing-indianapolis">
+ <input type="hidden" name="interest_type" value="Buy a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What are you looking for?</label>
+ <textarea id="ec-msg" name="message" placeholder="Area, budget, timing"></textarea>
+ <button type="submit">Talk to a buyer&rsquo;s agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+</section>
+<!-- /END-CTA -->
 
  <!-- INTERNAL LINKS -->
  <hr class="divider">
@@ -499,6 +524,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

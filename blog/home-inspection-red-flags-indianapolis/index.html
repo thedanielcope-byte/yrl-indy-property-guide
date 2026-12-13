@@ -245,6 +245,12 @@
  <p>Picture yourself in the driveway of a 1920s bungalow in Irvington, keys almost in hand, when the inspector waves you toward the basement. This is the moment a purchase gets real. A <a href="/glossary/home-inspection/">home inspection</a> is your one scheduled chance to look past fresh paint and staging and understand what you are actually buying. In Central Indiana, where the housing stock ranges from century-old near-north-side homes to brand-new builds in Hancock County, knowing which findings are routine and which are true red flags can save you thousands of dollars and a lot of heartache. Here is how to read your inspection like a pro.</p>
 
  <!-- section -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Ready to look at homes?</strong> Search active MLS listings across Central Indiana.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/">Search homes &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
  <h2 id="what-inspection-covers">What a Home Inspection Actually Covers</h2>
  <p>A general home inspection is a top-to-bottom visual review of the home's major systems and structure — roof, foundation, framing, electrical, plumbing, heating and cooling, insulation, drainage, and the visible condition of walls, floors, windows, and doors. The inspector is not tearing open walls; they report on what can be seen and safely accessed.</p>
  <p>You will receive a written report, usually with photos, sorting findings by urgency. Most reports run long and list dozens of items. That length is normal and does not mean the home is a lemon — even a solid house generates a long list because a good inspector documents everything, right down to a loose railing or a worn washer.</p>
@@ -305,15 +311,34 @@
  <details class="faq-item"><summary>Is a home inspection required to buy a home in Indiana?</summary><div class="faq-answer"><p>No, it is not legally required, and a cash buyer can waive it. But it is strongly recommended, because it is your main chance to find costly problems before you are committed.</p></div></details>
  <details class="faq-item"><summary>Should I get a separate radon and sewer test?</summary><div class="faq-answer"><p>Often yes. A general inspection does not always include <a href="/glossary/radon-testing/" class="gloss-link">radon testing</a> or a sewer scope, and both catch expensive Indiana-specific problems. Ask your inspector which add-ons they offer.</p></div></details>
 
- <!-- CTA -->
- <div class="cta-block">
- <h3>Buying a Home in Central Indiana?</h3>
- <p>Your Realty Link represents buyers through inspections, specialist quotes, and repair negotiations, so you go in informed and never alone. Let us put a local expert in your corner.</p>
- <div class="btn-group">
- <a href="/services/buyer-representation/" class="btn btn-white" target="_blank" rel="noopener">Explore Buyer Representation →</a>
- <a href="/contact/" class="btn btn-outline">Contact Your Realty Link</a>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a buyer&rsquo;s agent</h2>
+ <p>Tell us what you&rsquo;re looking for (area, budget, timing) and a Your Realty Link buyer&rsquo;s agent will follow up.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="buyer">
+ <input type="hidden" name="source_page" value="blog/home-inspection-red-flags-indianapolis">
+ <input type="hidden" name="interest_type" value="Buy a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What are you looking for?</label>
+ <textarea id="ec-msg" name="message" placeholder="Area, budget, timing"></textarea>
+ <button type="submit">Talk to a buyer&rsquo;s agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+ <p class="end-cta-more">Related: <a href="/services/buyer-representation/">Explore Buyer Representation</a></p>
+</section>
+<!-- /END-CTA -->
 
  <hr class="divider">
  <h3>Related Resources</h3>
@@ -459,6 +484,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

@@ -266,6 +266,12 @@
  <p>One of the things I love most about selling real estate in Indianapolis is the sheer variety of communities this city offers. Depending on what you're looking for — a walkable street full of local coffee shops, a quiet cul-de-sac where kids ride bikes until dark, a newer subdivision with top-rated schools, or a historic bungalow with character — Indianapolis and its surrounding suburbs have it. The <strong>best neighborhoods in Indianapolis</strong> aren't one-size-fits-all, and that's exactly the point. Whether you're a young professional, a growing family, an empty nester, or an investor, there's a corner of Central Indiana that fits your life. Here's my guide to the neighborhoods I get asked about most — and who each one is best for.</p>
 
  <!-- SECTION 1 -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Ready to look at homes?</strong> Search active MLS listings across Central Indiana.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/">Search homes &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
  <h2 id="broad-ripple">Broad Ripple: Arts, Energy, and Urban Walkability</h2>
  <p>If you want to live somewhere with a pulse, Broad Ripple is hard to beat. Situated in northcentral Indianapolis along the White River and the Monon Trail, Broad Ripple has long been the city's cultural hub — packed with independently owned restaurants, music venues, galleries, and boutiques along its main corridor.</p>
  <p>The neighborhood attracts young professionals, artists, and anyone who wants to walk to dinner and brunch without ever getting in a car. Homes here tend to be a mix of craftsman bungalows, cape cods, and updated ranches, with prices generally ranging from the mid-$200s up through the $400s depending on size and condition. It's not the place for a four-car garage, but if walkability and community feel are high on your list, Broad Ripple delivers.</p>
@@ -322,14 +328,33 @@
  <!-- /POST-FAQ -->
 
  <!-- CTA BLOCK -->
- <div class="cta-block">
- <h3>Ready to Explore Indianapolis Neighborhoods?</h3>
- <p>Browse all active MLS listings in Indianapolis and Central Indiana on the Your Realty Link property search — and call or message us when you're ready to talk through which neighborhoods might be right for you.</p>
- <div class="btn-group">
- <a href="/search/" class="btn btn-white" target="_blank" rel="noopener">Search Indianapolis Homes →</a>
- <a href="/contact/" class="btn btn-outline">Talk to Daniel</a>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a buyer&rsquo;s agent</h2>
+ <p>Tell us what you&rsquo;re looking for (area, budget, timing) and a Your Realty Link buyer&rsquo;s agent will follow up.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="buyer">
+ <input type="hidden" name="source_page" value="blog/best-neighborhoods-to-buy-a-home-in-indianapolis">
+ <input type="hidden" name="interest_type" value="Buy a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What are you looking for?</label>
+ <textarea id="ec-msg" name="message" placeholder="Area, budget, timing"></textarea>
+ <button type="submit">Talk to a buyer&rsquo;s agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+</section>
+<!-- /END-CTA -->
 
  <!-- INTERNAL LINKS -->
  <hr class="divider">
@@ -389,7 +414,7 @@
 
  <!-- Contact -->
  <div class="sidebar-card">
- <div class="sidebar-card-header">Talk to Daniel</div>
+ <div class="sidebar-card-header">Talk to Our Team</div>
  <div class="sidebar-card-body">
  <p>Not sure which neighborhood is right for you? Let's talk through your priorities.</p>
  <ul class="contact-list">
@@ -495,6 +520,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

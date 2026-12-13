@@ -283,6 +283,12 @@
  </dl>
 </div>
 <!-- QA-END -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Ready to look at homes?</strong> Search active MLS listings across Central Indiana.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/">Search homes &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
 
  <div class="service-wrap">
 
@@ -374,15 +380,6 @@
  <p>Building a custom home is a significant financial commitment, and the decisions you make during the process — from lot selection to contract terms to upgrade choices — will affect your home's value and livability for years to come. The Your Realty Link team brings independent, buyer-focused representation to the custom build process. We know the Central Indiana building market, we understand builder contracts, and we're not afraid to push back on terms that don't serve your interests. As a MIBOR brokerage, we also bring every active listing — which matters if you're selling a current home to fund your build, or if you want to compare new construction pricing against existing resale inventory. Your Realty Link is your advocate from the first conversation to the final walkthrough.</p>
 
  <!-- PRIMARY CTA -->
- <div class="cta-block">
- <h3>Thinking About Building?</h3>
- <p>Call us to talk about your custom home plans. We'll help you evaluate builders, lots, and communities — and represent your interests through the entire process.</p>
- <div class="btn-group">
- <a href="tel:3179977404" class="btn btn-white">📞 Call 317-997-7404</a>
- <a href="/contact/" class="btn btn-outline">Send a Message →</a>
- <a href="/services/new-construction/" class="btn btn-outline" target="_blank" rel="noopener">Explore New Construction →</a>
- </div>
- </div>
 
  <!-- FAQ -->
  <section class="faq-section">
@@ -418,14 +415,6 @@
  </section>
 
  <!-- SECONDARY CTA -->
- <div class="cta-block cta-block-light">
- <h3>Need to Sell Before You Build?</h3>
- <p>Many custom home buyers need to sell a current property first. Get a free market analysis to understand your equity and plan your build budget.</p>
- <div class="btn-group">
- <a href="/services/free-home-valuation/" class="btn btn-primary">Get My Free Valuation</a>
- <a href="/contact/" class="btn btn-outline">Contact Your Realty Link</a>
- </div>
- </div>
 
  <!-- INTERNAL LINKS -->
  <hr class="divider">
@@ -443,32 +432,36 @@
 
 <!-- ══ FOOTER ══ -->
 
-<section class="cta-form-section">
- <div class="container">
- <h2>Ready to Take the Next Step?</h2>
- <p>Fill out the form below and a Your Realty Link agent will reach out — no obligation, no pressure.</p>
- <form class="ipg-lead-form">
+<!-- END-CTA -->
+<div class="container" style="max-width:860px;">
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a buyer&rsquo;s agent</h2>
+ <p>Tell us what you&rsquo;re looking for (area, budget, timing) and a Your Realty Link buyer&rsquo;s agent will follow up.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="buyer">
  <input type="hidden" name="source_page" value="services/custom-home-building">
- <input type="hidden" name="interest_type" value="Custom Home Building">
+ <input type="hidden" name="interest_type" value="Buy a Home">
  <div class="form-row">
  <div>
- <label for="sv-name">Name *</label>
- <input type="text" id="sv-name" name="name" required placeholder="Your name">
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
  </div>
  <div>
- <label for="sv-phone">Phone *</label>
- <input type="tel" id="sv-phone" name="phone" required placeholder="317-555-1234">
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
- <label for="sv-email">Email *</label>
- <input type="email" id="sv-email" name="email" required placeholder="you@example.com">
- <label for="sv-message">How can we help?</label>
- <textarea id="sv-message" name="message" placeholder="Tell us about your custom build plans…"></textarea>
- <button type="submit">Send Message →</button>
- <p class="form-note">No spam · No obligation · We respond personally</p>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What are you looking for?</label>
+ <textarea id="ec-msg" name="message" placeholder="Area, budget, timing"></textarea>
+ <button type="submit">Talk to a buyer&rsquo;s agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
  </form>
- </div>
+ <p class="end-cta-more">Related: <a href="/services/new-construction/">Explore New Construction</a></p>
 </section>
+</div>
+<!-- /END-CTA -->
 
 <!-- KEY-TERMS -->
  <hr class="divider">

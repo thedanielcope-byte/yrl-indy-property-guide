@@ -284,6 +284,12 @@
  </dl>
 </div>
 <!-- QA-END -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Thinking about selling?</strong> See what your home could sell for in today&rsquo;s market.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/services/free-home-valuation/">Get a free home valuation &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
 
  <div class="service-wrap">
 
@@ -376,15 +382,6 @@
  <p>Your Realty Link is a boutique-minded brokerage with the resources and local knowledge to market luxury properties at the highest level. Our team provides direct, personal service — you won't be handed off to a junior agent or lost in a large team. We understand the <a href="/indianapolis-luxury-homes/">Indianapolis luxury market</a> intimately, from the estate neighborhoods of Carmel and Zionsville to the waterfront properties along Geist Reservoir. Our commission structure is competitive and transparent, and our marketing investment in your property reflects the caliber of the home. As MIBOR members and strong agent relationships across Central Indiana, we combine broad market reach with the personal, discreet service that luxury sellers expect.</p>
 
  <!-- PRIMARY CTA -->
- <div class="cta-block">
- <h3>Schedule a Private Consultation</h3>
- <p>Call us directly to discuss your luxury property. Your consultation and market analysis are always complimentary and confidential.</p>
- <div class="btn-group">
- <a href="tel:3179977404" class="btn btn-white">Call 317-997-7404</a>
- <a href="/contact/" class="btn btn-outline">Send a Message &rarr;</a>
- <a href="/schedule/seller-consultation/" class="btn btn-outline">Schedule a Consultation</a>
- </div>
- </div>
 
  <!-- FAQ -->
  <section class="faq-section">
@@ -420,14 +417,6 @@
  </section>
 
  <!-- SECONDARY CTA -->
- <div class="cta-block cta-block-light">
- <h3>What Is Your Luxury Home Worth?</h3>
- <p>Get a complimentary, confidential market analysis tailored to your property's unique features and location.</p>
- <div class="btn-group">
- <a href="/services/free-home-valuation/" class="btn btn-primary">Get a Free Valuation</a>
- <a href="/services/home-staging/" class="btn btn-outline">Home Staging Tips</a>
- </div>
- </div>
 
  <!-- INTERNAL LINKS -->
  <hr class="divider">
@@ -445,32 +434,36 @@
 
 <!-- ══ FOOTER ══ -->
 
-<section class="cta-form-section">
- <div class="container">
- <h2>Ready to Take the Next Step?</h2>
- <p>Fill out the form below and a Your Realty Link agent will reach out — no obligation, complete confidentiality.</p>
- <form class="ipg-lead-form">
+<!-- END-CTA -->
+<div class="container" style="max-width:860px;">
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a listing agent</h2>
+ <p>Tell us about your home and your timing. A Your Realty Link listing agent will follow up with next steps, no pressure.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="seller">
  <input type="hidden" name="source_page" value="services/luxury-home-sellers">
- <input type="hidden" name="interest_type" value="Luxury Home Sale">
+ <input type="hidden" name="interest_type" value="Sell a Home">
  <div class="form-row">
  <div>
- <label for="sv-name">Name *</label>
- <input type="text" id="sv-name" name="name" required placeholder="Your name">
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
  </div>
  <div>
- <label for="sv-phone">Phone *</label>
- <input type="tel" id="sv-phone" name="phone" required placeholder="317-555-1234">
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
- <label for="sv-email">Email *</label>
- <input type="email" id="sv-email" name="email" required placeholder="you@example.com">
- <label for="sv-message">Tell us about your property</label>
- <textarea id="sv-message" name="message" placeholder="Property location, approximate value, your timeline..."></textarea>
- <button type="submit">Send Message &rarr;</button>
- <p class="form-note">Confidential &middot; No obligation &middot; We respond personally</p>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">Anything we should know?</label>
+ <textarea id="ec-msg" name="message" placeholder="Address, timing, questions"></textarea>
+ <button type="submit">Talk to a listing agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
  </form>
- </div>
+ <p class="end-cta-more">Related: <a href="/services/home-staging/">Home Staging Tips</a></p>
 </section>
+</div>
+<!-- /END-CTA -->
 
 <!-- KEY-TERMS -->
  <hr class="divider">

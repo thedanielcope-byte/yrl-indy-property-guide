@@ -249,6 +249,12 @@
 
    
 <figure class="market-snapshot" style="margin:24px auto;max-width:480px;text-align:center;"><a href="/market-updates/"><img src="/assets/img/market-reports/latest/marion-county.png" alt="Marion County real estate market snapshot — median price, closed sales, days on market, and months of supply" loading="lazy" style="width:100%;height:auto;border-radius:16px;box-shadow:0 8px 26px rgba(0,0,0,.10);"></a><figcaption style="font-size:13px;color:#6e6e70;margin-top:8px;">Current Marion County market &middot; Source: MIBOR. <a href="/market-updates/">Full report &rarr;</a></figcaption></figure>
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Ready to look at homes?</strong> Search active MLS listings across Central Indiana.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/">Search homes &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
 <h2 id="appeal">Why Historic Downtown Living Appeals to Indy Buyers</h2>
    <p>Downtown Indianapolis's historic neighborhoods offer a lifestyle built around walkability and character. Residents live within steps of independent restaurants, coffee shops, galleries, and cultural venues, and many commute downtown on foot or by bike. The homes themselves &mdash; restored Victorians, brick rowhomes, and worker's cottages &mdash; carry architectural detail that new construction rarely matches.</p>
    <p>These neighborhoods draw a particular kind of buyer: young professionals, downtown workers, empty-nesters trading a large suburban home for a walkable address, and anyone who values the energy of urban living. Because inventory in these protected districts is limited, well-presented homes tend to move quickly.</p>
@@ -293,14 +299,33 @@
    <details class="faq-item"><summary>What is the oldest historic district in Indianapolis?</summary><div class="faq-answer"><p>Lockerbie Square is the oldest intact historic district in Indianapolis, with cobblestone streets, brick sidewalks, and preserved 19th-century homes. It is also home to the James Whitcomb Riley House museum.</p></div></details>
    <!-- /POST-FAQ -->
 
-   <div class="cta-block">
-   <h3>Ready to Explore Downtown Indianapolis?</h3>
-   <p>Tell us which historic neighborhoods you're drawn to and we'll send matching listings plus honest guidance on each district. No pressure, just local expertise.</p>
-   <div class="btn-group">
-   <a href="/search/" class="btn btn-white" target="_blank" rel="noopener">Search Indianapolis Homes &rarr;</a>
-   <a href="/contact/" class="btn btn-outline">Contact Your Realty Link</a>
-   </div>
-   </div>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a buyer&rsquo;s agent</h2>
+ <p>Tell us what you&rsquo;re looking for (area, budget, timing) and a Your Realty Link buyer&rsquo;s agent will follow up.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="buyer">
+ <input type="hidden" name="source_page" value="blog/downtown-indianapolis-historic-neighborhoods-guide">
+ <input type="hidden" name="interest_type" value="Buy a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
+ </div>
+ </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What are you looking for?</label>
+ <textarea id="ec-msg" name="message" placeholder="Area, budget, timing"></textarea>
+ <button type="submit">Talk to a buyer&rsquo;s agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+</section>
+<!-- /END-CTA -->
 
    <hr class="divider">
    <h3>Related Resources</h3>
@@ -355,9 +380,9 @@
  </div>
 
  <div class="sidebar-card">
- <div class="sidebar-card-header">Talk to Daniel</div>
+ <div class="sidebar-card-header">Talk to Our Team</div>
  <div class="sidebar-card-body">
- <p>Questions about downtown historic neighborhoods? Daniel can help &mdash; no pressure.</p>
+ <p>Questions about downtown historic neighborhoods? Our team can help &mdash; no pressure.</p>
  <ul class="contact-list">
  <li><span class="icon">&#128222;</span> <a href="tel:3179977404">317-997-7404</a></li>
  <li><span class="icon">&#9993;&#65039;</span> <a href="mailto:indy@yourrealtylink.com">indy@yourrealtylink.com</a></li>
@@ -452,6 +477,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

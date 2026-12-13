@@ -254,6 +254,12 @@
  </dl>
 </div>
  <!-- QA-END -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Ready to look at homes?</strong> Search active MLS listings across Central Indiana.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/">Search homes &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
 
 
  <!-- intro -->
@@ -286,15 +292,34 @@
  <details class="faq-item"><summary>How much does a property survey cost?</summary><div class="faq-answer"><p>Costs vary by property size, shape, and complexity, so we avoid quoting a figure. A staked survey generally costs more than a survey location report. A local surveyor can give you an accurate quote.</p></div></details>
  <details class="faq-item"><summary>Do I need a survey for a home in a subdivision?</summary><div class="faq-answer"><p>Not always. On a standard platted lot with clear records, many buyers skip the most detailed survey. If you plan to build a fence or addition, the added precision is often worth it.</p></div></details>
 
- <!-- CTA -->
- <div class="cta-block">
- <h3>Ready to Buy in Central Indiana?</h3>
- <p>Whether you're just starting out or ready to tour, Your Realty Link guides you from <a href="/glossary/pre-approval-vs-pre-qualification/" class="gloss-link">pre-approval</a> to keys — with honest, local advice and no pressure.</p>
- <div class="btn-group">
- <a href="/services/home-buying-process/" class="btn btn-white" target="_blank" rel="noopener">Start the Home Buying Process →</a>
- <a href="/search/" class="btn btn-outline">Search Homes for Sale</a>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a buyer&rsquo;s agent</h2>
+ <p>Tell us what you&rsquo;re looking for (area, budget, timing) and a Your Realty Link buyer&rsquo;s agent will follow up.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="buyer">
+ <input type="hidden" name="source_page" value="blog/property-survey-types-buying-home-indianapolis">
+ <input type="hidden" name="interest_type" value="Buy a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What are you looking for?</label>
+ <textarea id="ec-msg" name="message" placeholder="Area, budget, timing"></textarea>
+ <button type="submit">Talk to a buyer&rsquo;s agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+ <p class="end-cta-more">Related: <a href="/glossary/pre-approval-vs-pre-qualification/">pre-approval</a> &middot; <a href="/services/home-buying-process/">Start the Home Buying Process</a></p>
+</section>
+<!-- /END-CTA -->
 
  <hr class="divider">
  <h3>Related Resources</h3>
@@ -438,6 +463,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

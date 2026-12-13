@@ -181,6 +181,9 @@
     if (window.location.pathname.indexOf('/blog/') === -1) return;
     if (window.location.pathname === '/blog/' || window.location.pathname === '/blog') return;
     if (RECRUIT_PAGE) return;   // buyer/seller consult CTA doesn't belong on agent-recruiting posts
+    // C-4 (Dec 2026): posts now carry one early box and one end CTA in the HTML
+    // (inject_page_cta.py), so this third, mid-post CTA is retired on any page that has them.
+    if (document.querySelector('.page-cta, .end-cta')) return;
 
     var h2s = document.querySelectorAll('.service-wrap h2, .post-content h2, article h2');
     if (h2s.length < 4) return;

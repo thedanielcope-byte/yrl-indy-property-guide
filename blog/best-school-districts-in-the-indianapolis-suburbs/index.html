@@ -257,6 +257,12 @@
  </dl>
 </div>
  <!-- QA-END -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Ready to look at homes?</strong> Search active MLS listings across Central Indiana.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/">Search homes &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
 
 
    <p>Ask a family relocating to the Indianapolis area what matters most in a home, and the answer is almost always the same: the school district. It shapes where they look, what they'll pay, and how quickly they need to move when the right home appears. The good news is that Central Indiana is unusually rich in strong suburban districts &mdash; from Hamilton County's nationally known systems to attainable west-side options in Hendricks County. This guide walks through the metro's most requested districts by area, explains how districts influence home values, and shows you how to make sure the home you fall in love with is actually inside the boundary you want. One important note up front: we won't publish specific ratings or test scores here, because those change year to year &mdash; and school boundaries shift too, so always confirm the assigned schools for a specific address before you buy.</p>
@@ -302,14 +308,33 @@
    <details class="faq-item"><summary>Do school districts affect home prices around Indianapolis?</summary><div class="faq-answer"><p>Yes. Homes inside the most sought-after boundaries see steadier demand and tend to sell faster, which supports price. Carmel and Zionsville homes are generally from the $400s, with Carmel reaching into seven figures.</p></div></details>
    <!-- /POST-FAQ -->
 
-   <div class="cta-block">
-   <h3>Ready to Find a Home in the Right District?</h3>
-   <p>Tell us which school district matters to your family and we'll send matching listings and confirm the boundary for any home you're considering. No pressure, just local guidance.</p>
-   <div class="btn-group">
-   <a href="/search/" class="btn btn-white" target="_blank" rel="noopener">Search Indianapolis Homes &rarr;</a>
-   <a href="/contact/" class="btn btn-outline">Contact Your Realty Link</a>
-   </div>
-   </div>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a buyer&rsquo;s agent</h2>
+ <p>Tell us what you&rsquo;re looking for (area, budget, timing) and a Your Realty Link buyer&rsquo;s agent will follow up.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="buyer">
+ <input type="hidden" name="source_page" value="blog/best-school-districts-in-the-indianapolis-suburbs">
+ <input type="hidden" name="interest_type" value="Buy a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
+ </div>
+ </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What are you looking for?</label>
+ <textarea id="ec-msg" name="message" placeholder="Area, budget, timing"></textarea>
+ <button type="submit">Talk to a buyer&rsquo;s agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+</section>
+<!-- /END-CTA -->
 
    <hr class="divider">
    <h3>Related Resources</h3>
@@ -364,9 +389,9 @@
  </div>
 
  <div class="sidebar-card">
- <div class="sidebar-card-header">Talk to Daniel</div>
+ <div class="sidebar-card-header">Talk to Our Team</div>
  <div class="sidebar-card-body">
- <p>Questions about buying in a specific school district? Daniel can help &mdash; no pressure.</p>
+ <p>Questions about buying in a specific school district? Our team can help &mdash; no pressure.</p>
  <ul class="contact-list">
  <li><span class="icon">&#128222;</span> <a href="tel:3179977404">317-997-7404</a></li>
  <li><span class="icon">&#9993;&#65039;</span> <a href="mailto:indy@yourrealtylink.com">indy@yourrealtylink.com</a></li>
@@ -461,6 +486,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

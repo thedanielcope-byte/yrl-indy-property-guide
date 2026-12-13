@@ -1231,3 +1231,31 @@ h2[id], h3[id], [id].faq-item { scroll-margin-top: 96px; }
    the only cue (Lighthouse "links rely on color"). Zero-specificity on purpose:
    any classed or component rule that sets text-decoration still wins. */
 :where(body > :not(header, footer)) :where(p, .info-box) > a:where(:not([class])) { text-decoration: underline; text-underline-offset: 2px; text-decoration-thickness: 1px; }
+
+/* ── PAGE CTAs (C-4, Dec 2026) ──
+   One early box (.page-cta) and one end CTA (.end-cta) per page, written by
+   inject_page_cta.py. The sticky bar in site-enhancements.js is separate. */
+.page-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; background: var(--red-light); border: 1px solid #ecd6cf; border-radius: var(--radius); padding: 16px 20px; margin: 4px 0 28px; }
+.page-cta-text { flex: 1 1 260px; margin: 0; font-size: 15px; line-height: 1.55; color: var(--dark); }
+.page-cta-text strong { display: block; font-size: 16px; margin-bottom: 2px; color: var(--dark); }
+.page-cta-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; }
+.page-cta-actions .btn { white-space: nowrap; }
+.page-cta-alt { font-size: 14px; font-weight: 600; color: var(--red); text-decoration: underline; text-underline-offset: 2px; }
+.page-cta--form { display: block; }
+.page-cta--form .page-cta-text { margin-bottom: 14px; }
+.page-cta--form .ipg-lead-form button[type="submit"] { width: auto; display: inline-block; padding: 12px 28px; }
+.end-cta { background: var(--light); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px 30px; margin: 40px 0; }
+.end-cta h2 { margin: 0 0 .5rem; font-size: 1.5rem; }
+.end-cta > p { color: var(--gray); margin: 0 0 18px; max-width: 62ch; }
+.end-cta .ipg-lead-form { max-width: 640px; }
+.end-cta .ipg-lead-form button[type="submit"] { width: auto; display: inline-block; padding: 13px 30px; }
+.end-cta .ipg-lead-form .form-note { text-align: left; }
+.end-cta--link { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.end-cta-more { flex-basis: 100%; font-size: 14px; color: var(--gray); margin: 18px 0 0; }
+@media (max-width: 600px) {
+  .page-cta { padding: 14px 16px; }
+  .page-cta-actions, .page-cta-actions .btn { width: 100%; }
+  .page-cta-actions .btn { justify-content: center; white-space: normal; text-align: center; }
+  .end-cta { padding: 22px 18px; }
+  .end-cta .ipg-lead-form button[type="submit"], .page-cta--form .ipg-lead-form button[type="submit"] { width: 100%; }
+}

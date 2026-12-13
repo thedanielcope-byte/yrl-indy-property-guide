@@ -364,6 +364,12 @@
  </dl>
 </div>
 <!-- QA-END -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Ready to look at homes?</strong> Search active MLS listings across Central Indiana.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/">Search homes &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
 
 <p>&ldquo;How much house can we afford?&rdquo; is usually the first real question buyers ask us, and the honest answer has changed a lot in the past year. The average 30-year mortgage rate was <strong>7.24%</strong> in the last week of October 2026, up from 6.17% a year earlier (Freddie Mac). Below we walk through the math lenders use, show estimated price ranges for common Indianapolis household incomes, and cover the local costs, like Indiana&rsquo;s <a href="/glossary/property-tax-caps/" class="gloss-link">property tax cap</a>, that change the answer. Treat every number here as a starting estimate, not a loan offer. Your lender&rsquo;s <a href="/blog/pre-approval-vs-pre-qualification-indianapolis/">pre-approval</a> is the number that counts.</p>
 
@@ -468,15 +474,34 @@
 
  <p style="font-size:.85rem;color:var(--gray);">Sources: <a href="https://www.freddiemac.com/pmms" target="_blank" rel="noopener">Freddie Mac Primary Mortgage Market Survey (Oct 29, 2026)</a> &middot; <a href="https://selling-guide.fanniemae.com/sel/b3-6-02/debt-income-ratios" target="_blank" rel="noopener">Fannie Mae Selling Guide B3-6-02, debt-to-income ratios</a> &middot; <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-en-1791/" target="_blank" rel="noopener">CFPB, what is a debt-to-income ratio</a> &middot; <a href="https://www.hud.gov/sites/dfiles/OCHCO/documents/2023-05hsgml.pdf" target="_blank" rel="noopener">HUD Mortgagee Letter 2023-05, FHA premiums</a> &middot; <a href="https://myhome.freddiemac.com/buying/breaking-down-pmi" target="_blank" rel="noopener">Freddie Mac, breaking down PMI</a> &middot; <a href="https://insurify.com/homeowners-insurance/news/indiana-rate-increases/" target="_blank" rel="noopener">Insurify, Indiana home insurance costs (Mar 2026)</a> &middot; <a href="https://www.in.gov/dlgf/files/user-guides/251113-Fact-Sheet-Circuit-Breaker-Caps.pdf" target="_blank" rel="noopener">Indiana DLGF, property tax caps</a> &middot; <a href="https://www.in.gov/dlgf/understanding-your-tax-bill/property-tax-due-dates/" target="_blank" rel="noopener">Indiana DLGF, property tax due dates</a> &middot; <a href="https://www.census.gov/programs-surveys/acs/news/data-releases/2025/release.html" target="_blank" rel="noopener">U.S. Census Bureau, American Community Survey 2025 (table B19013)</a> &middot; <a href="/blog/indianapolis-market-update-october-2026/">home prices: MIBOR REALTOR&reg; Association via our market update</a></p>
 
- <!-- CTA -->
- <div class="cta-block">
- <h3>Find Out What You Can Comfortably Buy</h3>
- <p>We&rsquo;ll help you set a realistic budget, connect you with local lenders for a pre-approval and show you which Central Indiana areas fit your number.</p>
- <div class="btn-group">
- <a href="/schedule/" class="btn btn-white">Book a Free Call &rarr;</a>
- <a href="/services/mortgages/" class="btn btn-outline">Try the Mortgage Calculator</a>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a buyer&rsquo;s agent</h2>
+ <p>Tell us what you&rsquo;re looking for (area, budget, timing) and a Your Realty Link buyer&rsquo;s agent will follow up.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="buyer">
+ <input type="hidden" name="source_page" value="blog/how-much-house-can-i-afford-indianapolis">
+ <input type="hidden" name="interest_type" value="Buy a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What are you looking for?</label>
+ <textarea id="ec-msg" name="message" placeholder="Area, budget, timing"></textarea>
+ <button type="submit">Talk to a buyer&rsquo;s agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+ <p class="end-cta-more">Related: <a href="/services/mortgages/">Try the Mortgage Calculator</a></p>
+</section>
+<!-- /END-CTA -->
 
  <hr class="divider">
  <h3>Related Resources</h3>
@@ -623,6 +648,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

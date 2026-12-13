@@ -245,6 +245,12 @@
  <p>Buying your first home is exciting, and a little overwhelming. There are new terms, big numbers, and a process nobody really teaches you. Take it one step at a time and it's very doable. At Your Realty Link we walk first-time buyers through it every day across Central Indiana, and we've put together a fuller guide for <a href="/first-time-home-buyers-indianapolis/">first-time home buyers in Indianapolis</a>. Here are the fundamentals to get you moving.</p>
 
  <!-- section -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Ready to look at homes?</strong> Search active MLS listings across Central Indiana.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/">Search homes &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
  <h2 id="preapproval">Get Pre-Approved First</h2>
  <p>Before you fall in love with a listing, talk to a lender and get pre-approved. Pre-approval tells you what you can comfortably afford, shows sellers you're a serious buyer, and prevents the heartbreak of finding the perfect home outside your range.</p>
  <p>If you don't have a lender, ask us. We work with trusted local lenders who can match you to the right type of loan for your situation, whether that's conventional, FHA, VA, or a first-time buyer program. A good lender will also walk you through your monthly payment so there are no surprises.</p>
@@ -271,15 +277,34 @@
  <details class="faq-item"><summary>Does it cost anything to work with a buyer&#x27;s agent?</summary><div class="faq-answer"><p>Buyer agency involves a written agreement that spells out how your agent is paid, and the details vary by transaction. We'll explain your options clearly and up front before you commit to anything.</p></div></details>
  <details class="faq-item"><summary>How long does buying a home take?</summary><div class="faq-answer"><p>From pre-approval to closing, it often runs a couple of months, though it varies with your search and financing. Being ready to move quickly on the right home helps a lot.</p></div></details>
 
- <!-- CTA -->
- <div class="cta-block">
- <h3>Ready to Buy in Central Indiana?</h3>
- <p>Whether you're just starting out or ready to tour, Your Realty Link guides you from pre-approval to keys — with honest, local advice and no pressure.</p>
- <div class="btn-group">
- <a href="/services/home-buying-process/" class="btn btn-white" target="_blank" rel="noopener">Start the Home Buying Process →</a>
- <a href="/search/" class="btn btn-outline">Search Homes for Sale</a>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a buyer&rsquo;s agent</h2>
+ <p>Tell us what you&rsquo;re looking for (area, budget, timing) and a Your Realty Link buyer&rsquo;s agent will follow up.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="buyer">
+ <input type="hidden" name="source_page" value="blog/first-time-home-buyer-tips-indianapolis">
+ <input type="hidden" name="interest_type" value="Buy a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What are you looking for?</label>
+ <textarea id="ec-msg" name="message" placeholder="Area, budget, timing"></textarea>
+ <button type="submit">Talk to a buyer&rsquo;s agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+ <p class="end-cta-more">Related: <a href="/services/home-buying-process/">Start the Home Buying Process</a></p>
+</section>
+<!-- /END-CTA -->
 
  <hr class="divider">
  <h3>Related Resources</h3>
@@ -423,6 +448,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

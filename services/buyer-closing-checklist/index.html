@@ -186,6 +186,12 @@ li.ck-item:first-child { border-top: none; }
  <p class="qa-lead">Before closing, review your <a href="/glossary/closing-disclosure/" class="gloss-link">Closing Disclosure</a> the moment it arrives and compare it to your <a href="/glossary/loan-estimate/" class="gloss-link">Loan Estimate</a>. On <a href="/glossary/closing-day/" class="gloss-link">closing day</a>, bring a government photo ID, a cashier&rsquo;s check or verified wire for your cash to close, and your Closing Disclosure. Never trust wiring changes sent by email &mdash; verify by phone. Check off each step below, and call Your Realty Link at <a href="tel:3179977404">317-997-7404</a> with any questions.</p>
 </div>
 <!-- QA-END -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Ready to look at homes?</strong> Search active MLS listings across Central Indiana.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/">Search homes &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
 
  <div class="ck-wrap">
 <div class="ck-progress">
@@ -277,15 +283,36 @@ li.ck-item:first-child { border-top: none; }
 
  <div class="ck-cross"><strong>Keep going:</strong> understand the numbers with our <a href="/services/closing-costs-buyers/">buyer closing costs guide</a>, see the full <a href="/services/home-buying-process/">home buying process</a>, estimate your payment with the <a href="/services/mortgages/">mortgage calculator</a>, or set up your new home with the <a href="/utilities/">utilities guide</a>.</div>
 
- <div class="cta-block">
-<h3>Questions About Your Closing?</h3>
-<p>Buying with Your Realty Link means you&rsquo;re never guessing at the closing table. Call Janet Giles and the team, or send a note and we&rsquo;ll walk you through it.</p>
-<div class="btn-group">
-<a href="tel:3179977404" class="btn btn-white">📞 Call: 317-997-7404</a>
-<a href="/contact/" class="btn btn-outline">Contact Your Realty Link →</a>
-<a href="/services/closing-costs-buyers/" class="btn btn-outline">Buyer Closing Costs →</a>
-</div>
+<!-- END-CTA -->
+<div class="container" style="max-width:860px;">
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a buyer&rsquo;s agent</h2>
+ <p>Tell us what you&rsquo;re looking for (area, budget, timing) and a Your Realty Link buyer&rsquo;s agent will follow up.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="buyer">
+ <input type="hidden" name="source_page" value="services/buyer-closing-checklist">
+ <input type="hidden" name="interest_type" value="Buy a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
  </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
+ </div>
+ </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What are you looking for?</label>
+ <textarea id="ec-msg" name="message" placeholder="Area, budget, timing"></textarea>
+ <button type="submit">Talk to a buyer&rsquo;s agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+ <p class="end-cta-more">Related: <a href="/services/closing-costs-buyers/">Buyer Closing Costs</a></p>
+</section>
+</div>
+<!-- /END-CTA -->
 
  <section class="faq-section">
  <h2>Buyer&rsquo;s Closing Checklist FAQs</h2>

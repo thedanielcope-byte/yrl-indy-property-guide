@@ -245,6 +245,12 @@
  <p>Many first-time buyers wrestle with the same question: should I buy an affordable starter home now, or hold out and save for the forever home I really want? There is no single right answer, but for most people, getting into the market sooner has real advantages. Central Indiana's relatively approachable prices make a starter home a realistic first step. If you are just beginning, our resource for <a href="/first-time-home-buyers-indianapolis/">first-time home buyers in Indianapolis</a> walks through the essentials.</p>
 
  <!-- section -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Ready to look at homes?</strong> Search active MLS listings across Central Indiana.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/">Search homes &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
  <h2 id="define">What Each One Really Means</h2>
  <p>A starter home is a smaller, more affordable property that fits your budget and immediate needs, with the expectation that you will move up later. A forever home is the place you plan to settle into for the long haul, usually larger and closer to your full wish list.</p>
  <p>Neither is inherently better. The right choice depends on your finances, your timeline, and how much house you actually need right now versus a few years down the road.</p>
@@ -271,15 +277,34 @@
  <details class="faq-item"><summary>Can I turn my starter home into a rental later?</summary><div class="faq-answer"><p>Often yes. Keeping a starter home as a rental when you move up is a common way to begin building an investment portfolio, as long as the numbers work.</p></div></details>
  <details class="faq-item"><summary>How much house can I afford as a first-time buyer?</summary><div class="faq-answer"><p>That depends on your income, debts, down payment, and financing. A lender <a href="/glossary/pre-approval-vs-pre-qualification/" class="gloss-link">pre-approval</a> gives you a clear budget before you shop, which keeps your search focused and realistic.</p></div></details>
 
- <!-- CTA -->
- <div class="cta-block">
- <h3>Ready to Buy in Central Indiana?</h3>
- <p>Whether you're just starting out or ready to tour, Your Realty Link guides you from pre-approval to keys — with honest, local advice and no pressure.</p>
- <div class="btn-group">
- <a href="/services/home-buying-process/" class="btn btn-white" target="_blank" rel="noopener">Start the Home Buying Process →</a>
- <a href="/search/" class="btn btn-outline">Search Homes for Sale</a>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a buyer&rsquo;s agent</h2>
+ <p>Tell us what you&rsquo;re looking for (area, budget, timing) and a Your Realty Link buyer&rsquo;s agent will follow up.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="buyer">
+ <input type="hidden" name="source_page" value="blog/starter-home-vs-forever-home-indianapolis">
+ <input type="hidden" name="interest_type" value="Buy a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What are you looking for?</label>
+ <textarea id="ec-msg" name="message" placeholder="Area, budget, timing"></textarea>
+ <button type="submit">Talk to a buyer&rsquo;s agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+ <p class="end-cta-more">Related: <a href="/services/home-buying-process/">Start the Home Buying Process</a></p>
+</section>
+<!-- /END-CTA -->
 
  <hr class="divider">
  <h3>Related Resources</h3>
@@ -423,6 +448,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

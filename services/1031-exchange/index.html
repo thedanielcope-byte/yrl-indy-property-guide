@@ -284,6 +284,12 @@
  </dl>
 </div>
 <!-- QA-END -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Ready to look at homes?</strong> Search active MLS listings across Central Indiana.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/">Search homes &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
 
  <div class="service-wrap">
 
@@ -376,15 +382,6 @@
  <p>The Central Indiana investment market offers strong opportunities — from single-family rentals in Lawrence and Beech Grove to multi-family properties in Indianapolis and commercial assets across Hamilton and Johnson counties. But finding the right replacement property within a 45-day window requires an agent who knows this market inside and out. The Your Realty Link team has the local expertise, MIBOR MLS access, and investor-focused approach to keep your exchange on track. We understand cap rates, cash-on-cash returns, and how to evaluate properties through an investor's lens — not just a homebuyer's. We also maintain relationships with qualified intermediaries, tax professionals, and 1031-experienced title companies across Indianapolis.</p>
 
  <!-- PRIMARY CTA -->
- <div class="cta-block">
- <h3>Planning a 1031 Exchange?</h3>
- <p>Call us to discuss your investment property and exchange strategy. We'll help you build a plan that keeps your capital working.</p>
- <div class="btn-group">
- <a href="tel:3179977404" class="btn btn-white">📞 Call 317-997-7404</a>
- <a href="/contact/" class="btn btn-outline">Send a Message →</a>
- <a href="/search/" class="btn btn-outline" target="_blank" rel="noopener">Search Investment Properties →</a>
- </div>
- </div>
 
  <!-- FAQ -->
  <section class="faq-section">
@@ -420,14 +417,6 @@
  </section>
 
  <!-- SECONDARY CTA -->
- <div class="cta-block cta-block-light">
- <h3>Get a Free Investment Property Valuation</h3>
- <p>Considering selling an investment property? Get a no-obligation market analysis from Your Realty Link to understand your equity position before planning an exchange.</p>
- <div class="btn-group">
- <a href="/services/free-home-valuation/" class="btn btn-primary">Get My Free Valuation</a>
- <a href="/contact/" class="btn btn-outline">Contact Your Realty Link</a>
- </div>
- </div>
 
  <!-- INTERNAL LINKS -->
  <hr class="divider">
@@ -444,32 +433,35 @@
 
 <!-- ══ FOOTER ══ -->
 
-<section class="cta-form-section">
- <div class="container">
- <h2>Ready to Take the Next Step?</h2>
- <p>Fill out the form below and a Your Realty Link agent will reach out — no obligation, no pressure.</p>
- <form class="ipg-lead-form">
+<!-- END-CTA -->
+<div class="container" style="max-width:860px;">
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a buyer&rsquo;s agent</h2>
+ <p>Tell us what you&rsquo;re looking for (area, budget, timing) and a Your Realty Link buyer&rsquo;s agent will follow up.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="buyer">
  <input type="hidden" name="source_page" value="services/1031-exchange">
- <input type="hidden" name="interest_type" value="1031 Exchange">
+ <input type="hidden" name="interest_type" value="Buy a Home">
  <div class="form-row">
  <div>
- <label for="sv-name">Name *</label>
- <input type="text" id="sv-name" name="name" required placeholder="Your name">
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
  </div>
  <div>
- <label for="sv-phone">Phone *</label>
- <input type="tel" id="sv-phone" name="phone" required placeholder="317-555-1234">
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
- <label for="sv-email">Email *</label>
- <input type="email" id="sv-email" name="email" required placeholder="you@example.com">
- <label for="sv-message">How can we help?</label>
- <textarea id="sv-message" name="message" placeholder="Tell us about your investment situation…"></textarea>
- <button type="submit">Send Message →</button>
- <p class="form-note">No spam · No obligation · We respond personally</p>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What are you looking for?</label>
+ <textarea id="ec-msg" name="message" placeholder="Area, budget, timing"></textarea>
+ <button type="submit">Talk to a buyer&rsquo;s agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
  </form>
- </div>
 </section>
+</div>
+<!-- /END-CTA -->
 
 <!-- KEY-TERMS -->
  <hr class="divider">

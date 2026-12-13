@@ -245,6 +245,12 @@
  <p>Finding the right home is exciting &mdash; and then comes the part that makes people nervous: the offer. Offer too low and you lose it; offer too high and you overpay. The good news is that a winning offer is about strategy, not just price. Here's how Central Indiana buyers write offers that get accepted without overpaying. This is Step 2 of the <a href="/services/home-buying-process/">home buying process</a>.</p>
 
  <!-- section -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Ready to look at homes?</strong> Search active MLS listings across Central Indiana.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/">Search homes &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
  <h2 id="price">Start With the Right Price</h2>
  <p>Your agent runs a <a href="/glossary/comparative-market-analysis/" class="gloss-link">comparative market analysis</a> (CMA) &mdash; recent sales of similar homes nearby &mdash; to anchor your offer in reality. In a hot segment you may need to be at or above list; on a home that's lingered, there's room to negotiate. Price is where you start, but it's rarely the only thing that wins.</p>
 
@@ -269,15 +275,34 @@
  <details class="faq-item"><summary>What is an escalation clause?</summary><div class="faq-answer"><p>It automatically raises your offer by a set amount above competing offers, up to a maximum you choose. It keeps you competitive in a bidding war without blindly overpaying, but it's not right for every situation.</p></div></details>
  <details class="faq-item"><summary>How fast do I need to move in Indianapolis?</summary><div class="faq-answer"><p>In popular price ranges and neighborhoods, desirable homes can get offers within days. Being pre-approved and ready to write lets you act fast &mdash; which is exactly why we handle the paperwork so you can move the moment you find the one.</p></div></details>
 
- <!-- CTA -->
- <div class="cta-block">
- <h3>Ready to Write an Offer?</h3>
- <p>Found a home you love? Let's put together a strong, smart offer that gets you the house without overpaying.</p>
- <div class="btn-group">
- <a href="/services/home-buying-process/" class="btn btn-white" target="_blank" rel="noopener">See the Full Buying Process →</a>
- <a href="/services/mortgage-pre-approval/" class="btn btn-outline">Get Pre-Approved First</a>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a buyer&rsquo;s agent</h2>
+ <p>Tell us what you&rsquo;re looking for (area, budget, timing) and a Your Realty Link buyer&rsquo;s agent will follow up.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="buyer">
+ <input type="hidden" name="source_page" value="blog/making-a-winning-offer-on-a-home-indianapolis">
+ <input type="hidden" name="interest_type" value="Buy a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What are you looking for?</label>
+ <textarea id="ec-msg" name="message" placeholder="Area, budget, timing"></textarea>
+ <button type="submit">Talk to a buyer&rsquo;s agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+ <p class="end-cta-more">Related: <a href="/services/home-buying-process/">See the Full Buying Process</a> &middot; <a href="/services/mortgage-pre-approval/">Get Pre-Approved First</a></p>
+</section>
+<!-- /END-CTA -->
 
  <hr class="divider">
  <h3>Related Resources</h3>
@@ -421,6 +446,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

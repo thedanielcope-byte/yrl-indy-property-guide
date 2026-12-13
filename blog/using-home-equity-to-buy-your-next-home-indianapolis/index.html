@@ -245,6 +245,12 @@
  <p>If you have owned a home in the Indianapolis area for a while, you may be sitting on more buying power than you realize. That buying power is your <a href="/glossary/home-equity/">home equity</a>, and for a lot of Central Indiana homeowners it has quietly become the key that unlocks the next move, whether that is a bigger house in Fishers, a ranch closer to the grandkids, or a lake place near Geist. In this guide I will explain what equity is, how homeowners here have built it, and the practical ways you can put it to work on your next home.</p>
 
  <!-- section -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Ready to look at homes?</strong> Search active MLS listings across Central Indiana.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/">Search homes &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
  <h2 id="what-is-equity">What Home Equity Really Is</h2>
  <p>Home equity is simply the difference between what your home is worth today and what you still owe on your mortgage. If your home would sell for a certain amount and your loan balance is lower than that, the gap is your equity. It is real wealth, and it is yours, even though it is tied up in the house until you either sell or borrow against it.</p>
  <p>Two forces grow your equity over time. The first is paying down your loan balance, month after month, which slowly shifts more of the home into the owned column. The second is appreciation, meaning the home's value rising over the years. For many Indianapolis-area owners, both have been working in their favor at the same time, which is why so many people are surprised, in a good way, when they find out where they stand.</p>
@@ -299,15 +305,33 @@
  <details class="faq-item"><summary>Should I sell my current home before buying the next one?</summary><div class="faq-answer"><p>It depends on your finances and timing. Selling first gives you certainty about your equity and avoids two mortgages, while buying first lets you move once. A local broker can help you weigh the trade-offs.</p></div></details>
  <details class="faq-item"><summary>Can I use my equity without selling my home?</summary><div class="faq-answer"><p>Yes, tools like a <a href="/glossary/home-equity-line-of-credit/" class="gloss-link">home equity line of credit</a> or a cash-out refinance let you tap equity while keeping the home. Terms vary, so talk with a trusted lender about current options.</p></div></details>
 
- <!-- CTA -->
- <div class="cta-block">
- <h3>Ready to put your equity to work?</h3>
- <p>It starts with knowing your number. Get a free, no-pressure home valuation from Your Realty Link, and let's map out how your equity can fund your next move in Central Indiana.</p>
- <div class="btn-group">
- <a href="/services/free-home-valuation/" class="btn btn-white" target="_blank" rel="noopener">Get a Free Home Valuation →</a>
- <a href="/contact/" class="btn btn-outline">Contact Us</a>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a buyer&rsquo;s agent</h2>
+ <p>Tell us what you&rsquo;re looking for (area, budget, timing) and a Your Realty Link buyer&rsquo;s agent will follow up.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="buyer">
+ <input type="hidden" name="source_page" value="blog/using-home-equity-to-buy-your-next-home-indianapolis">
+ <input type="hidden" name="interest_type" value="Buy a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What are you looking for?</label>
+ <textarea id="ec-msg" name="message" placeholder="Area, budget, timing"></textarea>
+ <button type="submit">Talk to a buyer&rsquo;s agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+</section>
+<!-- /END-CTA -->
 
  <hr class="divider">
  <h3>Related Resources</h3>
@@ -453,6 +477,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

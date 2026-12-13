@@ -360,6 +360,43 @@
  </dl>
 </div>
 <!-- QA-END -->
+<!-- PAGE-CTA -->
+<div class="page-cta page-cta--form">
+ <p class="page-cta-text"><strong>Plan your move: get a local agent</strong> Tell us where you&rsquo;re coming from and when, and a Your Realty Link agent will help you plan it.</p>
+ <form class="ipg-lead-form" data-form-type="relocation">
+ <input type="hidden" name="source_page" value="blog/moving-to-indiana-checklist">
+ <input type="hidden" name="interest_type" value="Relocation">
+ <div class="form-row">
+ <div>
+ <label for="rc-name">Name *</label>
+ <input type="text" id="rc-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="rc-email">Email *</label>
+ <input type="email" id="rc-email" name="email" required autocomplete="email" placeholder="you@example.com">
+ </div>
+ </div>
+ <div class="form-row">
+ <div>
+ <label for="rc-from">Moving from</label>
+ <input type="text" id="rc-from" name="moving_from" data-note="Moving from" placeholder="City, state">
+ </div>
+ <div>
+ <label for="rc-when">Timeframe</label>
+ <select id="rc-when" name="timeframe" data-note="Timeframe">
+  <option value="">Choose one</option>
+  <option>In the next 3 months</option>
+  <option>3 to 6 months</option>
+  <option>6 to 12 months</option>
+  <option>Just researching</option>
+ </select>
+ </div>
+ </div>
+ <button type="submit">Get a local agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+</div>
+<!-- /PAGE-CTA -->
 
 <p>Moving to Indiana comes with a short list of state deadlines, and the one that catches most newcomers is the BMV&rsquo;s 60-day clock for your driver&rsquo;s license and vehicle titles. Here&rsquo;s what to do and when, from the week before you move to your first Indiana tax return, with links to the official state pages. If you&rsquo;re still deciding where to live, start with the <a href="/blog/moving-to-indianapolis-relocation-guide/">things to know before moving to Indianapolis</a> and our <a href="/blog/cost-of-living-in-indianapolis/">cost of living breakdown</a>. Rules change; check the linked state pages before you act.</p>
 
@@ -475,15 +512,13 @@
 
  <p style="font-size:.85rem;color:var(--gray);">Sources: <a href="https://secure.in.gov/bmv/licenses-permits-ids/new-indiana-residents" target="_blank" rel="noopener">Indiana BMV, new Indiana residents</a> &middot; <a href="https://www.in.gov/bmv/files/new-resident-packet.pdf" target="_blank" rel="noopener">Indiana BMV, new resident packet</a> &middot; <a href="https://secure.in.gov/bmv/fees-taxes/vehicle-registration-fees-and-taxes/excise-tax-information/" target="_blank" rel="noopener">Indiana BMV, vehicle excise tax</a> &middot; <a href="https://www.in.gov/bmv/fees-taxes/vehicle-registration-fees-and-taxes/county-vehicle-excise-tax-and-wheel-tax/" target="_blank" rel="noopener">Indiana BMV, county excise and wheel taxes</a> &middot; <a href="https://www.in.gov/idem/airquality/vehicle-emissions-testing-program/" target="_blank" rel="noopener">IDEM, vehicle emissions testing program</a> &middot; <a href="https://www.in.gov/sos/civics/voters/voter-resources/" target="_blank" rel="noopener">Indiana Secretary of State, voter resources</a> &middot; <a href="https://www.in.gov/dor/tax-forms/individual/current/" target="_blank" rel="noopener">Indiana DOR, individual tax forms (IT-40PNR)</a> &middot; <a href="https://www.in.gov/dor/files/dn01.pdf" target="_blank" rel="noopener">Indiana DOR, Departmental Notice #1 (2026 county rates)</a> &middot; <a href="https://www.in.gov/dlgf/deductions-and-credits/" target="_blank" rel="noopener">Indiana DLGF, deductions and credits</a> &middot; <a href="https://in.gov/dlgf/files/2024-memos/240618-Shackle-Memo-Legislation-Affecting-Deductions-and-Exemptions.pdf" target="_blank" rel="noopener">Indiana DLGF memo on the January 15 filing deadline (June 2024)</a> &middot; <a href="https://www.in.gov/dlgf/understanding-your-tax-bill/property-tax-due-dates/" target="_blank" rel="noopener">Indiana DLGF, property tax due dates</a> &middot; <a href="https://codes.findlaw.com/in/title-6-taxation/in-code-sect-6-1-1-12-44.html" target="_blank" rel="noopener">IC 6-1.1-12-44, sales disclosure form as a deduction application</a> &middot; <a href="https://www.in.gov/pla/" target="_blank" rel="noopener">Indiana Professional Licensing Agency</a></p>
 
- <!-- CTA -->
- <div class="cta-block">
- <h3>Moving to Central Indiana?</h3>
- <p>We help out-of-state buyers pick the right part of the metro, tour homes by video and close without extra trips. Tell us where you&rsquo;re coming from and your timeline.</p>
- <div class="btn-group">
- <a href="/services/relocation-buyers/" class="btn btn-white">Explore Relocation Services →</a>
- <a href="/schedule/" class="btn btn-outline">Book a Call With Our Team</a>
- </div>
- </div>
+<!-- END-CTA -->
+<div class="end-cta end-cta--link">
+ <p class="page-cta-text"><strong>Ready to see what&rsquo;s for sale?</strong> Browse active MLS listings across Central Indiana.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/">Search homes &rarr;</a></div>
+ <p class="end-cta-more">Related: <a href="/services/relocation-buyers/">Explore Relocation Services</a></p>
+</div>
+<!-- /END-CTA -->
 
  <hr class="divider">
  <h3>Related Resources</h3>
@@ -633,6 +668,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

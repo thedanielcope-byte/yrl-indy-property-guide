@@ -364,6 +364,12 @@
  </dl>
 </div>
 <!-- QA-END -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Ready to look at homes?</strong> Search active MLS listings across Central Indiana.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/">Search homes &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
 
 <p>&ldquo;When should we buy?&rdquo; is one of the first questions we hear, and the honest answer depends on what you care about most: price, competition, choice or your monthly payment. The Central Indiana market has a clear seasonal rhythm, so here is a full year of MIBOR&rsquo;s own numbers, month by month, and what they mean for when you shop. If you&rsquo;re already leaning toward the colder months, our guide to <a href="/blog/buying-a-house-in-winter-indianapolis/">buying a house in winter in Indianapolis</a> covers inspections and year-end closings in detail.</p>
 
@@ -468,15 +474,33 @@
 
  <p style="font-size:.85rem;color:var(--gray);">Sources: <a href="https://www.mibor.com/buyers-sellers/market-insights/market-insights-report-archive/" target="_blank" rel="noopener">MIBOR market report archive (all months cited)</a> &middot; <a href="https://www.mibor.com/wp-content/uploads/2025/11/MIBOR-Market-Insights-Report-2025_10.pdf" target="_blank" rel="noopener">MIBOR, October 2025</a> &middot; <a href="https://www.mibor.com/wp-content/uploads/2026/02/MIBOR-Market-Insights-Report-January_2026.pdf" target="_blank" rel="noopener">MIBOR, January 2026</a> &middot; <a href="https://www.mibor.com/wp-content/uploads/2026/03/MIBOR-Monthly-Market-Report_Feb-26.pdf" target="_blank" rel="noopener">MIBOR, February 2026</a> &middot; <a href="https://www.mibor.com/wp-content/uploads/2026/06/MIBOR-Monthly-Market-Report-May.pdf" target="_blank" rel="noopener">MIBOR, May 2026</a> &middot; <a href="https://www.mibor.com/wp-content/uploads/2026/07/MIBOR-Monthly-Market-Report-June.pdf" target="_blank" rel="noopener">MIBOR, June 2026</a> &middot; <a href="https://www.mibor.com/wp-content/uploads/2026/10/MIBOR-Monthly-Market-Report-September.pdf" target="_blank" rel="noopener">MIBOR, September 2026</a> &middot; <a href="https://www.mibor.com/wp-content/uploads/2025/06/MIBOR-Market-Insights-Report-2025_01.pdf" target="_blank" rel="noopener">MIBOR, January 2025</a> &middot; <a href="https://www.mibor.com/wp-content/uploads/2025/07/MIBOR-Market-Insights-Report-June_2025-1.pdf" target="_blank" rel="noopener">MIBOR, June 2025</a> &middot; <a href="https://www.freddiemac.com/pmms" target="_blank" rel="noopener">Freddie Mac Primary Mortgage Market Survey</a> &middot; <a href="https://www.freddiemac.com/pmms/docs/PMMS_history.csv" target="_blank" rel="noopener">Freddie Mac PMMS weekly history</a></p>
 
- <!-- CTA -->
- <div class="cta-block">
- <h3>Ready to Time Your Move?</h3>
- <p>We&rsquo;ll show you what&rsquo;s for sale right now, what similar homes have sold for, and how today&rsquo;s market fits your timeline and budget.</p>
- <div class="btn-group">
- <a href="/search/" class="btn btn-white">Search Homes for Sale →</a>
- <a href="/schedule/" class="btn btn-outline">Book a Call With Our Team</a>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a buyer&rsquo;s agent</h2>
+ <p>Tell us what you&rsquo;re looking for (area, budget, timing) and a Your Realty Link buyer&rsquo;s agent will follow up.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="buyer">
+ <input type="hidden" name="source_page" value="blog/best-time-to-buy-a-house-in-indianapolis">
+ <input type="hidden" name="interest_type" value="Buy a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What are you looking for?</label>
+ <textarea id="ec-msg" name="message" placeholder="Area, budget, timing"></textarea>
+ <button type="submit">Talk to a buyer&rsquo;s agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+</section>
+<!-- /END-CTA -->
 
  <hr class="divider">
  <h3>Related Resources</h3>
@@ -623,6 +647,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

@@ -244,6 +244,12 @@
  <p>A great open house does not happen by accident. The homes that draw a crowd — and real interest — are prepped, timed, and promoted with intention, and increasingly they are paired with a virtual option so distant buyers can attend too. Here is a practical playbook for Central Indiana sellers, whether you are working with an agent or just want to understand what good looks like. And here is how Your Realty Link folds open houses into a complete <a href="/services/sell-my-home/">plan to sell your home</a>.</p>
 
  <!-- section -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Ready to look at homes?</strong> Search active MLS listings across Central Indiana.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/">Search homes &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
  <h2 id="prep">Prep the Home to Show Its Best</h2>
  <p>An open house is a showing on a bigger stage, so the fundamentals of presentation matter even more. Declutter and depersonalize so buyers can picture themselves, not you. Deep-clean everything, especially kitchens and bathrooms. Let in as much light as possible — open blinds, turn on lamps, and swap dim bulbs. Handle small repairs that catch the eye: a sticky door, a running toilet, a scuffed wall. If your home is vacant or sparsely furnished, consider light <a href="/services/home-staging/">staging</a> so rooms feel warm and give a sense of scale.</p>
  <p>Do not forget curb appeal — the first impression starts at the street. Mow, trim, sweep the walk, and add a clean doormat and a few plants near the entry.</p>
@@ -270,15 +276,34 @@
  <details class="faq-item"><summary>Should I be home during my own open house?</summary><div class="faq-answer"><p>Usually no. Buyers are more comfortable speaking freely and lingering when the owner is not present, and your agent can host and field questions objectively. Plan to be out for the window.</p></div></details>
  <details class="faq-item"><summary>Do open houses work for higher-priced or rural homes?</summary><div class="faq-answer"><p>They can, but the strategy shifts. For luxury and rural properties, a targeted approach — including virtual live-video showings for distant, qualified buyers — often beats relying on foot traffic alone. Your Realty Link tailors the plan to your home and market.</p></div></details>
 
- <!-- CTA -->
- <div class="cta-block">
- <h3>Sell With a Complete Plan</h3>
- <p>An open house is one piece. Get a free home valuation and we will build the full strategy — pricing, staging, marketing, and the right mix of in-person and virtual showings.</p>
- <div class="btn-group">
- <a href="/services/free-home-valuation/" class="btn btn-white" target="_blank" rel="noopener">Get My Free Valuation →</a>
- <a href="/services/sell-my-home/" class="btn btn-outline">See How We Sell Homes</a>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a buyer&rsquo;s agent</h2>
+ <p>Tell us what you&rsquo;re looking for (area, budget, timing) and a Your Realty Link buyer&rsquo;s agent will follow up.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="buyer">
+ <input type="hidden" name="source_page" value="blog/how-to-host-a-successful-open-house-indianapolis">
+ <input type="hidden" name="interest_type" value="Buy a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What are you looking for?</label>
+ <textarea id="ec-msg" name="message" placeholder="Area, budget, timing"></textarea>
+ <button type="submit">Talk to a buyer&rsquo;s agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+ <p class="end-cta-more">Related: <a href="/services/sell-my-home/">See How We Sell Homes</a></p>
+</section>
+<!-- /END-CTA -->
 
  <hr class="divider">
  <h3>Related Resources</h3>
@@ -423,6 +448,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

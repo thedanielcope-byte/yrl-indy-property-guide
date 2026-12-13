@@ -254,6 +254,12 @@
  </dl>
 </div>
  <!-- QA-END -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Ready to look at homes?</strong> Search active MLS listings across Central Indiana.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/">Search homes &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
 
 
  <!-- intro -->
@@ -296,15 +302,34 @@
  <details class="faq-item"><summary>Is it a good idea to waive contingencies to win a bidding war?</summary><div class="faq-answer"><p>It can help your offer stand out, but it shifts significant risk onto you. Waiving the inspection or appraisal, for example, can be costly. Weigh each one carefully with your agent before giving up a protection.</p></div></details>
  <details class="faq-item"><summary>Does this article count as legal advice?</summary><div class="faq-answer"><p>No. This is general educational information about how contingencies work in Central Indiana. For advice on your specific contract, confirm the details with your agent and, where appropriate, a licensed Indiana real estate attorney.</p></div></details>
 
- <!-- CTA -->
- <div class="cta-block">
- <h3>Buying a Home in Central Indiana?</h3>
- <p>Our team helps buyers write strong, well-protected offers across Indianapolis and the surrounding counties. Let us guide you through contingencies, deadlines, and everything in between.</p>
- <div class="btn-group">
- <a href="/services/buyer-representation/" class="btn btn-white" target="_blank" rel="noopener">Explore Buyer Representation →</a>
- <a href="/contact/" class="btn btn-outline">Talk to Our Team</a>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a buyer&rsquo;s agent</h2>
+ <p>Tell us what you&rsquo;re looking for (area, budget, timing) and a Your Realty Link buyer&rsquo;s agent will follow up.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="buyer">
+ <input type="hidden" name="source_page" value="blog/contingencies-in-an-indiana-purchase-agreement">
+ <input type="hidden" name="interest_type" value="Buy a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What are you looking for?</label>
+ <textarea id="ec-msg" name="message" placeholder="Area, budget, timing"></textarea>
+ <button type="submit">Talk to a buyer&rsquo;s agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+ <p class="end-cta-more">Related: <a href="/services/buyer-representation/">Explore Buyer Representation</a></p>
+</section>
+<!-- /END-CTA -->
 
  <hr class="divider">
  <h3>Related Resources</h3>
@@ -450,6 +475,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

@@ -303,7 +303,7 @@ POSTS.append({
  "cta_h3": "Price It Right — and Sell With Confidence",
  "cta_p": "Get a free, no-obligation home valuation from Your Realty Link built on real Central Indiana sales, so your home is priced to attract offers and hold up at appraisal.",
  "cta_btn1": ("Get My Free Valuation →", "/services/free-home-valuation/"),
- "cta_btn2": ("Talk to Daniel", "/contact/"),
+ "cta_btn2": ("Talk to Our Team", "/contact/"),
  "related_res": [
   ("Home Appraisal — Glossary", "/glossary/home-appraisal/"),
   ("Appraisal Gap — Glossary", "/glossary/appraisal-gap/"),
@@ -455,7 +455,7 @@ POSTS.append({
  "cta_h3": "Find Out What Your Home Is Really Worth",
  "cta_p": "Skip the algorithm. Get a free, no-obligation CMA from Your Realty Link — built on real Central Indiana sales and an honest read of your specific home.",
  "cta_btn1": ("Get My Free CMA →", "/services/free-home-valuation/"),
- "cta_btn2": ("Talk to Daniel", "/contact/"),
+ "cta_btn2": ("Talk to Our Team", "/contact/"),
  "related_res": [
   ("Comparative Market Analysis — Glossary", "/glossary/comparative-market-analysis/"),
   ("Home Appraisal — Glossary", "/glossary/home-appraisal/"),

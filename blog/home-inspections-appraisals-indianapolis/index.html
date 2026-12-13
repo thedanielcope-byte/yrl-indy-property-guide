@@ -245,6 +245,12 @@
  <p>Two of the biggest milestones between an accepted offer and the closing table are the <a href="/glossary/home-inspection/" class="gloss-link">home inspection</a> and the appraisal. They sound similar, and buyers often lump them together, but they answer very different questions about a property. Understanding what each one does, who pays for it, and how to prepare will make the process feel far less stressful. Whether you are buying or selling in Central Indiana, here is a plain-English guide, and if you want the full road map, see our overview of the <a href="/services/home-buying-process/">home buying process</a>.</p>
 
  <!-- section -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Ready to look at homes?</strong> Search active MLS listings across Central Indiana.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/">Search homes &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
  <h2 id="what-is-inspection">What a Home Inspection Covers</h2>
  <p>A home inspection is about condition. The buyer typically hires and pays a licensed inspector, who spends a couple of hours walking the property in person and checking the systems that keep a house running. That includes the roof, foundation, HVAC, plumbing, electrical panel, water heater, attic, and crawl space, along with visible signs of water or pest problems.</p>
  <p>The inspector delivers a written report noting what works, what is worn, and what may need attention. It is not a pass-or-fail test; it is information the buyer uses to decide how to move forward.</p>
@@ -277,15 +283,34 @@
  <details class="faq-item"><summary>What if the appraisal comes in below the offer price?</summary><div class="faq-answer"><p>You have options: renegotiate the price, cover part of the gap in cash, dispute the appraisal with new information, or in some cases end the contract. Your agent will help you weigh them.</p></div></details>
  <details class="faq-item"><summary>How long do inspections and appraisals take?</summary><div class="faq-answer"><p>The in-person visits usually take a few hours each. Written reports typically follow within a day or two, though appraisal turnaround can vary with the lender.</p></div></details>
 
- <!-- CTA -->
- <div class="cta-block">
- <h3>Ready to Buy in Central Indiana?</h3>
- <p>Whether you're just starting out or ready to tour, Your Realty Link guides you from <a href="/glossary/pre-approval-vs-pre-qualification/" class="gloss-link">pre-approval</a> to keys — with honest, local advice and no pressure.</p>
- <div class="btn-group">
- <a href="/services/home-buying-process/" class="btn btn-white" target="_blank" rel="noopener">Start the Home Buying Process →</a>
- <a href="/search/" class="btn btn-outline">Search Homes for Sale</a>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a buyer&rsquo;s agent</h2>
+ <p>Tell us what you&rsquo;re looking for (area, budget, timing) and a Your Realty Link buyer&rsquo;s agent will follow up.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="buyer">
+ <input type="hidden" name="source_page" value="blog/home-inspections-appraisals-indianapolis">
+ <input type="hidden" name="interest_type" value="Buy a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What are you looking for?</label>
+ <textarea id="ec-msg" name="message" placeholder="Area, budget, timing"></textarea>
+ <button type="submit">Talk to a buyer&rsquo;s agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+ <p class="end-cta-more">Related: <a href="/glossary/pre-approval-vs-pre-qualification/">pre-approval</a> &middot; <a href="/services/home-buying-process/">Start the Home Buying Process</a></p>
+</section>
+<!-- /END-CTA -->
 
  <hr class="divider">
  <h3>Related Resources</h3>
@@ -430,6 +455,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

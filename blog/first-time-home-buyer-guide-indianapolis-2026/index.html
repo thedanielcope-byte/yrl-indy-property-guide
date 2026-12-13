@@ -266,6 +266,12 @@
  <p>Buying your first home in Indianapolis is exciting, a little nerve-wracking, and — done right — one of the best financial decisions you'll ever make. The good news is that Central Indiana remains one of the most accessible markets in the country for <strong>first time home buyers</strong>: more affordable than most major metros, with a wide range of price points, diverse neighborhoods, and real opportunity to build equity from day one. The less-good news is that the process has real complexity, and the buyers who struggle are almost always the ones who skipped a step early on. This guide walks you through the entire process — from the first thing you should do (check your credit) to the last (close and get your keys). Let's start at the beginning.</p>
 
  <!-- SECTION 1 -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Ready to look at homes?</strong> Search active MLS listings across Central Indiana.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/">Search homes &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
  <h2 id="credit">Step 1: Check Your Credit First</h2>
  <p>Before you look at a single listing, pull your credit reports. In the United States, you're entitled to free reports from all three major bureaus (Equifax, Experian, TransUnion) at AnnualCreditReport.com. Review each one carefully for errors — incorrect balances, accounts that aren't yours, or late payments that were actually made on time. Errors on credit reports are more common than most people realize, and disputing them before you apply for a mortgage can meaningfully improve your score.</p>
  <p>Your credit score is one of the primary factors lenders use to determine your interest rate. The difference between a good score and a great score can translate to hundreds of dollars per month in mortgage payments over the life of your loan. If your score needs work, a local lender or a HUD-approved housing counselor can give you a personalized plan — most improvements can be made within six to twelve months of consistent effort.</p>
@@ -331,14 +337,33 @@
  <!-- /POST-FAQ -->
 
  <!-- CTA BLOCK -->
- <div class="cta-block">
- <h3>Ready to Buy Your First Home in Indianapolis?</h3>
- <p>Start by browsing all active Indianapolis-area listings — or call Your Realty Link at 317-997-7404 for a free first-time buyer consultation. No pressure, no commitment required.</p>
- <div class="btn-group">
- <a href="/search/" class="btn btn-white" target="_blank" rel="noopener">Search Indianapolis Homes →</a>
- <a href="/contact/" class="btn btn-outline">Free Buyer Consultation</a>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a buyer&rsquo;s agent</h2>
+ <p>Tell us what you&rsquo;re looking for (area, budget, timing) and a Your Realty Link buyer&rsquo;s agent will follow up.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="buyer">
+ <input type="hidden" name="source_page" value="blog/first-time-home-buyer-guide-indianapolis-2026">
+ <input type="hidden" name="interest_type" value="Buy a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What are you looking for?</label>
+ <textarea id="ec-msg" name="message" placeholder="Area, budget, timing"></textarea>
+ <button type="submit">Talk to a buyer&rsquo;s agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+</section>
+<!-- /END-CTA -->
 
  <!-- INTERNAL LINKS -->
  <hr class="divider">
@@ -399,7 +424,7 @@
  <div class="sidebar-card">
  <div class="sidebar-card-header">Free Buyer Consultation</div>
  <div class="sidebar-card-body">
- <p>First time buyer questions? Talk to Daniel — no pressure, just honest answers.</p>
+ <p>First time buyer questions? Talk to our team — no pressure, just honest answers.</p>
  <ul class="contact-list">
  <li><span class="icon">📞</span> <a href="tel:3179977404">317-997-7404</a></li>
  <li><span class="icon">✉️</span> <a href="mailto:indy@yourrealtylink.com">indy@yourrealtylink.com</a></li>
@@ -501,6 +526,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

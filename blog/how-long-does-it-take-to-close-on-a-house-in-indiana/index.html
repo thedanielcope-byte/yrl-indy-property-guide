@@ -360,6 +360,12 @@
  </dl>
 </div>
 <!-- QA-END -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Ready to look at homes?</strong> Search active MLS listings across Central Indiana.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/">Search homes &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
 
 <p>Once your offer is accepted, the next question is always the same: when do we get the keys? In Central Indiana, most financed purchases close about 30 to 45 days after the offer is accepted, and cash deals can move much faster. Here&rsquo;s what happens in between, roughly week by week, and what tends to push a closing date back. If you&rsquo;re earlier in the process, start with our guide to <a href="/services/home-buying-process/">the home buying process</a>.</p>
 
@@ -463,15 +469,34 @@
 
  <p style="font-size:.85rem;color:var(--gray);">Sources: <a href="https://mortgagetech.ice.com/resources/data-reports/may-2026-mortgage-monitor" target="_blank" rel="noopener">ICE Mortgage Monitor, May 2026 (March 2026 data)</a> &middot; <a href="https://www.chase.com/personal/mortgage/education/buying-a-home/how-long-to-close-on-a-house" target="_blank" rel="noopener">Chase, how long it takes to close on a house (Jan 2026)</a> &middot; <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-loan-estimate-en-1995/" target="_blank" rel="noopener">CFPB, what is a Loan Estimate</a> &middot; <a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-closing-disclosure-en-1983/" target="_blank" rel="noopener">CFPB, what is a Closing Disclosure</a> &middot; <a href="https://www.consumerfinance.gov/rules-policy/regulations/1026/19/" target="_blank" rel="noopener">CFPB, Regulation Z &sect; 1026.19 and official interpretation</a> &middot; <a href="https://www.law.cornell.edu/regulations/indiana/876-IAC-8-2-2" target="_blank" rel="noopener">876 IAC 8-2-2, earnest money deposits</a> &middot; <a href="https://www.benefits.va.gov/HOMELOANS/documents/docs/va-appraisal-fees-and-timeliness-table.pdf" target="_blank" rel="noopener">VA appraisal fees and timeliness table (effective May 1, 2026)</a> &middot; <a href="https://www.hud.gov/hud-partners/single-family-handbook-4000-1" target="_blank" rel="noopener">HUD Single Family Housing Policy Handbook 4000.1</a> &middot; <a href="https://sf.freddiemac.com/tools-learning/uniform-mortgage-data-program/uad" target="_blank" rel="noopener">Freddie Mac, Uniform Appraisal Dataset</a> &middot; <a href="https://www.homelight.com/blog/states-that-require-real-estate-attorney-at-closing/" target="_blank" rel="noopener">HomeLight, states that require an attorney at closing (Sep 2026)</a> &middot; <a href="https://www.federalreserve.gov/aboutthefed/k8.htm" target="_blank" rel="noopener">Federal Reserve holidays</a></p>
 
- <!-- CTA -->
- <div class="cta-block">
- <h3>Want a Closing That Stays on Schedule?</h3>
- <p>Our team tracks every deadline for you, from earnest money and inspection to the appraisal, title and final walk-through. Tell us your timing and we&rsquo;ll map out your path to closing.</p>
- <div class="btn-group">
- <a href="/services/home-buying-process/" class="btn btn-white">See the Home Buying Process &rarr;</a>
- <a href="/schedule/" class="btn btn-outline">Book a Call With Our Team</a>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a buyer&rsquo;s agent</h2>
+ <p>Tell us what you&rsquo;re looking for (area, budget, timing) and a Your Realty Link buyer&rsquo;s agent will follow up.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="buyer">
+ <input type="hidden" name="source_page" value="blog/how-long-does-it-take-to-close-on-a-house-in-indiana">
+ <input type="hidden" name="interest_type" value="Buy a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What are you looking for?</label>
+ <textarea id="ec-msg" name="message" placeholder="Area, budget, timing"></textarea>
+ <button type="submit">Talk to a buyer&rsquo;s agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+ <p class="end-cta-more">Related: <a href="/services/home-buying-process/">See the Home Buying Process</a></p>
+</section>
+<!-- /END-CTA -->
 
  <hr class="divider">
  <h3>Related Resources</h3>
@@ -618,6 +643,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

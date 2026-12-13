@@ -363,6 +363,12 @@
  </dl>
 </div>
 <!-- QA-END -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Shopping in Avon?</strong> Browse active MLS listings there.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/?q=Avon">See homes for sale in Avon &rarr;</a><a class="page-cta-alt" href="/services/free-home-valuation/">Selling? See what your home is worth</a></div>
+</div>
+<!-- /PAGE-CTA -->
 
 <p>Avon is the west side&rsquo;s family suburb: newer neighborhoods, Avon Community School Corporation and homes that typically run from the $250s to the $450s. What it doesn&rsquo;t have yet is a traditional downtown, and US-36 carries most of the traffic.</p>
 
@@ -463,15 +469,33 @@
 
  <p style="font-size:.85rem;color:var(--gray);">Sources: <a href="https://www.in.gov/dor/files/dn01.pdf" target="_blank" rel="noopener">Indiana DOR county tax rates (2026)</a> &middot; <a href="https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/sub-est2025_18.csv" target="_blank" rel="noopener">U.S. Census Bureau 2025 population estimates</a> &middot; <a href="https://mirrorindy.org/avon-indianapolis-lane-widening-project-public-comment/" target="_blank" rel="noopener">Mirror Indy: US-36 widening</a> &middot; <a href="https://www.stats.indiana.edu/web/profiles/tax_rates_2026/Hendricks.html" target="_blank" rel="noopener">STATS Indiana, 2026 certified tax rates (Indiana DLGF)</a> &middot; <a href="/market-updates/">MIBOR REALTOR Association, Hendricks County (October 2026)</a></p>
 
- <!-- CTA -->
- <div class="cta-block">
- <h3>Thinking About Moving to Avon?</h3>
- <p>We&rsquo;ll walk you through Avon neighborhoods, school boundaries and what homes are really selling for, then set up a search that fits.</p>
- <div class="btn-group">
- <a href="/schedule/" class="btn btn-white">Book a Free Call &rarr;</a>
- <a href="/cities/hendricks-county/avon-indiana-real-estate/" class="btn btn-outline">Avon Real Estate</a>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to an agent who works Avon</h2>
+ <p>Buying or selling in Avon? Tell us what you have in mind and a Your Realty Link agent who knows the area will get back to you.</p>
+ <form class="ipg-lead-form" data-form-type="city">
+ <input type="hidden" name="source_page" value="blog/living-in-avon-indiana-pros-and-cons">
+ <input type="hidden" name="interest_type" value="Real Estate in Avon">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What do you have in mind?</label>
+ <textarea id="ec-msg" name="message" placeholder="Buying, selling, timing, questions"></textarea>
+ <button type="submit">Talk to a local agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+ <p class="end-cta-more">Related: <a href="/cities/hendricks-county/avon-indiana-real-estate/">Avon Real Estate</a></p>
+</section>
+<!-- /END-CTA -->
 
  <hr class="divider">
  <h3>Related Resources</h3>
@@ -620,6 +644,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>

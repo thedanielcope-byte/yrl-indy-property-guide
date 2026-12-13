@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
-"""City pages: send town-specific "search" links to that town's listings and add a short
-call-to-action bar right under the Quick Answer.
+"""City pages: send town-specific "search" links to that town's listings.
+
+Dec 2026: the CTA bar this used to add under the Quick Answer is now the C-4 early box
+written by inject_page_cta.py (run that after this). This script only re-points links
+and removes any old <!-- CITY-CTA --> bar.
 
 - /search/?q=<Town> makes the Displet search filter by city (see inject_search_query.py,
   which recognizes the towns in county_towns.json). Neighborhood pages that aren't MLS
@@ -41,23 +44,8 @@ for path in sorted(glob.glob("cities/*/*/index.html")):
         plain = html.unescape(re.sub(r"<[^>]+>", "", m.group(3)))
         return f'<a href="{search}"{m.group(2)}>{m.group(3)}</a>' if town in plain else m.group(0)
     s = re.sub(r'<a href="(/search/(?:\?q=[^"]*)?)"([^>]*)>(.*?)</a>', repoint, s)
-    # CTA bar under the Quick Answer
-    bar = (f'{START}\n <div class="city-cta" style="display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 24px;">\n'
-           f'  <a href="{search}" class="btn btn-primary">See {town_html} homes for sale &rarr;</a>\n'
-           f'  <a href="/services/free-home-valuation/" class="btn btn-outline">What&rsquo;s my {town_html} home worth?</a>\n'
-           f' </div>\n{END}\n')
+    # the old CTA bar is retired (inject_page_cta.py writes the early box now)
     s = re.sub(re.escape(START) + r".*?" + re.escape(END) + r"\n", "", s, flags=re.S)
-    m = re.search(r"<!-- QA-END -->\n", s)
-    if m:
-        s = s[:m.end()] + bar + s[m.end():]
-    else:   # newer pages without a Quick Answer: put the bar before the first section heading
-        mm = s.find('<main class="content-main">')
-        h = s.find("<h2", mm) if mm >= 0 else -1
-        if h < 0:
-            print("  no anchor:", path)
-        else:
-            ls = s.rfind("\n", 0, h) + 1
-            s = s[:ls] + bar + s[ls:]
     if s != s0:
         open(path, "w", encoding="utf-8").write(s); n += 1
-print("city CTA / search links updated on", n, "pages")
+print("city search links updated on", n, "pages (run inject_page_cta.py next)")

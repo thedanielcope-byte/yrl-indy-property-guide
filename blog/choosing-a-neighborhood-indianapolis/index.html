@@ -245,6 +245,12 @@
  <p>Finding a home you love is only half the decision. The neighborhood around it shapes your daily life and your home's future value just as much as the house itself. Central Indiana offers an enormous range of communities, from walkable urban pockets to quiet suburbs and rural acreage, so it pays to choose deliberately. As you compare areas, our guide to the <a href="/services/home-buying-process/">home buying process</a> can help you keep everything organized.</p>
 
  <!-- section -->
+<!-- PAGE-CTA -->
+<div class="page-cta">
+ <p class="page-cta-text"><strong>Ready to look at homes?</strong> Search active MLS listings across Central Indiana.</p>
+ <div class="page-cta-actions"><a class="btn btn-primary" href="/search/">Search homes &rarr;</a></div>
+</div>
+<!-- /PAGE-CTA -->
  <h2 id="safety">1. Safety and Community Feel</h2>
  <p>Safety is usually the first thing on a buyer's mind, and it is easy to research. Local police departments and public databases publish crime information for many Central Indiana communities, which gives you a factual starting point rather than relying on reputation alone.</p>
  <p>Numbers only tell part of the story, though. Spend time driving through the area at different hours, and if you can, chat with a few neighbors. The feel of a street, whether people are out walking, how homes are maintained, tells you a lot that statistics cannot.</p>
@@ -271,15 +277,34 @@
  <details class="faq-item"><summary>What is the most important factor in choosing a neighborhood?</summary><div class="faq-answer"><p>It varies by buyer. Safety, schools, and everyday conveniences are the big three. Rank them by what matters most to your household and weigh each area against that list.</p></div></details>
  <details class="faq-item"><summary>Should I prioritize the house or the neighborhood?</summary><div class="faq-answer"><p>You can renovate a house, but you cannot move it. A great neighborhood with a good-enough home is often a smarter long-term choice than a perfect home in the wrong location.</p></div></details>
 
- <!-- CTA -->
- <div class="cta-block">
- <h3>Find Your Central Indiana Neighborhood</h3>
- <p>Not sure where to plant roots? Your Realty Link knows these communities inside and out — let's find the right fit for you.</p>
- <div class="btn-group">
- <a href="/search/" class="btn btn-white" target="_blank" rel="noopener">Search Homes for Sale →</a>
- <a href="/neighborhoods/" class="btn btn-outline">Explore Neighborhoods</a>
+<!-- END-CTA -->
+<section class="end-cta" id="talk-to-an-agent">
+ <h2>Talk to a buyer&rsquo;s agent</h2>
+ <p>Tell us what you&rsquo;re looking for (area, budget, timing) and a Your Realty Link buyer&rsquo;s agent will follow up.</p>
+<!-- CLOSING-COST-ESTIMATOR: slot for a closing-cost estimator CTA (brief C-4). Not built yet: it is separate work. -->
+ <form class="ipg-lead-form" data-form-type="buyer">
+ <input type="hidden" name="source_page" value="blog/choosing-a-neighborhood-indianapolis">
+ <input type="hidden" name="interest_type" value="Buy a Home">
+ <div class="form-row">
+ <div>
+ <label for="ec-name">Name *</label>
+ <input type="text" id="ec-name" name="name" required autocomplete="name" placeholder="Your name">
+ </div>
+ <div>
+ <label for="ec-email">Email *</label>
+ <input type="email" id="ec-email" name="email" required autocomplete="email" placeholder="you@example.com">
  </div>
  </div>
+ <label for="ec-phone">Phone (optional)</label>
+ <input type="tel" id="ec-phone" name="phone" autocomplete="tel" placeholder="317-555-1234">
+ <label for="ec-msg">What are you looking for?</label>
+ <textarea id="ec-msg" name="message" placeholder="Area, budget, timing"></textarea>
+ <button type="submit">Talk to a buyer&rsquo;s agent &rarr;</button>
+ <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>
+ </form>
+ <p class="end-cta-more">Related: <a href="/neighborhoods/">Explore Neighborhoods</a></p>
+</section>
+<!-- /END-CTA -->
 
  <hr class="divider">
  <h3>Related Resources</h3>
@@ -423,6 +448,7 @@ document.addEventListener('click', function(e) {
  }
 });
 </script>
+<script src="/assets/js/lead-form.js?v=aadaf0dc" defer></script>
 <script src="/assets/js/site-enhancements.js?v=5cfbd251" defer></script>
 </body>
 </html>
