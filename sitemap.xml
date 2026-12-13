@@ -160,7 +160,7 @@
  </url>
  <url>
  <loc>https://yourrealtylink.com/blog/</loc>
- <lastmod>2026-12-12</lastmod>
+ <lastmod>2026-12-13</lastmod>
  <changefreq>weekly</changefreq>
  <priority>0.7</priority>
  </url>
@@ -6726,4 +6726,10 @@
   <changefreq>monthly</changefreq>
   <priority>0.7</priority>
 </url>
+ <url>
+ <loc>https://yourrealtylink.com/blog/indiana-sales-disclosure-form/</loc>
+ <lastmod>2026-12-13</lastmod>
+ <changefreq>monthly</changefreq>
+ <priority>0.8</priority>
+ </url>
 </urlset>

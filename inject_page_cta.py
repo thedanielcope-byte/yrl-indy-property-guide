@@ -66,6 +66,7 @@ BUYER = re.compile(r"buy|first-time|mortgage|loan|down-payment|pre-approval|new-
 MARKET = re.compile(r"market-update|housing-market|market-forecast|year-in-review")
 # Posts/services the path words don't settle. Homeowner topics -> seller (valuation first).
 OVERRIDE = {
+    "indiana-sales-disclosure-form": "seller",   # N-2: county form, sits beside the seller-disclosure post
     "moving-forward-senior-move-checklist-indianapolis": "seller", "managing-a-senior-move-indianapolis": "seller",
     "home-equity": "seller", "cma-vs-zestimate-indianapolis": "seller",
     "what-hurts-a-home-appraisal-in-indiana": "seller", "uad-3-6-appraisal-changes-indiana": "seller",

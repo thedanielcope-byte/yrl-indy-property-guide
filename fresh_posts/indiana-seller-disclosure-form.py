@@ -34,7 +34,7 @@ POST = dict(
           "reporting what you actually know about the home&rsquo;s condition. Selling as-is doesn&rsquo;t change that."),
  qa_facts=[
   ("Applies to", "Homes with 1&ndash;4 units (IC 32-21-5-1)"),
-  ("The form", "State Form 46234, free from the state: <a href="https://forms.in.gov/Download.aspx?id=16805" target="_blank" rel="noopener">download the current edition</a> (R10, 9-26)"),
+  ("The form", 'State Form 46234, free from the state: <a href="https://forms.in.gov/Download.aspx?id=16805" target="_blank" rel="noopener">download the current edition</a> (R10, 9-26)'),
   ("When it&rsquo;s due", "Before an offer is accepted (IC 32-21-5-10)"),
   ("Standard", "The seller&rsquo;s actual knowledge; not a warranty"),
   ("Late defect disclosure", "Buyer can cancel within 2 business days (IC 32-21-5-13)"),
@@ -90,7 +90,7 @@ POST = dict(
  <p>If the home is in an HOA, Indiana requires you to give the buyer, no later than 10 days before closing, notice that the property is in an HOA community, a copy of the recorded governing documents, a statement of whether there are assessments and how much, and the name and address of a board member, HOA agent or management contact (IC 32-21-5-8.5). An HOA can charge no more than $250 for a statement of unpaid assessments. More in our guide to <a href="/blog/buying-a-home-with-an-hoa-central-indiana/">buying a home with an HOA</a>.</p>
 
  <h2 id="sdf">Not the Same as the Indiana Sales Disclosure Form</h2>
- <p>Search for &ldquo;Indiana sales disclosure form&rdquo; and you&rsquo;ll often land on a different document. The <strong>Sales Disclosure Form (State Form 46021)</strong> is a separate filing under IC 6-1.1-5.5. It reports the sale price and terms to the county so the assessor has real sales data for property values, and it&rsquo;s filed with the county when the deed is recorded. It says nothing about condition, and the title company usually prepares it at closing. Buyers can also use it to apply for the homestead deduction if it&rsquo;s filed by January 15 of the year the taxes are first due (IC 6-1.1-12-44); our <a href="/blog/indiana-homestead-exemption-lower-property-taxes/">homestead guide</a> explains. (See our <a href="/glossary/sales-disclosure-form/">sales disclosure form</a> glossary entry.)</p>
+ <p>Search for &ldquo;Indiana sales disclosure form&rdquo; and you&rsquo;ll often land on a different document. The <strong>Sales Disclosure Form (State Form 46021)</strong> is a separate filing under IC 6-1.1-5.5. It reports the sale price and terms to the county so the assessor has real sales data for property values, and it&rsquo;s filed with the county when the deed is recorded. It says nothing about condition, and the title company usually prepares it at closing. Buyers can also use it to apply for the homestead deduction if it&rsquo;s filed by January 15 of the year the taxes are first due (IC 6-1.1-12-44); our <a href="/blog/indiana-homestead-exemption-lower-property-taxes/">homestead guide</a> explains. Our <a href="/blog/indiana-sales-disclosure-form/">full guide to the Indiana Sales Disclosure Form</a> covers who signs it, the filing fee and the homestead section, and our <a href="/glossary/sales-disclosure-form/">glossary entry</a> has the short version.</p>
 
  <h2 id="tips">Tips for Filling It Out</h2>
  <ul>
