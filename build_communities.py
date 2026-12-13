@@ -199,7 +199,7 @@ def detail_page(c):
  <h3>Ready to Search Homes in {esc(name)}?</h3>
  <p>Browse all active MLS listings in {esc(name)} and {esc(city)} — updated in real time from the MIBOR MLS.</p>
  <div class="btn-group">
- <a href="https://yourrealtylink.com/property-search" class="btn btn-white" target="_blank" rel="noopener">Search {esc(name)} Homes →</a>
+ <a href="/search/" class="btn btn-white" target="_blank" rel="noopener">Search {esc(name)} Homes →</a>
  <a href="/services/free-home-valuation/" class="btn btn-outline" target="_blank" rel="noopener">Get a Free Home Valuation</a>
  <a href="/schedule/" class="btn btn-outline">📅 Schedule a Free Consultation</a>
  </div>
@@ -349,7 +349,7 @@ def build_hub():
   <h3>Buying or Selling in One of These Communities?</h3>
   <p>Your Realty Link knows these neighborhoods block by block. Get a free home valuation or start your search today.</p>
   <div class="btn-group">
-  <a href="https://yourrealtylink.com/property-search" class="btn btn-white" target="_blank" rel="noopener">Search Homes →</a>
+  <a href="/search/" class="btn btn-white" target="_blank" rel="noopener">Search Homes →</a>
   <a href="/services/free-home-valuation/" class="btn btn-outline" target="_blank" rel="noopener">Free Home Valuation</a>
   <a href="/contact/" class="btn btn-outline">Contact Your Realty Link</a>
   </div>

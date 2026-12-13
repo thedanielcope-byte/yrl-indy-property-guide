@@ -67,7 +67,7 @@ VAL_CARD = ('<div class="sidebar-card">\n <div class="sidebar-card-header">Free 
             ' <a href="/services/free-home-valuation/" class="btn btn-primary btn-sm btn-full">Get My Valuation &rarr;</a>\n </div>\n</div>')
 SEARCH_CARD = ('<div class="sidebar-card">\n <div class="sidebar-card-header">Search Indianapolis Homes</div>\n'
                ' <div class="sidebar-card-body">\n <p>Browse all active MLS listings in Central Indiana.</p>\n'
-               ' <a href="https://yourrealtylink.com/property-search" class="btn btn-primary btn-sm btn-full" target="_blank" rel="noopener">Search All Listings &rarr;</a>\n </div>\n</div>')
+               ' <a href="/search/" class="btn btn-primary btn-sm btn-full" target="_blank" rel="noopener">Search All Listings &rarr;</a>\n </div>\n</div>')
 
 def author_box(name):
     name = name or "Your Realty Link"
@@ -159,7 +159,7 @@ def build(p):
         '\n <!-- CTA -->\n <div class="cta-block">\n <h3>Thinking About Buying or Selling in Central Indiana?</h3>\n'
         ' <p>Your Realty Link is here to help — no pressure, just local expertise.</p>\n <div class="btn-group">\n'
         ' <a href="/contact/" class="btn btn-white">Contact Us &rarr;</a>\n'
-        ' <a href="https://yourrealtylink.com/property-search" class="btn btn-outline" target="_blank" rel="noopener">Search Homes</a>\n </div>\n </div>',
+        ' <a href="/search/" class="btn btn-outline" target="_blank" rel="noopener">Search Homes</a>\n </div>\n </div>',
         "\n " + author_box(author),
     ]
     article = '<article class="blog-body">\n' + "\n".join(x for x in parts if x) + '\n </article>'

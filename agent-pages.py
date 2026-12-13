@@ -17,7 +17,7 @@ AGENTS = json.load(open(os.path.join(ROOT, "agents-roster.json"), encoding="utf-
 for _a in AGENTS:
     if _a.get("name", "").startswith("Janet") and re.search(r"\bOwner\b", _a.get("title", "")):
         _a["title"] = "Principal Broker"
-SEARCH_URL = "https://yourrealtylink.com/property-search"
+SEARCH_URL = "/search/"
 
 src = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
 CANON_HDR = re.search(r'<header class="site-header">.*?</header>', src, re.DOTALL).group()
@@ -113,6 +113,8 @@ def clean_site(url):
     u = url.strip()
     label = re.sub(r"^https?://(www\.)?", "", u).rstrip("/")
     if not u.startswith("http"): u = "https://" + u
+    # our own site: link the canonical host, not www (S-8: no www. internal links)
+    u = re.sub(r"^https?://(www\.)?yourrealtylink\.com/?$", "https://yourrealtylink.com/", u, flags=re.I)
     return u, label
 
 def card(a):

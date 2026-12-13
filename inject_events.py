@@ -72,7 +72,7 @@ def build_section(c):
                      'happening in and around %s through %s.</p>' % (t(city), join_natural(linkbits)))
 
     parts.append(' <p>Thinking about making %s home? <a href="/contact/">Contact Your Realty Link</a> '
-                 'or <a href="https://yourrealtylink.com/property-search" target="_blank" rel="noopener">'
+                 'or <a href="/search/" target="_blank" rel="noopener">'
                  'search %s homes for sale</a>.</p>' % (t(city), t(city)))
     parts.append(END)
     return "\n".join(parts) + "\n\n "

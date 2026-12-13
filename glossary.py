@@ -436,7 +436,7 @@ def full_page(p):
  <p>We'll walk you through it in plain English — no pressure, no obligation.</p>
  <div class="btn-group">
  <a href="/contact/" class="btn btn-white">Contact Your Realty Link →</a>
- <a href="https://yourrealtylink.com/property-search" class="btn btn-outline" target="_blank" rel="noopener">Search Homes</a>
+ <a href="/search/" class="btn btn-outline" target="_blank" rel="noopener">Search Homes</a>
  </div>
  </div>
 

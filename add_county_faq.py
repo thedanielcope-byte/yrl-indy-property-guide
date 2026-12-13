@@ -55,7 +55,7 @@ def faqs_for(county, seat, cities, price):
        f"with the urban core — and Your Realty Link knows the local market street by street."),
       (f"How do I search homes for sale in {county}?",
        f"Browse every active MLS listing through the Your Realty Link property search at "
-       f'<a href="https://yourrealtylink.com/property-search">yourrealtylink.com</a>, or call '
+       f'<a href="/search/">yourrealtylink.com</a>, or call '
        f"317-997-7404 for a personalized search and a free comparative market analysis."),
     ]
 

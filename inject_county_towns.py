@@ -9,7 +9,7 @@ import os, re, html, json, glob
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 BEGIN, END = "<!-- COUNTY-ALL-TOWNS -->", "<!-- /COUNTY-ALL-TOWNS -->"
-SEARCH = "https://yourrealtylink.com/property-search"
+SEARCH = "/search/"
 
 TOWNS = json.load(open(os.path.join(ROOT, "county_towns.json"), encoding="utf-8"))
 

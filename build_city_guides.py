@@ -179,7 +179,7 @@ def landing_html(city_key, kind, slug, pdf_name):
         related = [("/services/first-time-home-buyers/","First-Time Home Buyer Services"),
                    ("/services/down-payment-assistance/","Down Payment Assistance in Indiana"),
                    (d["url"], f"{n} Real Estate — Homes for Sale"),
-                   ("https://yourrealtylink.com/property-search","Search Homes on YourRealtyLink.com")]
+                   ("/search/","Search Homes on YourRealtyLink.com")]
         intro = f"This guide was built by <strong>Daniel Cope</strong> at Your Realty Link for people buying in {n} and the surrounding area — with the local details national guides leave out."
     else:
         hero_sub = f"How to sell your {n}, Indiana home for the best price — pricing, prep, marketing, and every step to a smooth closing."
@@ -306,7 +306,7 @@ def thankyou_html(city_key, kind, slug, pdf_name):
  <a class="dl-btn" href="{dl}" download>&#11015; Download the {esc(n)} {typ}'s Guide (PDF)</a>
  <p class="ty-note">Save it, print it, or keep it on your phone. Questions as you read? Call or text Daniel at <a href="tel:3179977404">317-997-7404</a>.</p>
  <div class="ty-cards">
- <div class="ty-card"><h3>Search {esc(n)} Homes</h3><p>Browse every active MLS listing in {esc(n)} and Central Indiana.</p><a href="https://yourrealtylink.com/property-search" target="_blank" rel="noopener">Start searching &rarr;</a></div>
+ <div class="ty-card"><h3>Search {esc(n)} Homes</h3><p>Browse every active MLS listing in {esc(n)} and Central Indiana.</p><a href="/search/" target="_blank" rel="noopener">Start searching &rarr;</a></div>
  <div class="ty-card"><h3>Free Home Valuation</h3><p>Curious what your {esc(n)} home is worth in today's market? Get a no-obligation estimate.</p><a href="/services/free-home-valuation/">Get my value &rarr;</a></div>
  <div class="ty-card"><h3>Explore {esc(n)}</h3><p>Prices, neighborhoods, schools, and local events for {esc(n)}.</p><a href="{d['url']}">See the {esc(n)} guide &rarr;</a></div>
  <div class="ty-card"><h3>Talk to Our Team</h3><p>Talk through your goals with a local Your Realty Link broker — no pressure.</p><a href="/contact/">Get in touch &rarr;</a></div>

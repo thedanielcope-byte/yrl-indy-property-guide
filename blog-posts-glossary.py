@@ -48,7 +48,7 @@ SEARCH_CARD = '''<div class="sidebar-card">
  <div class="sidebar-card-header">Search Indianapolis Homes</div>
  <div class="sidebar-card-body">
  <p>Browse all active MLS listings in Indianapolis and Central Indiana.</p>
- <a href="https://yourrealtylink.com/property-search" class="btn btn-primary btn-sm btn-full" target="_blank" rel="noopener">Search All Listings &rarr;</a>
+ <a href="/search/" class="btn btn-primary btn-sm btn-full" target="_blank" rel="noopener">Search All Listings &rarr;</a>
  </div>
 </div>'''
 
