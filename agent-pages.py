@@ -100,7 +100,7 @@ def bio(a):
         paras = [p.strip() for p in re.split(r"\n\s*\n", custom) if p.strip()]
         return paras or [custom]
     if a.get("lead"):
-        return [f"{n} is the Broker–Owner of Your Realty Link, leading a local boutique team of 20+ agents across Central Indiana. Under Janet's leadership, the brokerage has built its reputation on straight talk, strong marketing, and putting clients first — every single time.",
+        return [f"{n} is the Principal Broker of Your Realty Link, leading a local boutique team of agents across Central Indiana. Under Janet's leadership, the brokerage has built its reputation on straight talk, strong marketing, and putting clients first — every single time.",
                 "Whether you're buying, selling, or investing anywhere in the Indianapolis metro, Janet and the Your Realty Link team bring deep local knowledge to every transaction."]
     if "Referral" in t:
         return [f"{n} is a referral partner of Your Realty Link. Connect with {first} and the Your Realty Link team to get matched with the right agent for your buying, selling, or investment goals anywhere in Central Indiana."]
@@ -333,8 +333,10 @@ def expertise_for(a):
 PREMIUM_CSS = """
  .ah-grid { display:grid; grid-template-columns:230px 1fr; gap:34px; align-items:center; }
  .ah-photo { width:100%; border-radius:14px; box-shadow:0 6px 22px rgba(0,0,0,.28); display:block; }
- .ah-title { font-size:1.05rem; color:rgba(255,255,255,.9); margin:2px 0 6px; }
- .ah-tag { color:rgba(255,255,255,.8); margin:0 0 18px; max-width:560px; }
+ .ah-title { font-size:1.05rem; color:rgba(255,255,255,.9); margin:2px 0 18px; }
+ .ah-tag { color:rgba(255,255,255,.8); margin:14px 0 0; max-width:560px; }
+.ah-areas { color:rgba(255,255,255,.85); margin:14px 0 0; font-size:.95rem; }
+.ah-areas a { color:#fff; text-decoration:underline; text-underline-offset:2px; }
  .ah-cta { display:flex; flex-wrap:wrap; gap:12px; }
  .ah-cta a { font-weight:600; font-size:.95rem; padding:12px 22px; border-radius:8px; text-decoration:none; }
  .ah-cta .btn-primary { background:var(--red); color:#fff; }
@@ -434,7 +436,7 @@ PREMIUM_CSS = """
 def premium_agent_page(a):
     first = first_name(a["name"]); tel = re.sub(r"\D", "", a["phone"])
     bio_html = "\n   ".join(f"<p>{esc(p)}</p>" for p in bio(a))
-    tagline = esc((a.get("tagline") or "").strip() or "Helping buyers, sellers, and investors across the Indianapolis metro with local knowledge and straight talk.")
+    tagline = esc((a.get("tagline") or "").strip())   # C-5: intro only when the agent has one
     exp = "".join(f'<div class="exp-card">{esc(x)}</div>' for x in expertise_for(a))
     areas = a.get("areas") or []
     areas_html = ('<h3 style="margin-top:30px;">Cities &amp; Neighborhoods ' + esc(first) + ' Serves</h3>\n <p style="color:#6e6e70;margin:2px 0 4px;">Explore the areas ' + esc(first) + ' works in most:</p>\n <div class="area-links">' + "".join(f'<a href="{u}">{esc(l)}</a>' for l, u in areas) + '</div>') if areas else ''
@@ -445,6 +447,17 @@ def premium_agent_page(a):
     if len(desc) > 155:   # long titles: drop the search clause so Google doesn't truncate
         desc = f'{a["name"]}, {a["title"]} at Your Realty Link. Explore {first}’s expertise and get in touch to buy, sell, or invest.'
     schema = {"@context":"https://schema.org","@type":"RealEstateAgent","name":a["name"],"jobTitle":a["title"],"image":a["photo"],"telephone":a["phone"],"email":a["email"],"url":f"https://yourrealtylink.com/agents/{a['slug']}/","worksFor":{"@type":"RealEstateAgent","@id":"https://yourrealtylink.com/#business","name":"Your Realty Link","url":"https://yourrealtylink.com"},"areaServed":"Central Indiana"}
+    if areas:   # the areas listed on the page (hero + expertise band)
+        schema["areaServed"] = [{"@type": "Place", "name": l} for l, _ in areas]
+    # C-5 title: "{Name}, REALTOR® in {Main area}, IN" when the roster gives a main area and the
+    # agent's title is REALTOR; kept only if it fits in 60 characters, else the usual title.
+    page_title = f"{a['name']} — {a['title']} | Your Realty Link"
+    if areas and a["title"].strip().upper() == "REALTOR":
+        t = f"{a['name']}, REALTOR® in {areas[0][0]}, IN | Your Realty Link"
+        if len(t) <= 60: page_title = t
+    hero_extra = "".join("\n " + x for x in [
+        ('<p class="ah-areas">Serves ' + ", ".join(f'<a href="{u}">{esc(l)}</a>' for l, u in areas[:6]) + (' and more' if len(areas) > 6 else '') + '</p>') if areas else '',
+        ('<p class="ah-tag">' + tagline + '</p>') if tagline else ''] if x)
 
     # ── Credentials / quick-facts strip ──
     years = str(a.get("years") or "").strip()
@@ -485,7 +498,7 @@ def premium_agent_page(a):
         (f"Does {first} help both buyers and sellers?",
          f"Yes. {first} represents both buyers and sellers with Your Realty Link — from first-time buyers and move-up families to sellers pricing a home and investors building a portfolio."),
         (f"Is {first} part of a larger team?",
-         "Yes — Your Realty Link is a local boutique brokerage led by Principal Broker Janet Giles-Schultz, with 20+ experienced agents serving Central Indiana."),
+         "Yes — Your Realty Link is a local boutique brokerage led by Principal Broker Janet Giles-Schultz, with a team of experienced agents serving Central Indiana."),
     ]
     faq_html = ('<section class="section"><div class="container" style="max-width:820px;"><h2>Frequently Asked Questions</h2><div class="faq-list">'
         + "".join(f'<details class="faq-item"><summary>{esc(q)}</summary><p>{esc(anv)}</p></details>' for q, anv in faqs)
@@ -526,11 +539,11 @@ def premium_agent_page(a):
 <head>
  <meta charset="UTF-8">
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>{esc(a['name'])} — {esc(a['title'])} | Your Realty Link</title>
+ <title>{esc(page_title)}</title>
  <meta name="description" content="{esc(desc)}">
  <meta name="robots" content="index, follow">
  <link rel="canonical" href="https://yourrealtylink.com/agents/{a['slug']}/">
- <meta property="og:title" content="{esc(a['name'])} — {esc(a['title'])} | Your Realty Link">
+ <meta property="og:title" content="{esc(page_title)}">
  <meta property="og:description" content="{esc(desc)}">
  <meta property="og:url" content="https://yourrealtylink.com/agents/{a['slug']}/">
  <meta property="og:type" content="profile">
@@ -561,12 +574,11 @@ def premium_agent_page(a):
  <div class="ah-info">
  <h1>{esc(a['name'])}</h1>
  <p class="ah-title">{esc(a['title'])} · Your Realty Link · Central Indiana</p>
- <p class="ah-tag">{tagline}</p>
  <div class="ah-cta">
  <a class="btn-primary" href="#work-with">Work With {esc(first)}</a>
- <a class="btn-ghost" href="{mailto}">Email {esc(first)}</a>
  <a class="btn-ghost" href="tel:{tel}">Call / Text {esc(a['phone'])}</a>
- </div>
+ <a class="btn-ghost" href="{mailto}">Email {esc(first)}</a>
+ </div>{hero_extra}
  </div>
  </div>
  </div>
@@ -674,7 +686,7 @@ def premium_agent_page(a):
  <div class="container" style="max-width:820px;">
  <h2>Work With {esc(a['name'])}</h2>
  <p>Tell {esc(first)} what you're looking for and you'll get a personal reply — no pressure, no obligation.</p>
- <form class="ipg-lead-form agent-work-form">
+ <form class="ipg-lead-form agent-work-form" data-form-type="agent_profile">
  <input type="hidden" name="source" value="agent-{a['slug']}">
  <input type="hidden" name="tags" value="agent-lead,agent-{a['slug']}">
  <input type="hidden" name="source_page" value="agents/{a['slug']}">
