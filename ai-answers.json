@@ -389,5 +389,51 @@
         "value": "Still the appraiser&rsquo;s independent opinion"
       }
     ]
+  },
+  {
+    "page": "blog/why-real-estate-agents-switch-brokerages-indianapolis/",
+    "question": "Why do real estate agents switch brokerages?",
+    "answer": "Most agents who switch brokerages do it for one of a few reasons: a split that no longer fits their production, fees that keep adding up, support that isn&rsquo;t there when a deal goes wrong, or a culture that changed. Before you move, compare every fee, the cap and split, mentoring, offices, tools and culture, not just the headline split.",
+    "facts": [
+      {
+        "label": "Common reasons",
+        "value": "Split, fee creep, missing support, culture"
+      },
+      {
+        "label": "Compare",
+        "value": "Fees, cap and split, mentoring, offices, tools, culture"
+      },
+      {
+        "label": "Before you sign",
+        "value": "Active listings, pending deals and any non-compete terms"
+      },
+      {
+        "label": "Your Realty Link",
+        "value": "No monthly, franchise, transaction or desk fees"
+      }
+    ]
+  },
+  {
+    "page": "blog/why-join-a-real-estate-team-instead-of-going-independent/",
+    "question": "Should you join a real estate team or go independent?",
+    "answer": "It depends on where your business is. Going independent keeps more of each commission, but you become your own marketing, admin and support. A team or a supportive brokerage gives you mentoring, tools and people to call, in exchange for a share of each deal. Compare your net income at realistic production, not the split alone.",
+    "facts": [
+      {
+        "label": "Independent",
+        "value": "Bigger share of each deal; you cover every cost and task"
+      },
+      {
+        "label": "Team",
+        "value": "Shared leads, admin and mentoring for a share of each deal"
+      },
+      {
+        "label": "Compare",
+        "value": "Net income at realistic production, after your own costs"
+      },
+      {
+        "label": "Your Realty Link",
+        "value": "1-on-1 mentoring; no monthly, franchise, transaction or desk fees"
+      }
+    ]
   }
 ]

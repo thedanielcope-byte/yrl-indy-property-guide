@@ -24,10 +24,14 @@ DATA = json.load(open("post-faqs.json", encoding="utf-8"))
 M = {k: (f"<!-- {k} -->", f"<!-- /{k} -->") for k in ("POST-FAQ", "POST-FAQ-TOC", "POST-FAQ-LD")}
 
 
+PH = "\x02"   # where an earlier run's visible FAQ sat; a re-run puts it back in the same place
+
+
 def strip(s, key):
     a, b = M[key]
     tail = r"\n(?:[ \t]*\n)?" if key == "POST-FAQ" else r"\n?"   # the visible block is followed by one blank line
-    return re.sub(r"[ \t]*" + re.escape(a) + r".*?" + re.escape(b) + tail, "", s, flags=re.S)
+    keep = (lambda m: m.group(1) + PH) if key == "POST-FAQ" else (lambda m: "")
+    return re.sub(r"([ \t]*)" + re.escape(a) + r".*?" + re.escape(b) + tail, keep, s, flags=re.S)
 
 
 def vis(t):   # plain text -> HTML text
@@ -71,13 +75,21 @@ for slug, qas in DATA.items():
         if 'id="faq"' in s:
             print("  skip (id=faq taken, no parsable Q&A)", slug); skipped += 1; continue
         pairs = [(x["q"], x["a"]) for x in qas]
-        # visible block above the closing CTA (and its <!-- CTA BLOCK --> comment, if present)
+        # visible block: where an earlier run put it; else above the closing CTA (and its
+        # <!-- CTA BLOCK --> comment, if present). Since C-4 (Dec 2026) most posts have no
+        # cta-block, so the END-CTA / RECRUIT-FORM markers count as the closing CTA too.
         art = s.find("<article")
-        cta = s.find('<div class="cta-block">', art)
+        if PH in s:
+            cta = s.index(PH)
+        else:
+            cands = [i for i in (s.find(x, art) for x in ('<div class="cta-block">', "<!-- END-CTA -->", "<!-- RECRUIT-FORM -->")) if i >= 0]
+            cta = min(cands) if cands else -1
         if art < 0 or cta < 0:
             print("  skip (no CTA block)", slug); skipped += 1; continue
         line = s.rfind("\n", 0, cta) + 1
         indent = re.match(r"[ \t]*", s[line:]).group(0)
+        if PH in s:
+            s = s[:line] + s[cta + 1:]
         prev = s.rfind("\n", 0, line - 1) + 1
         if s[prev:line].strip().startswith("<!-- CTA"):
             line = prev
@@ -103,6 +115,7 @@ for slug, qas in DATA.items():
     head = s.index("</head>")
     s = s[:head] + f'{a}<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>{b}\n' + s[head:]
 
+    s = re.sub(r"[ \t]*" + PH, "", s)
     if s != orig:
         done += 1
         if not CHECK:

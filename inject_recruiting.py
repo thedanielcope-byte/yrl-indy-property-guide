@@ -16,6 +16,10 @@ join-yrl only:
 Comparison page: same Quick Answer link swap; the red CTA's first button becomes "Set up a
 coffee with Janet".
 
+N-3 (Phase 4, Dec 13 2026): RECRUIT-CHECKLIST ("what to compare", questions only) on the switch
+post and the comparison page, RECRUIT-TEAM-TABLE on the team post, RECRUIT-FORM as the end CTA
+on both posts, question H2s, and Janet (not Daniel) as the recruiting broker in their copy.
+
 Idempotent: marker blocks are replaced in place on a re-run; one-time text fixes only apply
 when the old text is still there.
 """
@@ -228,5 +232,169 @@ for p in POSTS:
                lambda m: m.group(1) + END_CTA_NEW, t, count=1, flags=re.S)
     open(p, "w", encoding="utf-8").write(t)
 
+# ── N-3 (Phase 4): recruiting content refresh ───────────────────────────────
+# A shared "what to compare" checklist (questions to ask, no numbers) on the switch post and
+# the comparison page; a qualitative team / brokerage / independent table on the team post;
+# the coffee form as the end CTA on both posts; body copy that named Daniel as the recruiting
+# broker now names Janet; question-style H2s (Rule 10). Quick Answers live in ai-answers.json,
+# FAQs in post-faqs.json.
+CHECK_ITEMS = [
+    ("Fees", "What will I pay every month and on every deal? Ask for every fee in writing: "
+             "monthly, desk, technology, transaction, franchise and E&amp;O."),
+    ("Cap and split", "How is the split structured? Is there an annual cap, what counts toward it, "
+                      "and what do I pay once I reach it?"),
+    ("Mentoring", "Who do I call when a deal goes sideways, and does the broker pick up? "
+                  "Is there 1-on-1 help, or only group classes?"),
+    ("Office access", "Where are the offices, and can I use them to meet clients, make copies "
+                      "or drop off files?"),
+    ("Tools", "Which tools come with my license there, like transaction management and email, "
+              "and which ones do I pay for myself?"),
+    ("Culture", "Do the agents help each other or compete? Ask two or three of them privately "
+                "what it&rsquo;s like to work there."),
+]
+
+
+def checklist(heading):
+    items = "\n".join(f" <li><strong>{k}.</strong> {v}</li>" for k, v in CHECK_ITEMS)
+    return f"""<!-- RECRUIT-CHECKLIST -->
+{heading}
+ <ul class="recruit-checklist">
+{items}
+ </ul>
+<!-- /RECRUIT-CHECKLIST -->
+"""
+
+
+TEAM_TABLE = """<!-- RECRUIT-TEAM-TABLE -->
+ <h3 id="team-brokerage-independent">Team, brokerage or independent?</h3>
+ <div style="overflow-x:auto;">
+ <table class="data-table">
+ <thead><tr><th scope="col"></th><th scope="col">Join a team</th><th scope="col">Your own business at a brokerage</th><th scope="col">Go independent</th></tr></thead>
+ <tbody>
+ <tr><td>Who finds your clients</td><td>The team shares leads, and you prospect too</td><td>You do, with the brokerage&rsquo;s name behind you</td><td>You do, entirely</td></tr>
+ <tr><td>Paperwork and admin</td><td>Often shared with the team</td><td>You, with broker help and tools</td><td>You, or someone you pay</td></tr>
+ <tr><td>Mentoring</td><td>The team leader and the broker</td><td>Your broker</td><td>Peers you find yourself</td></tr>
+ <tr><td>Your share of each commission</td><td>Smallest; the team and the brokerage each take a share</td><td>Larger; set by your split and any cap</td><td>All of it, before your own costs</td></tr>
+ <tr><td>Costs you cover</td><td>Usually the fewest</td><td>Your own marketing and dues, plus any brokerage fees</td><td>All of them</td></tr>
+ <tr><td>Often a fit for</td><td>Newer agents who want leads and structure</td><td>Agents building their own book with support</td><td>Experienced agents ready to run every part of a business</td></tr>
+ </tbody>
+ </table>
+ </div>
+<!-- /RECRUIT-TEAM-TABLE -->
+"""
+
+JANET_QUOTE = (' <div class="highlight-box">\n'
+               ' <p>"I want to assure you that I am not in competition with my agents. My focus is on building a real '
+               'estate family — supporting agents so they can do their best work for clients."</p>\n'
+               ' <cite>— Janet Giles-Schultz, Principal Broker, Your Realty Link</cite>\n'
+               ' </div>\n')
+
+RELATED_AGENTS = """<div class="sidebar-card-header">Related Reading</div>
+ <div class="sidebar-card-body">
+ <ul class="contact-list">
+ <li><a href="/services/brokerage-comparison/">How to Compare Brokerages</a></li>
+ <li><a href="/blog/yrl-agent-commission-structure-what-you-need-to-know/">YRL Agent Commission Structure</a></li>
+ <li><a href="/services/agent-training/">Agent Training at Your Realty Link</a></li>
+ </ul>"""
+
+SWITCH = "blog/why-real-estate-agents-switch-brokerages-indianapolis/index.html"
+TEAM = "blog/why-join-a-real-estate-team-instead-of-going-independent/index.html"
+POST_CTA_RE = r' <!-- CTA BLOCK -->\n <div class="cta-block">.*?\n </div>\n </div>\n'
+
+
+def post_common(t, slug):
+    t = put(t, "<!-- RECRUIT-FORM -->", "<!-- /RECRUIT-FORM -->", form(f"blog/{slug}"), replace_re=POST_CTA_RE)
+    t = t.replace('<a href="/services/join-yrl/#recruit-form" class="btn btn-primary btn-sm btn-full">Set up a coffee with Janet</a>',
+                  '<a href="#recruit-form" class="btn btn-primary btn-sm btn-full">Set up a coffee with Janet</a>')
+    t = re.sub(r'Updated [A-Z][a-z]+ 2026</p>', 'Updated December 2026</p>', t, count=1)
+    t = re.sub(r'("dateModified": ")[0-9-]+(")', r'\g<1>2026-12-13\g<2>', t, count=1)
+    return t
+
+
+# Why agents switch brokerages
+t = open(SWITCH, encoding="utf-8").read()
+for old, new in [
+    ('<h2 id="real-reasons">The Real Reasons Agents Switch</h2>', '<h2 id="real-reasons">Why Do Real Estate Agents Switch Brokerages?</h2>'),
+    ('<h2 id="false-reasons">Reasons That Sound Good but Often Don\'t Hold Up</h2>', '<h2 id="false-reasons">Which Reasons to Switch Don\'t Hold Up?</h2>'),
+    ('<h2 id="what-to-evaluate">What to Actually Evaluate Before You Move</h2>', '<h2 id="what-to-evaluate">What Should You Compare Before You Switch?</h2>'),
+    ('<h2 id="when-to-stay">When Switching Isn\'t the Answer</h2>', '<h2 id="when-to-stay">When Is Switching Not the Answer?</h2>'),
+    ('<h2 id="yrl-approach">What Your Realty Link Offers Agents</h2>', '<h2 id="yrl-approach">What Does Your Realty Link Offer Agents?</h2>'),
+    ('<p>You work directly with Real Estate Broker <strong>Daniel Cope</strong> — not layers of management.',
+     '<p>You work directly with Principal Broker <strong>Janet Giles-Schultz</strong>, not layers of management.'),
+    ('There are no surprise fees.', 'There are no monthly, franchise, transaction or desk fees.'),
+]:
+    t = once(t, old, new)
+# The evaluate section: the checklist replaces the five bold paragraphs, and the quote with a
+# made-up dollar figure gives way to Janet's own words from the join page.
+m = re.search(r'( <p>The agents who make confident, good moves tend to evaluate the same handful of things — carefully\.</p>\n)'
+              r'.*?</div>\n', t, re.S)
+if m and "<!-- RECRUIT-CHECKLIST -->" not in t:
+    t = (t[:m.start()] + ' <p>The agents who make confident, good moves ask the same handful of questions, and get the '
+         'answers in writing. Then they run the numbers against their last twelve months of business.</p>\n'
+         + checklist(' <h3 id="compare-checklist">What to compare before you switch</h3>')
+         + ' <p>Ask about the move itself too: what happens to your active listings and pending deals, and whether your '
+         'current agreement has any non-compete or non-solicitation terms.</p>\n\n' + JANET_QUOTE + t[m.end():])
+else:
+    t = put(t, "<!-- RECRUIT-CHECKLIST -->", "<!-- /RECRUIT-CHECKLIST -->",
+            checklist(' <h3 id="compare-checklist">What to compare before you switch</h3>'))
+t = re.sub(r'<div class="sidebar-card-header">Related Reading</div>\n <div class="sidebar-card-body">\n <ul class="contact-list">.*?</ul>',
+           lambda m_: RELATED_AGENTS.replace('/blog/yrl-agent-commission-structure-what-you-need-to-know/">YRL Agent Commission Structure',
+                                              '/blog/why-join-a-real-estate-team-instead-of-going-independent/">Join a Team or Go Independent?'),
+           t, count=1, flags=re.S)
+t = post_common(t, "why-real-estate-agents-switch-brokerages-indianapolis")
+open(SWITCH, "w", encoding="utf-8").write(t)
+
+# Join a team vs going independent
+t = open(TEAM, encoding="utf-8").read()
+for old, new in [
+    (" This isn't a sales pitch — it's an honest conversation about what <strong>joining a real estate team in Indianapolis</strong> actually looks like versus what going independent really means in practice. I've been on both sides of this equation, and I'll tell you what I've learned.</p>",
+     " This isn't a sales pitch. It's an honest look at what <strong>joining a real estate team in Indianapolis</strong> actually looks like, and what going independent really means in practice.</p>"),
+    ("The industry's high first-year dropout rate isn't random — it's largely a function of agents trying to do everything alone without the infrastructure to sustain it.",
+     "That's a big part of why the first couple of years are so hard for agents who try to do everything alone."),
+    ('<h2 id="reality-solo">The Reality of Going Solo in Real Estate</h2>', '<h2 id="reality-solo">What Is It Really Like to Go Solo in Real Estate?</h2>'),
+    ('<h2 id="what-team-provides">What a Team Provides That You Can\'t Get Alone</h2>', '<h2 id="what-team-provides">What Does a Team Give You That You Can\'t Get Alone?</h2>'),
+    ('<h2 id="commission-split">The Commission Split Question — What Actually Matters</h2>', '<h2 id="commission-split">How Should You Think About the Commission Split?</h2>'),
+    ('<h2 id="yrl-model">Your Realty Link\'s Team Model Explained</h2>', '<h2 id="yrl-model">How Does Your Realty Link Work for Agents?</h2>'),
+    ('<h2 id="who-thrives">Who Thrives at Your Realty Link</h2>', '<h2 id="who-thrives">Who Does Well at Your Realty Link?</h2>'),
+    ('<h2 id="how-to-join">How to Join Your Realty Link</h2>', '<h2 id="how-to-join">How Do You Join Your Realty Link?</h2>'),
+    ('<p>Our agents have access to professional marketing tools and listing resources, transaction support, and the experience of a broker who has worked through every kind of real estate situation the Indianapolis market produces. We serve buyers and sellers across Central Indiana — from Hamilton County in the north to Johnson County in the south, and across Marion, Hendricks, Hancock, and surrounding counties.</p>',
+     '<p>There are no monthly, franchise, transaction or desk fees. You get 1-on-1 mentoring, Office 365 and Dotloop so you can work from anywhere, and offices to use: the main office on Southport Rd plus satellite offices in Irvington and Shelbyville. Our agents work across Central Indiana, from Hamilton County in the north to Johnson County in the south, and across Marion, Hendricks, Hancock and the surrounding counties.</p>'),
+    ("rather than grinding through the statistics that wash most new agents out in the first two years.",
+     "rather than grinding through the first two years alone."),
+    ("Daniel Cope has those conversations personally, which means you're talking to the actual decision-maker and the person you'd be working with every day.",
+     "Janet Giles-Schultz, our Principal Broker, has those conversations personally, so you're talking to the person who makes the decision."),
+    ("If you're a licensed Indianan agent considering your next move,", "If you're a licensed Indiana agent considering your next move,"),
+    ("<p>If you're a licensed Indiana agent considering your next move, visit <a href=\"/about/\">our About page</a> to learn more about Your Realty Link, or reach out directly to start a conversation.",
+     "<p>If you're a licensed Indiana agent considering your next move, visit <a href=\"/about/\">our About page</a> to learn more about Your Realty Link, or use the form below to set up a coffee with Janet."),
+]:
+    t = once(t, old, new)
+t = re.sub(r' <div class="highlight-box">\n <p>"I built Your Realty Link around a simple idea:.*?</div>\n', lambda m_: JANET_QUOTE, t, count=1, flags=re.S)
+t = put(t, "<!-- RECRUIT-TEAM-TABLE -->", "<!-- /RECRUIT-TEAM-TABLE -->", TEAM_TABLE, anchor=" <!-- SECTION 3 -->")
+t = re.sub(r'<div class="sidebar-card-header">Related Posts</div>\n <div class="sidebar-card-body">\n <ul class="contact-list">.*?</ul>',
+           lambda m_: RELATED_AGENTS, t, count=1, flags=re.S)
+t = post_common(t, "why-join-a-real-estate-team-instead-of-going-independent")
+open(TEAM, "w", encoding="utf-8").write(t)
+
+# Comparison page: the H2 the brief asks for, with the same checklist. It replaces the old
+# "What Agents Should Actually Evaluate" paragraph (which used made-up 90%/80% splits).
+c = open(COMP, encoding="utf-8").read()
+CMP_HEAD = (' <h2 id="how-to-compare">How to Compare Real Estate Brokerages in Indianapolis</h2>\n'
+            ' <p>Most comparisons start and end with the commission split, and that&rsquo;s a mistake. The split matters, '
+            'but what you take home depends on every fee, the support you get when a deal gets hard, and whether you '
+            'like working there. Ask every brokerage you&rsquo;re considering the same questions, get the answers in '
+            'writing, and run them against your last twelve months of business.</p>')
+m = re.search(r' <h2>What Agents Should Actually Evaluate</h2>\n <p>.*?</p>\n', c, re.S)
+if m:
+    c = c[:m.start()] + checklist(CMP_HEAD) + c[m.end():]
+else:
+    c = put(c, "<!-- RECRUIT-CHECKLIST -->", "<!-- /RECRUIT-CHECKLIST -->", checklist(CMP_HEAD))
+c = once(c, "<p>Your Realty Link offers splits that let agents keep more of what they earn — without hidden caps, graduated tiers, or fine print that takes back what the headline number promised.</p>",
+         "<p>Competitive splits and a cap, explained in your first conversation, so you know exactly what you keep before you move.</p>")
+c = once(c, "<p>No desk fees. No technology fees. No franchise royalties. No monthly charges that drain your income whether you close deals or not. We make money when you make money.</p>",
+         "<p>No monthly fees, no franchise fees, no transaction fees and no desk fees, so nothing drains your income in a slow month.</p>")
+c = once(c, "<p>every active listing, technology tools, and marketing resources that help you serve your clients professionally without paying out of pocket for basic infrastructure.</p>",
+         "<p>MIBOR MLS access plus Office 365 and Dotloop, so you can serve clients from the office, from home or from anywhere with wifi.</p>")
+open(COMP, "w", encoding="utf-8").write(c)
+
 words = len(re.sub(r"&[a-z]+;", "'", QA_LEAD).split())
-print(f"recruiting blocks injected (join-yrl, brokerage-comparison, 3 recruiting posts); quick answer {words} words")
+print(f"recruiting blocks injected (join-yrl, brokerage-comparison, 3 recruiting posts; N-3 refresh); quick answer {words} words")
