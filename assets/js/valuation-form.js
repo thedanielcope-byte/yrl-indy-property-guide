@@ -141,8 +141,10 @@
         phone: data.phone,
         message: 'Home valuation request: ' + (data.address || ''),
         source: data.source || (vAttr && vAttr.source) || 'home-valuation',
-        tags: (data.tags || 'valuation-lead') + (vAttr && vAttr.campaign ? ',utm:' + vAttr.campaign : ''),
+        tags: (data.tags || 'valuation-lead') + ',form-valuation' + (vAttr && vAttr.campaign ? ',utm:' + vAttr.campaign : ''),
         source_page: data.source_page || 'home-valuation',
+        form_type: 'valuation',
+        lead_track: 'buyer_seller',
         'cf-turnstile-response': tsToken || ''
       })
     }).then(function (r) {
