@@ -243,7 +243,7 @@ POST = dict(
 """,
  faqs=[
   ("When is the deadline to file for the homestead deduction in Indiana?",
-   "The current state form says the application must be completed, dated and filed or postmarked with the county auditor on or before January 15 of the year the property taxes are first due. If you close and move in during 2026, file by January 15, 2027 for the deduction to apply to taxes paid in 2027. Some county websites still list older dates, so file as soon as you move in."),
+   "January 15 of the year the property taxes are first due. The state form says the application must be completed, dated and filed or postmarked with the county auditor by then. If you close and move in during 2026, file by January 15, 2027 for the deduction to apply to taxes paid in 2027. Some county sites still list older dates, so file early."),
   ("Do I have to file for the homestead deduction every year?",
    "No. Once it's approved, the deduction carries over each year while you own and live in the home. You reapply only if the property is sold or the title changes, such as adding or removing an owner or moving the home into a trust. Refinancing alone doesn't require a new application."),
   ("Can I file for the homestead deduction online in Indiana?",
@@ -251,9 +251,9 @@ POST = dict(
   ("How do I know if my homestead deduction was filed at closing?",
    "Check your county's property or tax lookup, which in most counties shows whether a parcel has the homestead deduction. Your property tax bill also lists the deductions applied. If it isn't there a few weeks after closing, call the county auditor or file it yourself."),
   ("What happens if I miss the January 15 deadline?",
-   "You pay that year's property taxes without the deduction. File anyway: the application then applies to the following year's taxes and every year after while you qualify."),
+   "You pay that year's property taxes without the deduction, but file anyway. The application then applies to the following year's taxes and every year after that while you own and live in the home. Afterward, check your county's property lookup to confirm the deduction shows on your parcel, and call the county auditor if it doesn't."),
   ("Do I need a separate form for the supplemental homestead deduction?",
-   "No. The state form says the county auditor applies the supplemental deduction for anyone who qualifies for the standard homestead deduction. Over-65, disability and veteran deductions do need their own applications."),
+   "No. The state form says the county auditor applies the supplemental deduction for anyone who qualifies for the standard homestead deduction, so there's no separate application for it. Other deductions, such as the over-65, disability and veteran deductions, do need their own applications, so ask your county auditor which forms apply to you."),
  ],
  sources=[
   ("Indiana DLGF, State Form 5473 / Form HC10 (R21 / 7-25)", STATE_FORM),

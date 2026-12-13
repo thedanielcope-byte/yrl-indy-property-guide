@@ -12,7 +12,7 @@ Data: ai-answers.json — [{page, question, answer, facts:[{label,value}]}]. The
 value strings are inserted as HTML (they may contain <strong>/<a>), so they must be
 trusted, accurate summaries of the page's OWN content (no new facts).
 
-Idempotent (marker <!-- QA-START -->). Anchor: inserts after the blog <div class="post-meta">.
+Idempotent (marker <!-- QA-START -->); an existing box is refreshed when its JSON entry changes. Anchor: inserts after the blog <div class="post-meta">.
 Validates each target's anchor + on-disk existence. Run after regenerating any target page.
 
 Usage: python3 inject_ai_answer.py [--dry]
@@ -44,14 +44,24 @@ def speakable(canon):
 
 def main():
     data = json.load(open(os.path.join(ROOT, "ai-answers.json"), encoding="utf-8"))
-    done = skipped = noanchor = missing = 0
+    done = skipped = noanchor = missing = updated = 0
     for rec in data:
         idx = os.path.join(ROOT, rec["page"].strip("/"), "index.html")
         if not os.path.exists(idx):
             missing += 1; print("  ! missing:", rec["page"]); continue
         s = orig = open(idx, encoding="utf-8").read()
         if START in s:
-            skipped += 1; continue
+            # Refresh an existing box only when ai-answers.json changed (ignoring the glossary
+            # links gloss_autolink.py adds), so edits to the JSON reach the page.
+            cur = re.search(re.escape(START) + r".*?" + re.escape(END), s, re.S).group(0)
+            plain = re.sub(r'<a href="[^"]*" class="gloss-link">(.*?)</a>', r"\1", cur)
+            if plain.strip() == block(rec).strip():
+                skipped += 1; continue
+            s = s.replace(cur, block(rec).strip(), 1)
+            updated += 1
+            if not DRY:
+                open(idx, "w", encoding="utf-8").write(s)
+            continue
         if not META_ANCHOR.search(s):
             noanchor += 1; print("  ! no post-meta anchor:", rec["page"]); continue
         s = META_ANCHOR.sub(lambda m: m.group(1) + "\n" + block(rec), s, count=1)
@@ -65,8 +75,8 @@ def main():
             if not DRY:
                 open(idx, "w", encoding="utf-8").write(s)
     tag = " (dry-run)" if DRY else ""
-    print("\nai-answer%s — added: %d | already had it: %d | no anchor: %d | missing: %d"
-          % (tag, done, skipped, noanchor, missing))
+    print("\nai-answer%s — added: %d | refreshed: %d | already had it: %d | no anchor: %d | missing: %d"
+          % (tag, done, updated, skipped, noanchor, missing))
 
 
 if __name__ == "__main__":
