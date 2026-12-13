@@ -72,9 +72,9 @@ OVERRIDES = {
  "blog/indiana-seller-disclosure-form/": (
   "Indiana Seller's Disclosure Form 46234 (2026), Explained",
   "Get the official Indiana seller's disclosure (State Form 46234), what you must disclose and when, who's exempt, and how it differs from the sales disclosure."),
- "utilities/": (
-  "Central Indiana Utility Lookup: Who Serves Your Town",
-  "Who supplies electric, gas, water, sewer, trash and internet in each Central Indiana town: AES Indiana, Duke, CenterPoint, Citizens and more, with setup links."),
+ "utilities/": (   # N-8 (Dec 2026 brief): the page leads with a lookup table by city
+  "Indiana Utility Lookup by City: Electric, Gas, Water",
+  "Look up the electric, gas, water, sewer and trash provider for 62 Central Indiana cities in one table, with phone numbers and start-service links."),
  "blog/living-in-indianapolis-pros-and-cons/": (
   "Is Indianapolis a Good Place to Live? Pros and Cons (2026)",
   "Honest pros and cons of living in Indianapolis for 2026: affordable for a metro of 2.2 million, simple taxes, easy commutes, and the real trade-offs."),

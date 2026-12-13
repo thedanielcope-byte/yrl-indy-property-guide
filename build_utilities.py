@@ -214,6 +214,63 @@ for cslug in sorted(by_county, key=lambda s: county_pretty(s)):
       % (county_pretty(cslug), "\n".join(cards)))
 directory_html = "\n".join(dir_sections)
 
+# ── N-8 (Dec 2026 brief): one lookup table by city, provider names straight from the data ──
+# A field is flagged "Confirm with your city" when its name is blank or the record's `gaps`
+# says the provider itself is unconfirmed or varies by address. Gaps that only mean a missing
+# phone number or link (Sheridan, Westfield) leave the name as it is. Nothing is filled in.
+def city_slug(city):
+    return city.strip().lower().replace(" ", "-").replace("/", "-")
+
+def flagged_fields(rec):
+    out = set()
+    for g in rec.get("gaps") or []:
+        m = re.match(r"^(water_sewer|electric|gas|water|sewer|trash)(.*)", str(g).strip().lower())
+        if not m:
+            warn.append("lookup: unmapped gap for %s: %s" % (rec["city"], g))
+            continue
+        rest = m.group(2).lstrip(" ._:(/")
+        if re.match(r"(phone|url)\b", rest):
+            continue                      # contact detail missing, provider name is fine
+        out.add({"water": "water_sewer", "sewer": "water_sewer"}.get(m.group(1), m.group(1)))
+    return out
+
+CONFIRM = '<span class="ut-confirm">Confirm with your city</span>'
+LOOKUP_FIELDS = ["electric", "gas", "water_sewer", "trash"]
+lookup_rows, jump_links, flagged_cities = [], [], 0
+for rec in sorted(DATA, key=lambda x: x["city"]):
+    flags = flagged_fields(rec)
+    cells = []
+    for key in LOOKUP_FIELDS:
+        name = (rec.get(key) or {}).get("name")
+        if not name:
+            cells.append("<td>%s</td>" % CONFIRM)
+        elif key in flags:
+            cells.append("<td>%s<br>%s</td>" % (esc(name), CONFIRM))
+        else:
+            cells.append("<td>%s</td>" % esc(name))
+    if flags or any(not (rec.get(k) or {}).get("name") for k in LOOKUP_FIELDS):
+        flagged_cities += 1
+    slug = city_slug(rec["city"])
+    lookup_rows.append(
+        '<tr id="ut-%s"><th scope="row"><a href="#uc-%s">%s</a><span class="ut-county">%s County</span></th>%s</tr>'
+        % (slug, slug, esc(rec["city"]), esc(rec["county"]), "".join(cells)))
+    jump_links.append('<a href="#ut-%s">%s</a>' % (slug, esc(rec["city"])))
+
+lookup_html = (
+  ' <h2 id="lookup">Which Utilities Serve Your City?</h2>\n'
+  ' <p>Find your city for its electric, natural gas, water and sewer, and trash provider. Where a cell says '
+  '&ldquo;Confirm with your city,&rdquo; service varies by address or we have not confirmed the provider yet, '
+  'so check with the town office or the provider before you set up service. Tap a city name for phone numbers '
+  'and start-service links.</p>\n'
+  ' <nav class="ut-jump" aria-label="Jump to a city">\n <p class="ut-jump-label">Jump to a city:</p>\n '
+  + " ".join(jump_links) + '\n </nav>\n'
+  ' <div class="util-table-wrap ut-lookup-wrap">\n'
+  ' <table class="util-table ut-lookup">\n'
+  ' <caption>Utility providers by city in Central Indiana</caption>\n'
+  ' <thead><tr><th scope="col">City</th><th scope="col">Electric</th><th scope="col">Natural gas</th>'
+  '<th scope="col">Water &amp; sewer</th><th scope="col">Trash</th></tr></thead>\n'
+  ' <tbody>\n ' + "\n ".join(lookup_rows) + '\n </tbody>\n </table>\n </div>\n')
+
 # alphabetical jump dropdown (all cities, flat)
 jump_options = "\n ".join(
   '<option value="uc-%s">%s</option>'
@@ -259,6 +316,16 @@ page = f'''<!DOCTYPE html>
 .uo-note {{ display: block; color: #6e6e70; font-size: 12.5px; margin-top: 1px; }}
 .uo-county {{ margin: 1.1rem 0; }}
 .uo-county > h3 {{ color: #13294a; border-bottom: 2px solid var(--border); padding-bottom: 6px; margin-bottom: 10px; }}
+.ut-jump {{ display: flex; flex-wrap: wrap; gap: 6px 14px; margin: .6rem 0 1rem; font-size: 14px; line-height: 1.5; }}
+.ut-jump-label {{ width: 100%; margin: 0; font-weight: 600; color: #13294a; }}
+.ut-lookup-wrap {{ overflow-x: auto; margin: 0 0 1.6rem; }}
+.ut-lookup {{ min-width: 760px; font-size: 13.5px; }}
+.ut-lookup caption {{ text-align: left; font-size: 12.5px; color: #6e6e70; padding: 0 0 6px; }}
+.ut-lookup th[scope=row] {{ text-align: left; white-space: nowrap; vertical-align: top; }}
+.ut-lookup td {{ vertical-align: top; }}
+.ut-lookup tbody tr:target {{ background: #fff6e0; }}
+.ut-county {{ display: block; font-weight: 400; font-size: 12px; color: #6e6e70; }}
+.ut-confirm {{ display: inline-block; font-size: 12px; font-style: italic; color: #8a4b00; }}
 .util-city {{ border: 1px solid var(--border); border-radius: 10px; margin: 8px 0; background: #fff; overflow: hidden; }}
 .util-city > summary {{ cursor: pointer; padding: 12px 16px; font-weight: 700; color: #13294a; list-style: none; }}
 .util-city > summary::-webkit-details-marker {{ display: none; }}
@@ -305,6 +372,7 @@ page = f'''<!DOCTYPE html>
  <div class="uo-wrap">
  <p>One of the small stresses of moving is figuring out who provides what. In Central Indiana the answer depends on which county and even which side of town you are on &mdash; utility territories often follow property lines, not city limits. Here is the big picture, followed by a directory for all {len(DATA)} communities we serve.</p>
 
+{lookup_html}
  <h2>Who Provides What</h2>
  <div class="uo-grid">
  {overview_html}
@@ -322,7 +390,7 @@ page = f'''<!DOCTYPE html>
 
  {local_essentials_block()}
 
- <h2 id="by-city">Utilities by City</h2>
+ <h2 id="by-city">Phone Numbers and Start-Service Links by City</h2>
  <p>Search or jump to your city for its electric, gas, water/sewer, trash, and internet providers, with phone numbers and start-service links. Fields marked &ldquo;varies by address&rdquo; are where you should confirm the provider directly when you set up service.</p>
  <div class="uc-tools">
  <input type="search" id="uCitySearch" placeholder="🔎 Search your city…" autocomplete="off" aria-label="Search for your city">
@@ -354,6 +422,13 @@ page = f'''<!DOCTYPE html>
    noMatch.style.display=any?'none':'';
   }}
   q.addEventListener('input',filter);
+  function openHash(){{
+   var id=(location.hash||'').slice(1);
+   if(id.indexOf('uc-')!==0) return;
+   var el=document.getElementById(id);
+   if(el){{ q.value=''; filter(); el.open=true; el.scrollIntoView({{block:'start'}}); }}
+  }}
+  window.addEventListener('hashchange',openHash); openHash();
   jump.addEventListener('change',function(){{
    var id=jump.value; if(!id) return;
    q.value=''; filter();
@@ -384,6 +459,7 @@ if URL not in s:
     print("added sitemap entry")
 
 print("built /utilities/  (overview + %d-city directory)" % len(DATA))
+print("lookup table: %d cities, %d with a field marked Confirm with your city" % (len(DATA), flagged_cities))
 print("injected utilities block into %d city pages" % injected)
 for w in warn:
     print("  WARN " + w)
