@@ -172,6 +172,8 @@ def classify(path, s):
                 name = "Geist"
             return "place", {"places": [{"name": name, "q": town_q(name), "in": None}], "form": "city"}
         return "place", {"places": [], "form": "city"}   # roundups: no single place
+    if path == "senior-living/index.html":   # N-5: senior seller/buyer landing; valuation first
+        return "seller", {"senior": True}
     if sec in ("blog", "services") and len(parts) == 3:
         slug = parts[1]
         if slug in RECRUIT_SLUGS or (sec == "services" and slug in SKIP_SERVICES):
@@ -228,6 +230,8 @@ def early_box(kind, ctx, path):
     if kind in ("seller", "market"):
         lead = ("<strong>What&rsquo;s your home worth in this market?</strong> Get a free valuation based on recent sales near you."
                 if kind == "market" else
+                "<strong>Thinking about selling the family home?</strong> See what it could sell for in today&rsquo;s market."
+                if ctx.get("senior") else
                 "<strong>Thinking about selling?</strong> See what your home could sell for in today&rsquo;s market.")
         return (f'{EARLY[0]}\n<div class="page-cta">\n <p class="page-cta-text">{lead}</p>\n'
                 f' <div class="page-cta-actions"><a class="btn btn-primary" href="/services/free-home-valuation/">Get a free home valuation &rarr;</a></div>\n'
@@ -316,7 +320,15 @@ def end_cta(kind, ctx, path, more):
                 + ' <button type="submit">Send my question &rarr;</button>\n'
                 ' <p class="form-note">No spam &middot; No obligation &middot; We respond personally</p>\n'
                 ' </form>\n' + more_html + '</section>\n')
-    if kind == "seller":
+    tags = ""
+    if kind == "seller" and ctx.get("senior"):   # keeps the senior page's own lead tags
+        h2, form_type, interest = "Talk to a senior specialist", "seller", "Senior Living"
+        intro = ("Selling the family home, buying your next one, or both? Tell us a little about your plans and "
+                 "Janet or Elizabeth will reach out personally, no pressure.")
+        msg_label, msg_ph, btn = ("How can we help?", "Downsizing, a 55+ community, selling the family home, timing",
+                                  "Talk to a senior specialist")
+        tags = ' <input type="hidden" name="tags" value="senior,downsizing">\n'
+    elif kind == "seller":
         h2, form_type, interest = "Talk to a listing agent", "seller", "Sell a Home"
         intro = ("Tell us about your home and your timing. A Your Realty Link listing agent will follow up "
                  "with next steps, no pressure.")
@@ -343,7 +355,7 @@ def end_cta(kind, ctx, path, more):
         msg_label, msg_ph, btn = "What do you have in mind?", "Buying, selling, timing, questions", "Talk to a local agent"
     slot = ESTIMATOR_SLOT if kind in ("seller", "buyer") else ""
     return (f'<section class="end-cta" id="talk-to-an-agent">\n <h2>{h2}</h2>\n <p>{intro}</p>\n' + slot
-            + f' <form class="ipg-lead-form" data-form-type="{form_type}">\n' + hidden(path, interest) + contact_rows(px)
+            + f' <form class="ipg-lead-form" data-form-type="{form_type}">\n' + hidden(path, interest) + tags + contact_rows(px)
             + field(f"{px}-phone", "phone", "Phone (optional)", "tel", False, "317-555-1234")
             + field(f"{px}-msg", "message", msg_label, "textarea", False, msg_ph)
             + f' <button type="submit">{btn} &rarr;</button>\n'
@@ -464,7 +476,7 @@ def transform(path, s, kind, ctx):
             s = s[:j] + PH + s[j:]
     s = s.replace("\x01", "")
     body = end_cta(kind, ctx, path, more)
-    if path.startswith("services/"):
+    if path.startswith(("services/", "senior-living/")):   # end slot sits outside the content container
         body = f'<div class="container" style="max-width:860px;">\n{body}</div>\n'
     s = s.replace(PH, f"{ENDM[0]}\n{body}{ENDM[1]}\n")
     # 6. early box: under the Quick Answer, else before the first section heading
