@@ -7895,7 +7895,7 @@
   "meta": "A lot premium is an added cost a builder charges for a more desirable homesite. Learn what drives lot premiums in Central Indiana new-home communities.",
   "hero_sub": "The extra you pay for a better piece of ground beneath your new home.",
   "definition": "A lot premium is an additional charge a builder adds to the base home price for a more desirable homesite, such as a larger, wooded, cul-de-sac, or water-view lot.",
-  "qa_lead": "A lot premium is added on top of a new home's base price when the specific homesite offers something in demand, like extra size, privacy, or a water view, similar to how <a href=\"/glossary/upgrades-and-options/\">upgrades and options</a> add cost inside the home itself. Premiums vary widely by community and by how desirable that particular lot is within the plat.",
+  "qa_lead": "A lot premium is an extra charge a builder adds to a new home&rsquo;s base price for a more desirable homesite, such as a larger, wooded, cul-de-sac or water-view lot. In new construction, it&rsquo;s listed separately from the base price and from <a href=\"/glossary/upgrades-and-options/\">upgrades and options</a> inside the house, and it varies by community and by lot.",
   "qa_facts": [
    [
     "Added to",
@@ -7919,7 +7919,8 @@
     "What Drives a Lot Premium",
     [
      "Builders price lots within a community differently based on features buyers tend to value: a larger lot, a wooded or walkout-basement grade, a cul-de-sac position, or a water or greenspace view. The more in-demand the lot, the higher the premium tends to be.",
-     "Premiums are set at the community level and can change as a neighborhood sells out, since the most desirable lots are often reserved or sold first."
+     "Premiums are set at the community level and can change as a neighborhood sells out, since the most desirable lots are often reserved or sold first.",
+     "In Central Indiana new-construction communities, the builder&rsquo;s sales center can usually show you which homesites carry a premium on the community&rsquo;s site map before you pick a lot. Before you choose, read our guides to <a href=\"/services/new-construction/\">buying new construction in Indianapolis</a> and <a href=\"/new-construction-communities-indianapolis/\">new construction communities around Indianapolis</a>."
     ]
    ],
    [
@@ -8139,7 +8140,7 @@
   "meta": "A counteroffer changes the price or terms of an offer, sending it back to the other side to accept, reject, or counter. Here's how negotiation works in Indiana.",
   "hero_sub": "Negotiation rarely ends with the first offer; the counteroffer is how buyers and sellers meet in the middle.",
   "definition": "A counteroffer is a response that changes one or more terms of a real estate offer, such as price, closing date, or contingencies, and sends the deal back to the other party to accept, reject, or counter again.",
-  "qa_lead": "When a seller doesn't love your opening offer but wants to keep negotiating, they'll send back a counteroffer, maybe a higher price, an earlier closing, or fewer contingencies. You can accept it, reject it, or counter it yourself, and deals often go through two or three rounds before landing on a <a href=\"/glossary/purchase-agreement/\">purchase agreement</a> both sides sign.",
+  "qa_lead": "A counteroffer is a reply to an offer that changes one or more of its terms, such as the price, closing date or contingencies, instead of accepting it. The other side can accept it, reject it or counter again, and deals often take two or three rounds before both sides sign the same <a href=\"/glossary/purchase-agreement/\">purchase agreement</a>.",
   "qa_facts": [
    [
     "What it changes",
@@ -8163,7 +8164,8 @@
     "How Counteroffers Work",
     [
      "A counteroffer voids the original offer and puts a new proposal on the table. The other side then has the same three choices you did: accept, reject, or counter back.",
-     "Nothing is locked in until both parties have signed off on identical terms; verbal agreements or texted changes don't replace the written document."
+     "Nothing is locked in until both parties have signed off on identical terms; verbal agreements or texted changes don't replace the written document.",
+     "In Indiana, make and answer counteroffers in writing. State law says a contract for the sale of land can&rsquo;t be enforced unless it&rsquo;s in writing and signed by the party it&rsquo;s enforced against (IC 32-21-1-1), so a spoken &ldquo;we&rsquo;ll take it&rdquo; isn&rsquo;t enough. Each counteroffer usually sets its own deadline to respond. If you expect competing offers, an <a href=\"/glossary/escalation-clause/\">escalation clause</a> is another way to handle price."
     ]
    ],
    [
@@ -8779,7 +8781,7 @@
   "meta": "An earnest money receipt confirms your good-faith deposit was received and who is holding it. Learn how this works for Central Indiana home purchases.",
   "hero_sub": "The paper trail that proves your deposit landed where it's supposed to be.",
   "definition": "An earnest money receipt is written confirmation that a buyer's good-faith deposit has been received and is being held, typically by the title company or listing brokerage, stating the amount and who holds it.",
-  "qa_lead": "After you submit <a href=\"/glossary/earnest-money/\">earnest money</a> along with your offer, you should get a receipt back confirming it was actually received, how much, and who's holding it, usually the title company or listing broker's trust account. Keep this document; it matters if there's ever a question about your deposit at closing or in an <a href=\"/glossary/earnest-money-dispute/\">earnest money dispute</a>.",
+  "qa_lead": "An earnest money receipt is written proof that your <a href=\"/glossary/earnest-money/\">earnest money</a> deposit was received. It shows the amount, the date and who is holding it, usually the title company or the listing broker&rsquo;s escrow account. In Indiana, the listing broker must deposit the money or deliver it to that holder within two banking days of final acceptance.",
   "qa_facts": [
    [
     "What it confirms",
@@ -9299,7 +9301,7 @@
   "meta": "A transaction coordinator manages paperwork, deadlines, and communication after a contract is signed. Learn what this role covers from contract to closing.",
   "hero_sub": "The behind-the-scenes person making sure nothing slips through the cracks between contract and closing.",
   "definition": "A transaction coordinator is a support professional who manages paperwork, deadlines, and communication to keep a real estate deal on track, working alongside your agent rather than in place of them.",
-  "qa_lead": "Once a purchase agreement is signed, dozens of deadlines start ticking at once. A transaction coordinator tracks those dates and documents so your <a href=\"/glossary/buyer-s-agent/\">agent</a> can stay focused on strategy and negotiation instead of chasing paperwork.",
+  "qa_lead": "A transaction coordinator is the person who manages a real estate deal&rsquo;s paperwork and deadlines once the purchase agreement is signed. Day to day, a transaction coordinator tracks inspection, appraisal and loan dates, collects signatures and documents, and keeps the agents, lender and title company on schedule through closing. They don&rsquo;t negotiate or give advice; your <a href=\"/glossary/buyer-s-agent/\">agent</a> does.",
   "qa_facts": [
    [
     "Role type",
@@ -9323,7 +9325,8 @@
     "What a Transaction Coordinator Handles",
     [
      "A transaction coordinator keeps the file organized, making sure signatures are collected, deadlines for inspections and financing are tracked, and everyone involved, including the lender and title company, has what they need on time.",
-     "They typically do not negotiate on your behalf or give you advice about price or strategy. Those decisions stay with your <a href=\"/glossary/buyer-s-agent/\">buyer's agent</a> or <a href=\"/glossary/listing-agent/\">listing agent</a>."
+     "They typically do not negotiate on your behalf or give you advice about price or strategy. Those decisions stay with your <a href=\"/glossary/buyer-s-agent/\">buyer's agent</a> or <a href=\"/glossary/listing-agent/\">listing agent</a>.",
+     "In a typical Central Indiana sale, that means keeping the purchase agreement&rsquo;s inspection and financing deadlines, the lender&rsquo;s conditions and the title company&rsquo;s closing schedule lined up."
     ]
    ],
    [
@@ -9483,7 +9486,7 @@
   "meta": "A listing agent represents the seller. What they do, how they differ from a buyer's agent, and how to find out who the listing agent is on any home for sale.",
   "hero_sub": "The agent whose job is getting your home sold, for the right price, with the fewest headaches.",
   "definition": "A listing agent, also called a seller's agent, represents the seller's interests, handling pricing strategy, marketing, showings, and negotiation through closing.",
-  "qa_lead": "A listing agent's duty of loyalty runs to the seller, formalized through a <a href=\"/glossary/listing-agreement/\">listing agreement</a> that sets the price strategy, marketing plan, and commission before the home ever hits the MLS.",
+  "qa_lead": "A listing agent is the real estate agent who represents the seller under a <a href=\"/glossary/listing-agreement/\">listing agreement</a>: they price the home, market it and negotiate offers through closing. To find out who the listing agent is on a house, check the listing or the yard sign, call the brokerage named there, or ask your own agent to look it up.",
   "qa_facts": [
    [
     "Represents",
@@ -10034,11 +10037,11 @@
   "meta": "A property survey shows a home's legal boundaries, structures, and easements. Learn when Central Indiana buyers need one and what it can reveal before closing.",
   "hero_sub": "A precise drawing of where a property actually begins and ends, and what sits on it.",
   "definition": "A survey is a drawing, prepared by a licensed surveyor, that shows a property's legal boundaries, along with structures, easements, and other features located on or near the lot.",
-  "qa_lead": "A survey tells you exactly where your property lines fall, which matters for fences, additions, and driveways. It can also reveal an <a href=\"/glossary/encroachment/\">encroachment</a> or an easement that wasn't obvious from a walkthrough.",
+  "qa_lead": "A survey is a drawing by a registered land surveyor that shows a property&rsquo;s legal boundaries and where the house, fences, driveway and easements sit on the lot, which can reveal an <a href=\"/glossary/encroachment/\">encroachment</a>. In new construction, a construction (site) survey, also called a staking survey, marks where the builder will place the house and driveway before work starts.",
   "qa_facts": [
    [
     "Prepared by",
-    "A licensed surveyor"
+    "A registered professional surveyor"
    ],
    [
     "Shows",
@@ -10058,14 +10061,16 @@
     "What a Survey Actually Shows",
     [
      "A typical boundary or mortgage survey marks the corners and lines of a lot, along with the footprint of the house, garage, fences, decks, and driveways relative to those lines. It also plots any recorded <a href=\"/glossary/easement/\">easements</a>, so a buyer can see, for example, exactly how much of the backyard sits under a utility easement.",
-     "Some transactions call for a more detailed ALTA/NSPS survey, which adds items like zoning setbacks and flood zone data, and is more common on larger or commercial-adjacent properties than on a typical suburban resale."
+     "Some transactions call for a more detailed ALTA/NSPS survey, which adds items like zoning setbacks and flood zone data, and is more common on larger or commercial-adjacent properties than on a typical suburban resale.",
+     "In Indiana, surveying has to be done by a registered professional surveyor (IC 25-21.5-4-1), so a survey should carry the surveyor&rsquo;s name and registration."
     ]
    ],
    [
     "When a Survey Is Worth Ordering",
     [
      "Older Central Indiana neighborhoods, rural parcels, and properties with fences or additions that look like they might cross a line are all good candidates for a fresh survey, since an outdated one may not reflect current improvements. New construction almost always comes with a current survey from the builder or municipality.",
-     "A survey isn't automatically required for every resale, so buyers who want one should ask early, since scheduling and turnaround time can affect the closing timeline."
+     "A survey isn't automatically required for every resale, so buyers who want one should ask early, since scheduling and turnaround time can affect the closing timeline.",
+     "Buying new? See our guides to <a href=\"/services/new-construction/\">buying new construction in Indianapolis</a> and <a href=\"/new-construction-communities-indianapolis/\">new construction communities around Indianapolis</a>."
     ]
    ]
   ],
@@ -10276,7 +10281,7 @@
   "meta": "A warranty deed is the seller's legal guarantee that the title is clear, and a promise to defend it. Why it's the standard deed in most Indiana home sales.",
   "hero_sub": "The seller's formal promise that the title is clear, and that they'll stand behind it.",
   "definition": "A warranty deed is a deed in which the seller guarantees they hold clear title to the property and promises to defend that title against claims from others.",
-  "qa_lead": "A warranty deed gives the buyer the strongest form of protection at closing, because the seller is legally promising the title is clear and backing that promise up. It's the standard deed type in most Indiana residential sales, unlike a <a href=\"/glossary/quitclaim-deed/\">quitclaim deed</a>, which offers no such guarantee.",
+  "qa_lead": "A warranty deed transfers a home with the seller&rsquo;s guarantee of the title. Under Indiana law, a deed saying the seller &ldquo;conveys and warrants&rdquo; the property includes promises that the seller owns it, has the right to sell it, it&rsquo;s free of encumbrances and they&rsquo;ll defend the title (IC 32-17-1-2). A <a href=\"/glossary/quitclaim-deed/\">quitclaim deed</a> makes no such promises.",
   "qa_facts": [
    [
     "Warranty of title",
@@ -10300,7 +10305,8 @@
     "General vs. Special Warranty Deeds",
     [
      "A general warranty deed is the broadest promise: the seller guarantees the title against claims from any point in the property's history, even from before they owned it. A special warranty deed only guarantees the title for the period the seller personally owned the property, which is common with bank-owned or estate sales where the seller doesn't want to vouch for history before their ownership.",
-     "Most Central Indiana resales use a general warranty deed, which gives buyers the most confidence in the transfer."
+     "Most Central Indiana resales use a general warranty deed, which gives buyers the most confidence in the transfer.",
+     "Indiana law gives a short statutory form: a deed worded in substance as &ldquo;A.B. conveys and warrants to C.D.,&rdquo; dated, signed and acknowledged by the seller, carries those warranties (IC 32-17-1-2). A quitclaim deed, worded &ldquo;quitclaims to,&rdquo; passes whatever interest the seller has without them (IC 32-21-1-15). This is general information, not legal advice."
     ]
    ],
    [

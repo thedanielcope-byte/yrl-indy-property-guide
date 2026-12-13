@@ -57,6 +57,8 @@ faqs = [
   "No. This list is a convenience, not a requirement. You're welcome to work with any lender you choose. We share these names because our clients have had great experiences with them — but the choice is always yours."),
  ("Does Your Realty Link get paid for referring these lenders?",
   "No. We receive no compensation, referral fees, or kickbacks for recommending any lender on this page. We simply want you working with people we trust."),
+ ("How do I find a local mortgage lender?",
+  "Get quotes from two or three lenders, such as a local bank or credit union and a mortgage broker, on the same day if you can. Compare their Loan Estimates line by line, check each loan officer's license on NMLS Consumer Access, and ask how quickly they can close. The lenders on this page are a starting point, not a requirement."),
  ("Why should I get pre-approved before I start shopping?",
   "A pre-approval tells you exactly what you can afford, makes your offer far stronger when you find the right home, and lets you move quickly in a competitive market. It's the first step we recommend after you've chosen your agent and signed your Buyer Representation Agreement."),
 ]
