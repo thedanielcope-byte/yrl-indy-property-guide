@@ -52,7 +52,7 @@
   // stores tags but ignores unknown fields; none of these tags is 'valuation-lead', which
   // starts the YRL valuation follow-up). Keep RECRUIT_PATHS in step with site-enhancements.js.
   var RECRUIT_PATHS = /^\/(services\/(join-yrl|brokerage-comparison|experienced-agents|part-time-agents|agent-training|commission-structure|referral-program)|blog\/(why-real-estate-agents-switch-brokerages-indianapolis|why-join-a-real-estate-team-instead-of-going-independent|yrl-agent-commission-structure-what-you-need-to-know))\//;
-  var RECRUIT_INTEREST = /^(join\b|agent recruiting|agent training|commission structure|referral program)/i;
+  var RECRUIT_INTEREST = /^(join(\b|_)|agent recruiting|agent training|commission structure|referral program)/i;
   var FORM_TYPES = /^(contact|valuation|seller|buyer|relocation|glossary|agent_profile|recruiting|community|city|other)$/;
   var SELLER_PATH = /sell|seller|listing|valuation|home-worth|as-is|staging|pricing|fsbo|for-sale-by-owner|expired|probate|inherited|divorce|home-sale|short-sale|estate-sale|relocation-sale|foreclosure|behind-on-payments|net-sheet|downsiz|cash-buyers/;
   var RELOC_PATH = /relocat|moving-to|moving-from|move-to-|moving-forward/;
@@ -205,11 +205,22 @@
     if (btn) { btn.disabled = true; btn.textContent = 'Sending…'; }
 
     var data = {};
+    var notes = [];
     var inputs = form.querySelectorAll('input, select, textarea');
     for (var i = 0; i < inputs.length; i++) {
       var el = inputs[i];
-      if (el.name && el.name !== HP_NAME) data[el.name] = el.value;
+      if (!el.name || el.name === HP_NAME) continue;
+      if (el.type === 'checkbox') {
+        // A tick box only counts when ticked. With data-note it becomes a line in the
+        // lead's message (capture-lead keeps message, not custom fields).
+        data[el.name] = el.checked ? (el.value || 'yes') : '';
+        if (el.getAttribute('data-note')) notes.push(el.getAttribute('data-note') + ': ' + (el.checked ? 'Yes' : 'No'));
+        continue;
+      }
+      data[el.name] = el.value;
     }
+    if (data.company) notes.unshift('Current brokerage: ' + data.company);
+    if (notes.length) data.message = (data.message ? data.message + '\n' : '') + notes.join('\n');
     // Turnstile token (verified server-side).
     data['cf-turnstile-response'] = token || '';
     data.source_url = window.location.href;

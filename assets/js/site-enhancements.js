@@ -1,6 +1,10 @@
 (function() {
   'use strict';
 
+  // Agent-recruiting pages (Track B): the sticky bar speaks to licensed agents there and the
+  // buyer/seller inline CTA is skipped. Keep in step with RECRUIT_PATHS below and in lead-form.js.
+  var RECRUIT_PAGE = /^\/(services\/(join-yrl|brokerage-comparison|experienced-agents|part-time-agents|agent-training|commission-structure|referral-program)|blog\/(why-real-estate-agents-switch-brokerages-indianapolis|why-join-a-real-estate-team-instead-of-going-independent|yrl-agent-commission-structure-what-you-need-to-know))\//.test(location.pathname);
+
   // ═══════════════════════════════════════════════
   // CRISP LIVE CHAT
   // Responses route to csirealtyteam@yourrealtylink.com (set in the Crisp workspace).
@@ -40,11 +44,16 @@
 
     var bar = document.createElement('div');
     bar.className = 'sticky-cta-bar';
+    var coffeeHref = document.getElementById('recruit-form') ? '#recruit-form' : '/services/join-yrl/#recruit-form';
     bar.innerHTML =
       '<div class="sticky-cta-inner">' +
-        '<span class="sticky-cta-text">Ready to buy or sell in Indianapolis? Talk to a local expert — <strong>no obligation.</strong></span>' +
+        (RECRUIT_PAGE
+          ? '<span class="sticky-cta-text">Licensed agent thinking about a move? Talk it through confidentially — <strong>no pressure.</strong></span>'
+          : '<span class="sticky-cta-text">Ready to buy or sell in Indianapolis? Talk to a local expert — <strong>no obligation.</strong></span>') +
         '<div class="sticky-cta-actions">' +
-          '<a href="/schedule/" class="sticky-btn sticky-btn-primary">Schedule a Free Consultation</a>' +
+          (RECRUIT_PAGE
+            ? '<a href="' + coffeeHref + '" class="sticky-btn sticky-btn-primary">Set up a coffee with Janet</a>'
+            : '<a href="/schedule/" class="sticky-btn sticky-btn-primary">Schedule a Free Consultation</a>') +
           '<a href="tel:3179977404" class="sticky-btn sticky-btn-phone">📞 317-997-7404</a>' +
         '</div>' +
         '<button class="sticky-cta-close" aria-label="Close">&times;</button>' +
@@ -171,6 +180,7 @@
     // Only run on blog post pages
     if (window.location.pathname.indexOf('/blog/') === -1) return;
     if (window.location.pathname === '/blog/' || window.location.pathname === '/blog') return;
+    if (RECRUIT_PAGE) return;   // buyer/seller consult CTA doesn't belong on agent-recruiting posts
 
     var h2s = document.querySelectorAll('.service-wrap h2, .post-content h2, article h2');
     if (h2s.length < 4) return;
@@ -224,7 +234,8 @@
 /* GA4 contact-intent events: phone taps, email clicks, clicks through to booking
    (/schedule/ or cal.com), plus search_click for searches sent to /search/ (search-box
    submits and "Search homes" links). Each carries lead_track: 'recruiting' on the
-   agent-recruiting pages, else 'buyer_seller'. Keep RECRUIT_PATHS in step with lead-form.js. */
+   agent-recruiting pages, else 'buyer_seller'. Keep RECRUIT_PATHS in step with lead-form.js
+   and RECRUIT_PAGE at the top of this file. */
 (function () {
   var RECRUIT_PATHS = /^\/(services\/(join-yrl|brokerage-comparison|experienced-agents|part-time-agents|agent-training|commission-structure|referral-program)|blog\/(why-real-estate-agents-switch-brokerages-indianapolis|why-join-a-real-estate-team-instead-of-going-independent|yrl-agent-commission-structure-what-you-need-to-know))\//;
   var track = RECRUIT_PATHS.test(location.pathname) ? 'recruiting' : 'buyer_seller';
