@@ -2,7 +2,8 @@
 """
 build_neighborhood_roundups.py — "Best Neighborhoods in <Town>, Indiana" roundups (Nov 2026).
 
-One page per town with MIN_COMMS+ named communities in communities.json, at
+One page per town with MIN_COMMS+ named communities in communities.json (5+ for the
+EVIDENCE_TOWNS that already get "neighborhoods to invest in <town>" searches), at
 /best/neighborhoods-in-<town>-indiana/. Built on the /best/ template (build_best.head + the same
 chrome: Quick Answer + qa-facts, How We Chose These, At a Glance, FAQ + FAQPage schema), plus an
 ItemList JSON-LD of the neighborhoods.
@@ -28,6 +29,12 @@ import city_guides_data as cgd
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = bb.SITE
 MIN_COMMS = 6
+# Towns people already search "best neighborhoods to invest in <town>" for (Search Console,
+# 90 days to Dec 13 2026; Dec 2026 brief N-7) get a page with 5+ communities instead of 6+.
+# Shelbyville (16 clicks / 26 impr) and Greenfield (6 / 15) already have pages; Martinsville
+# (1 / 21, avg position 11.3, landing on a noindex buyer's guide) has 5 communities.
+EVIDENCE_TOWNS = {"Martinsville"}
+MIN_COMMS_EVIDENCE = 5
 SKIP = {"Indianapolis"}          # city-wide neighborhoods live in the Indianapolis best-neighborhoods post + area guides
 YEAR = "2026"
 
@@ -403,7 +410,8 @@ def towns():
     by = collections.defaultdict(list)
     for c in DATA["communities"]:
         by[c["city"]].append(dict(c))
-    return {t: v for t, v in by.items() if len(v) >= MIN_COMMS and t not in SKIP}
+    return {t: v for t, v in by.items() if t not in SKIP and
+            len(v) >= (MIN_COMMS_EVIDENCE if t in EVIDENCE_TOWNS else MIN_COMMS)}
 
 def main():
     check = "--check" in sys.argv
