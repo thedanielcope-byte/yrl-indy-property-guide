@@ -1,6 +1,7 @@
 .DS_Store
 Thumbs.db
 *.log
+__pycache__/
 valuation-tool/node_modules/
 
 # Raw promo source art (optimized copies live in assets/img/services/)

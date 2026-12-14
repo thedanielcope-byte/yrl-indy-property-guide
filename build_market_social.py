@@ -12,32 +12,32 @@ import os, base64, subprocess, shutil, html as H
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CHROME = os.environ.get("CHROME", "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome")
 SCRATCH = __import__("tempfile").mkdtemp(prefix="ms_")
-PERIOD = "2026-10"
-MONTH = "October 2026"
+PERIOD = "2026-11"
+MONTH = "November 2026"
 MON = MONTH.split()[0]
 OUTDIR = os.path.join(ROOT, "assets/img/market-reports", PERIOD)
 
 # region slug -> (display label, median$, median YoY%, closed sales, sales YoY%,
 #                 median days on market, prior-year DOM, months supply)
 DATA = {
- "central-indiana": ("Central Indiana · 17 Counties", 310000, -1.6, 2324, -14.1, "29", "22", 3.3),
- "bartholomew-county": ("Bartholomew County, IN", 281100, -2.2, 98, 4.3, "25.5", "21", 2.5),
- "boone-county":       ("Boone County, IN", 399000, 0.0, 93, -19.1, "19", "19", 3.1),
- "brown-county":       ("Brown County, IN", 355670, -0.5, 17, 6.3, "57.5", "37", 5.3),
- "decatur-county":     ("Decatur County, IN", 260750, 12.6, 30, 3.4, "34", "27", 1.8),
- "hamilton-county":    ("Hamilton County, IN", 474000, 0.7, 434, -16.1, "19", "21", 2.5),
- "hancock-county":     ("Hancock County, IN", 349450, -6.2, 134, -5.6, "52", "23.5", 2.8),
- "hendricks-county":   ("Hendricks County, IN", 378950, 6.1, 182, -21.2, "33", "20", 3.3),
- "jackson-county":     ("Jackson County, IN", 255000, 12.3, 30, 0.0, "30", "31", 4.2),
- "jennings-county":    ("Jennings County, IN", 175000, -25.5, 19, -5.0, "13", "28", 2.9),
- "johnson-county":     ("Johnson County, IN", 357000, 8.2, 174, -26.6, "33", "28", 3.5),
- "madison-county":     ("Madison County, IN", 221000, 16.3, 141, 6.8, "35", "19", 3.0),
- "marion-county":      ("Marion County · Indianapolis", 249900, -2.0, 791, -14.2, "32", "22", 4.0),
- "montgomery-county":  ("Montgomery County, IN", 222450, -3.7, 37, -7.5, "15.5", "22", 2.2),
- "morgan-county":      ("Morgan County, IN", 319950, 16.8, 52, -37.3, "26", "27", 4.3),
- "parke-county":       ("Parke County, IN", 190000, -28.3, 9, 12.5, "33", "43", 5.5),
- "putnam-county":      ("Putnam County, IN", 264750, -3.7, 34, -12.8, "32", "30", 3.1),
- "shelby-county":      ("Shelby County, IN", 208900, -20.6, 49, 0.0, "41", "23", 2.8),
+ "central-indiana": ("Central Indiana · 17 Counties", 305000, -2.4, 2015, -8.2, "37", "27", 3.5),
+ "bartholomew-county": ("Bartholomew County, IN", 265000, 2.3, 74, 1.4, "22", "35", 3.1),
+ "boone-county":       ("Boone County, IN", 392586, -1.2, 84, -23.6, "29", "19", 3.0),
+ "brown-county":       ("Brown County, IN", 389000, -2.0, 15, 7.1, "46", "71", 5.3),
+ "decatur-county":     ("Decatur County, IN", 185000, -18.7, 21, 31.3, "9.5", "13.5", 2.4),
+ "hamilton-county":    ("Hamilton County, IN", 481500, 1.4, 356, -20.0, "36", "24.5", 2.7),
+ "hancock-county":     ("Hancock County, IN", 344990, -1.4, 101, -25.7, "44", "38", 3.2),
+ "hendricks-county":   ("Hendricks County, IN", 347695, -4.2, 161, -11.1, "42", "27", 3.7),
+ "jackson-county":     ("Jackson County, IN", 198500, -15.5, 30, 36.4, "47", "14.5", 3.6),
+ "jennings-county":    ("Jennings County, IN", 196250, -10.0, 10, -16.7, "15", "40.5", 6.3),
+ "johnson-county":     ("Johnson County, IN", 315000, 6.2, 146, -15.1, "37", "32", 3.9),
+ "madison-county":     ("Madison County, IN", 212450, 3.0, 120, 3.5, "35", "20", 3.4),
+ "marion-county":      ("Marion County · Indianapolis", 250000, 1.5, 704, -4.1, "38", "27", 4.0),
+ "montgomery-county":  ("Montgomery County, IN", 235000, 11.9, 44, 33.3, "20", "20", 1.9),
+ "morgan-county":      ("Morgan County, IN", 296222, -6.2, 64, -1.5, "36.5", "40", 3.4),
+ "parke-county":       ("Parke County, IN", 389000, 53.8, 5, 0.0, "15", "20", 8.6),
+ "putnam-county":      ("Putnam County, IN", 264000, 3.5, 35, 45.8, "56", "26.5", 3.1),
+ "shelby-county":      ("Shelby County, IN", 225000, -16.6, 45, 21.6, "47", "42.5", 3.1),
 }
 
 def money(n):  return "${:,}".format(n)
