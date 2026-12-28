@@ -347,6 +347,10 @@ def end_cta(kind, ctx, path, more):
             intro = (f"Buying or selling in {esc(names)}? Tell us what you have in mind and a Your Realty Link agent "
                      "who knows the area will get back to you.")
             interest = f"Real Estate in {names}"
+            if form_type == "community" and "communities/" in path:   # don't claim an agent already works every single subdivision
+                h2 = f"Questions about {esc(names)}?"
+                intro = ("Tell us what you have in mind, buying or selling, and a Your Realty Link agent will get back "
+                         "to you with straight answers.")
         else:
             h2 = "Talk to a local agent"
             intro = ("Tell us where you&rsquo;re looking and what you have in mind, and a Your Realty Link agent who "
