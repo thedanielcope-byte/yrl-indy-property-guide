@@ -32,6 +32,7 @@ main{max-width:560px;margin:12vh auto;padding:0 24px;text-align:center}
 img{width:200px;height:auto;margin-bottom:28px}
 h1{font-size:1.7rem;line-height:1.25;margin:0 0 12px}
 p{margin:0 0 24px;color:#4a4a4c}
+p a{color:#c03926}
 a.b{display:inline-block;margin:0 6px 12px;padding:12px 22px;border-radius:8px;background:#c03926;color:#fff;font-weight:600;text-decoration:none}
 a.o{background:#fff;color:#1a1a1a;box-shadow:inset 0 0 0 1px #cfcfd2}
 a.b:focus-visible{outline:3px solid #1a1a1a;outline-offset:2px}
