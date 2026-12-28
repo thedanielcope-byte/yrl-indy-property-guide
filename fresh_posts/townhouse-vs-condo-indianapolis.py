@@ -125,7 +125,7 @@ BODY = """
  <li><a href="/communities/towns-at-pennsy-cumberland/">Towns at Pennsy</a> in Cumberland: three-bedroom Lennar townhomes backing up to the Pennsy Trail</li>
  <li><a href="/communities/carrington-woods-beech-grove/">Carrington Woods</a> in Beech Grove: low-maintenance townhomes near I-465 and Emerson Avenue</li>
  <li><a href="/communities/central-state-indianapolis/">Central State</a> in Indianapolis: homes and townhomes built since 2017 on the former Central State Hospital campus</li>
- <li>Neighborhoods mixing single-family homes and townhomes: <a href="/communities/centennial-westfield/">Centennial</a> and <a href="/communities/lancaster-westfield/">Lancaster</a> in Westfield, <a href="/communities/hampton-walk-mccordsville/">Hampton Walk</a> in McCordsville, <a href="/communities/saratoga-plainfield/">Saratoga</a> in Plainfield, <a href="/communities/parkrose-greenfield/">Parkrose</a> in Greenfield and <a href="/communities/tracy-commons-new-whiteland/">Tracy Commons</a> in New Whiteland</li>
+ <li>Neighborhoods mixing single-family homes and townhomes: <a href="/communities/centennial-westfield/">Centennial</a> and <a href="/communities/lancaster-westfield/">Lancaster</a> in Westfield, <a href="/communities/hampton-walk-mccordsville/">Hampton Walk</a> in McCordsville, <a href="/communities/saratoga-plainfield/">Saratoga</a> in Plainfield and <a href="/communities/parkrose-greenfield/">Parkrose</a> in Greenfield</li>
  </ul>
  <h3>Condo communities</h3>
  <ul>
