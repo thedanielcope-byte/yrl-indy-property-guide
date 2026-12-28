@@ -144,7 +144,7 @@ def price_vals(band):
 
 # --- grouping --------------------------------------------------------------------------------
 GROUPS = [  # key, h2, intro, best-for phrase
-    ("established", "Established Family Neighborhoods", "Settled subdivisions with mature trees, neighborhood amenities and a track record.", "families who want an established neighborhood"),
+    ("established", "Established Neighborhoods", "Settled subdivisions with mature trees, neighborhood amenities and a track record.", "buyers who want an established neighborhood"),
     ("new", "New-Construction Communities", "Communities where builders are, or recently were, still building, so you can buy new or nearly new.", "buyers who want a new or nearly new home"),
     ("master", "Master-Planned Communities", "Larger planned communities with shared amenities designed in from the start.", "buyers who want built-in amenities"),
     ("golf", "Golf Communities", "Neighborhoods built around a golf course, with fairway and club-adjacent homes.", "golfers"),

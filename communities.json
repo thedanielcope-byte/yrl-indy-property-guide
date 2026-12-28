@@ -470,7 +470,7 @@
    "city": "Bargersville",
    "county": "Johnson",
    "price_band": null,
-   "type": "planned community",
+   "type": "new-construction community",
    "highlights": [
     "Lennar, listed as coming soon on December 28, 2026",
     "163 detached houses and 101 townhomes planned",
@@ -4946,7 +4946,7 @@
    "city": "Geist",
    "county": "Marion",
    "price_band": "$400s to $900s",
-   "type": "reservoir community",
+   "type": "partly waterfront community",
    "highlights": [
     "About 296 homes on 21 streets; about 50 of 297 lots touch the shoreline by our map check",
     "One of 12 subdivisions in the Geist Harbours POA; dues are $575 for 2027",
@@ -5567,7 +5567,7 @@
    "city": "Greensburg",
    "county": "Decatur",
    "price_band": null,
-   "type": "building-lot subdivision",
+   "type": "newer building-lot subdivision",
    "highlights": [
     "Mostly open lots of about half an acre or more",
     "City water and sewer listed as available",
