@@ -3550,23 +3550,6 @@
    "video": null
   },
   {
-   "slug": "country-gate-whiteland",
-   "name": "Country Gate",
-   "city": "Whiteland",
-   "county": "Johnson",
-   "price_band": null,
-   "type": "established subdivision",
-   "highlights": [
-    "209 lots in two sections, developed by C.P. Morgan from 2003",
-    "Covenants bar sheds, mini-barns and above-ground pools",
-    "East of US 31 and north of Tracy Road, in the Town of New Whiteland"
-   ],
-   "school_district": "Clark-Pleasant Community School Corporation",
-   "hoa_url": null,
-   "image": null,
-   "video": null
-  },
-  {
    "slug": "falls-at-pendleton",
    "name": "Falls at Pendleton",
    "city": "Pendleton",
@@ -5800,7 +5783,10 @@
    "school_district": "Clark-Pleasant Community School Corporation",
    "hoa_url": null,
    "image": null,
-   "video": null
+   "video": null,
+   "also_in": [
+    "Whiteland"
+   ]
   },
   {
    "slug": "hilltop-farms-new-whiteland",

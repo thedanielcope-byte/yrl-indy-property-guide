@@ -298,7 +298,7 @@ def build_record(town, comms, all_towns):
         items = []
         for c in v:
             ty = noun_type(c.get("type"))
-            body = [f"{esc(c['name'])} is {article(ty)} {esc(ty)} in {esc(town)}"
+            body = [f"{esc(c['name'])} is {article(ty)} {esc(ty)} in {esc(c['city'] if town in c.get('also_in', []) else town)}"
                     + (f" with homes typically in the {esc(c['price_band'])}" if c.get("price_band") else "") + "."]
             if c.get("school_district"): body.append(f"Schools: {school_link(c['school_district'])}.")
             hl = "".join(f"<li>{esc(h.strip().rstrip('.'))}</li>" for h in (c.get("highlights") or [])[:4])
@@ -415,7 +415,8 @@ def update_hub(recs):
 def towns():
     by = collections.defaultdict(list)
     for c in DATA["communities"]:
-        by[c["city"]].append(dict(c))
+        for t in [c["city"]] + c.get("also_in", []):   # also_in: listed for sale under another town's name
+            by[t].append(dict(c))
     return {t: v for t, v in by.items() if t not in SKIP and
             len(v) >= (MIN_COMMS_EVIDENCE if t in EVIDENCE_TOWNS else MIN_COMMS)}
 

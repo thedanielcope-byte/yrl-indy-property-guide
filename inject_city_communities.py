@@ -25,6 +25,8 @@ for c in DATA["communities"]:       # archived pages aren't linked; a town with 
     by_city.setdefault(c["city"], [])
     if not is_archived("/communities/%s/" % c["slug"]):
         by_city[c["city"]].append(c)
+        for t in c.get("also_in", []):       # listed for sale under another town's name
+            by_city.setdefault(t, []).append(c)
 
 def roundup_line(city):
     """Link the /best/ neighborhoods roundup (build_neighborhood_roundups.py) when it exists."""
