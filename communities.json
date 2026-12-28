@@ -469,14 +469,14 @@
    "name": "Bellingham",
    "city": "Bargersville",
    "county": "Johnson",
-   "price_band": "$300s to $500s",
-   "type": "master-planned / new construction",
+   "price_band": null,
+   "type": "planned community",
    "highlights": [
-    "Planned swimming pool",
-    "Multi-use trails & sport courts",
-    "Single-family homes & townhomes"
+    "Lennar, listed as coming soon on December 28, 2026",
+    "163 detached houses and 101 townhomes planned",
+    "Pool, clubhouse and courts are planned features"
    ],
-   "school_district": "Center Grove Community Schools",
+   "school_district": "Franklin Community School Corporation",
    "hoa_url": null,
    "image": null,
    "video": null
@@ -843,11 +843,11 @@
    "city": "Carmel",
    "county": "Hamilton",
    "price_band": "$500s to $900s",
-   "type": "newer luxury community",
+   "type": "detached-home community",
    "highlights": [
-    "Newer construction",
-    "Mix of single-family, townhomes and condos",
-    "Low-maintenance living options"
+    "125 detached houses, mostly 2012 to 2019",
+    "City of Carmel with a Zionsville 46077 mailing address",
+    "Typical lot about a quarter acre"
    ],
    "school_district": "Carmel Clay Schools",
    "hoa_url": null,
@@ -1012,11 +1012,11 @@
    "city": "Fishers",
    "county": "Hamilton",
    "price_band": "$400s to $800s",
-   "type": "Geist-area community",
+   "type": "established subdivision",
    "highlights": [
-    "East-Fishers subdivision",
-    "Larger homes on wooded lots",
-    "Walking trails near Geist Reservoir and Waterfront Park"
+    "90 homes built 2003 to 2005, typical lot 0.39 acre",
+    "2027 HOA dues of $570 a year",
+    "Three-year wait before an owner can lease"
    ],
    "school_district": "Hamilton Southeastern Schools",
    "hoa_url": "https://www.thewoodsatgeistoverlook.com/",
@@ -1097,11 +1097,11 @@
    "city": "Fishers",
    "county": "Hamilton",
    "price_band": "$300s to $500s",
-   "type": "Geist-area community",
+   "type": "established subdivision",
    "highlights": [
-    "East-Fishers community of relatively newer homes",
-    "Contemporary designs and landscaped yards",
-    "Near Geist Reservoir and Waterfront Park"
+    "374 homes, nearly all built 1997 to 2004",
+    "Between 116th and 126th streets",
+    "Brooks School Park about 0.4 mile away, straight line"
    ],
    "school_district": "Hamilton Southeastern Schools",
    "hoa_url": null,
@@ -1131,10 +1131,11 @@
    "city": "Fishers",
    "county": "Hamilton",
    "price_band": "$300s to $500s",
-   "type": "established family subdivision",
+   "type": "established subdivision",
    "highlights": [
-    "Established single-family neighborhood",
-    "Convenient central-Fishers location"
+    "36 homes on one street, built 1991 to 2003",
+    "Lots around 0.43 acre",
+    "Near the Nickel Plate Trail"
    ],
    "school_district": "Hamilton Southeastern Schools",
    "hoa_url": null,
@@ -1655,11 +1656,11 @@
    "city": "Westfield",
    "county": "Hamilton",
    "price_band": "$300s to $500s",
-   "type": "townhome & single-family community",
+   "type": "townhome & detached-home community",
    "highlights": [
-    "Pool, wading pool and bath house",
-    "Athletic courts and playground",
-    "Trailhead Park with Monon Trail access"
+    "More than 450 homes built since 2021",
+    "Three associations, depending on the home type",
+    "About 0.4 mile from Grand Park, straight line"
    ],
    "school_district": "Westfield Washington Schools",
    "hoa_url": null,
@@ -1850,12 +1851,12 @@
    "name": "Parkside at Finch Creek",
    "city": "Noblesville",
    "county": "Hamilton",
-   "price_band": "$350s to $550s",
+   "price_band": "$410s to $550s",
    "type": "new-construction community",
    "highlights": [
-    "Adjacent to Finch Creek Park",
-    "Large multi-phase community",
-    "Near 166th Street and Boden Road"
+    "Pulte's all-ages section of the 603-acre Finch Creek development",
+    "Starting price $419,990 on December 28, 2026",
+    "Clubhouse, fitness center, pool and pickleball courts"
    ],
    "school_district": "Hamilton Southeastern Schools",
    "hoa_url": null,
@@ -1990,11 +1991,10 @@
    "city": "Zionsville",
    "county": "Boone",
    "price_band": "$800s to $1.5M+",
-   "type": "luxury estate community",
+   "type": "large-lot subdivision",
    "highlights": [
-    "Large multi-acre estate lots",
-    "Custom-built luxury homes",
-    "Country setting in southwest Zionsville"
+    "16 lots of about 1.5 to 4.2 acres",
+    "One cul-de-sac north of 96th Street"
    ],
    "school_district": "Zionsville Community Schools",
    "hoa_url": null,
@@ -2290,9 +2290,12 @@
    "name": "Brentwood",
    "city": "Brownsburg",
    "county": "Hendricks",
-   "price_band": "$250s to $450s",
-   "type": "established family subdivision",
-   "highlights": [],
+   "price_band": null,
+   "type": "small subdivision",
+   "highlights": [
+    "About 39 homes on two streets",
+    "Volunteer-run HOA with its own website"
+   ],
    "school_district": "Brownsburg Community School Corporation",
    "hoa_url": "https://brentwoodbrownsburghoa.org/",
    "image": null,
@@ -2303,9 +2306,12 @@
    "name": "Heritage Hill",
    "city": "Brownsburg",
    "county": "Hendricks",
-   "price_band": "$250s to $450s",
-   "type": "established family subdivision",
-   "highlights": [],
+   "price_band": null,
+   "type": "newer subdivision",
+   "highlights": [
+    "Two-story Ryan Homes with basements",
+    "Off Northfield Drive near State Road 267"
+   ],
    "school_district": "Brownsburg Community School Corporation",
    "hoa_url": null,
    "image": null,
@@ -2349,9 +2355,9 @@
    "price_band": "$310s to $600s",
    "type": "new-construction community",
    "highlights": [
-    "Community pool, playground and walking trails",
-    "Single-family homes plus low-maintenance villas",
-    "Golf-cart-friendly streets with pond views"
+    "M/I Homes, from $313,990 on December 28, 2026",
+    "Houses plus paired ranch villas with outside maintenance",
+    "Community pool, playground and trails"
    ],
    "school_district": "Center Grove Community Schools",
    "hoa_url": null,
@@ -2440,15 +2446,16 @@
   {
    "slug": "the-settlement-plainfield",
    "name": "The Settlement",
-   "city": "Plainfield",
+   "city": "Avon",
    "county": "Hendricks",
    "price_band": "$250s to $450s",
-   "type": "established family subdivision",
+   "type": "large subdivision",
    "highlights": [
-    "One of Plainfield's larger established subdivisions",
-    "Within the Town of Plainfield core"
+    "Town of Avon with a Plainfield 46168 mailing address",
+    "About 800 addresses, built over many years",
+    "HOA about $170 to $180 a quarter on listings"
    ],
-   "school_district": "Plainfield Community School Corporation",
+   "school_district": "Avon Community School Corporation",
    "hoa_url": null,
    "image": null,
    "video": null
@@ -2571,11 +2578,11 @@
    "city": "Whitestown",
    "county": "Boone",
    "price_band": "$350s to $500s",
-   "type": "new-construction community",
+   "type": "newer subdivision",
    "highlights": [
-    "Scenic trails, future community pool and dog park",
-    "Central park connecting to Lions Park and a nature park",
-    "Minutes from I-65 and the LEAP district"
+    "Lebanon schools, not Zionsville",
+    "Jackson Run Park, a town park, opened inside it in 2024",
+    "Built mostly by Lennar and Ryan Homes"
    ],
    "school_district": "Lebanon Community School Corporation",
    "hoa_url": null,
@@ -2984,15 +2991,15 @@
    "name": "Heritage at Brookhaven",
    "city": "Franklin",
    "county": "Johnson",
-   "price_band": "$150s to $300s",
-   "type": "established family subdivision",
+   "price_band": null,
+   "type": "large subdivision",
    "highlights": [
-    "Community pool, clubhouse and fitness center",
-    "6-acre park with playground and basketball courts",
-    "Large master-planned HOA neighborhood"
+    "About 800 addresses, recorded as Heritage Subdivision",
+    "Built by C.P. Morgan, then Arbor Homes",
+    "Covenants bar sheds and above-ground pools"
    ],
    "school_district": "Franklin Community School Corporation",
-   "hoa_url": "https://www.heritage-hoa.net/",
+   "hoa_url": null,
    "image": null,
    "video": null
   },
@@ -3002,10 +3009,11 @@
    "city": "Franklin",
    "county": "Johnson",
    "price_band": "$300s to $500s",
-   "type": "low-maintenance golf community",
+   "type": "golf community",
    "highlights": [
-    "Low-maintenance cottages overlooking The Legends Golf Club",
-    "HOA covers lawn care, irrigation and snow removal"
+    "63 houses beside The Legends golf course",
+    "HOA lawn care on most lots",
+    "Leasing limited to six months in any five years"
    ],
    "school_district": "Franklin Community School Corporation",
    "hoa_url": null,
@@ -3544,11 +3552,12 @@
    "name": "Country Gate",
    "city": "Whiteland",
    "county": "Johnson",
-   "price_band": "$220s to $350s",
-   "type": "established family subdivision",
+   "price_band": null,
+   "type": "established subdivision",
    "highlights": [
-    "Ranch and two-story homes",
-    "Easy US-31 access; near parks and trails"
+    "209 lots in two sections, developed by C.P. Morgan from 2003",
+    "Covenants bar sheds, mini-barns and above-ground pools",
+    "East of US 31 and north of Tracy Road, in the Town of New Whiteland"
    ],
    "school_district": "Clark-Pleasant Community School Corporation",
    "hoa_url": null,
@@ -4155,15 +4164,15 @@
    "slug": "pleasant-view-edinburgh",
    "name": "Pleasant View",
    "city": "Edinburgh",
-   "county": "Johnson",
-   "price_band": "low $200s to upper $200s",
-   "type": "established subdivision",
+   "county": "Bartholomew",
+   "price_band": null,
+   "type": "unincorporated community",
    "highlights": [
-    "Established single-family homes close to downtown Edinburgh",
-    "Mix of ranch and traditional two-story styles",
-    "Quick access to US-31 and I-65"
+    "111 addresses in German Township, Bartholomew County",
+    "1960s ranch homes",
+    "Edinburgh is the mailing address only"
    ],
-   "school_district": "Edinburgh Community School Corporation",
+   "school_district": "Bartholomew Consolidated School Corporation",
    "hoa_url": null,
    "image": null,
    "video": null,
@@ -4228,14 +4237,13 @@
    "name": "Earlham Lake Estates",
    "city": "Trafalgar",
    "county": "Johnson",
-   "price_band": "low $200s to $400s",
-   "type": "lakeside subdivision",
+   "price_band": null,
+   "type": "lake-lot subdivision",
    "highlights": [
-    "Set on Earlham Lake with wooded, rolling lots",
-    "Established custom homes with some build-to-suit lots",
-    "Quiet, private setting near Johnson County Park"
+    "About 22 platted lots, almost all vacant",
+    "17.5-acre lake behind a privately owned dam"
    ],
-   "school_district": "Indian Creek Schools",
+   "school_district": "Nineveh-Hensley-Jackson United School Corporation (Indian Creek)",
    "hoa_url": null,
    "image": null,
    "video": null,
@@ -5779,12 +5787,12 @@
    "name": "Country Gate",
    "city": "New Whiteland",
    "county": "Johnson",
-   "price_band": "$250s to $400s",
+   "price_band": null,
    "type": "established subdivision",
    "highlights": [
-    "HOA neighborhood with a playground, picnic area, and a year-round pond/nature common area",
-    "Mostly early-2000s two-story homes around 1,800 sq ft",
-    "Just south of US-31, minutes from I-65 and Greenwood shopping"
+    "209 lots in two sections, developed by C.P. Morgan from 2003",
+    "Covenants bar sheds, mini-barns and above-ground pools",
+    "East of US 31 and north of Tracy Road, in the Town of New Whiteland"
    ],
    "school_district": "Clark-Pleasant Community School Corporation",
    "hoa_url": null,
@@ -5814,11 +5822,11 @@
    "city": "New Whiteland",
    "county": "Johnson",
    "price_band": "$180s to $300s",
-   "type": "single-family and townhome subdivision",
+   "type": "established subdivision",
    "highlights": [
-    "Lower-maintenance mix of single-family homes and townhomes off Tracy Road",
-    "One of New Whiteland's more affordable entry points",
-    "Walkable to New Whiteland town parks and services"
+    "88 lots of detached houses",
+    "Beside 11-acre Proctor Park",
+    "Part of Nicole Way is in a mapped flood zone"
    ],
    "school_district": "Clark-Pleasant Community School Corporation",
    "hoa_url": null,
