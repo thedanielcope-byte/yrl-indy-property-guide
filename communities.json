@@ -2830,13 +2830,13 @@
    "city": "McCordsville",
    "county": "Hancock",
    "price_band": "$700s to $1M+",
-   "type": "luxury waterfront community",
+   "type": "waterfront community",
    "highlights": [
-    "Gated waterfront enclave on Geist Reservoir",
-    "Waterfront and water-access lots with private streets",
-    "Active HOA with security patrol"
+    "About a dozen homes on Geist Reservoir",
+    "Lots fall in Hancock, Hamilton and Marion counties",
+    "Docks need Citizens Energy Group approval"
    ],
-   "school_district": "Mt. Vernon Community School Corporation",
+   "school_district": "Mt. Vernon, Hamilton Southeastern or Lawrence Township, by lot",
    "hoa_url": null,
    "image": null,
    "video": null
@@ -3255,12 +3255,14 @@
    "name": "Woodlawn Heights",
    "city": "Anderson",
    "county": "Madison",
-   "price_band": "$120s to $250s",
-   "type": "established family subdivision",
+   "price_band": null,
+   "type": "incorporated town",
    "highlights": [
-    "Small established residential community bordered by Anderson"
+    "Its own town, with 91 people in the 2020 Census",
+    "2026 tax rate of $3.1167, against $4.5130 in Anderson",
+    "Bordered by Anderson and Country Club Heights"
    ],
-   "school_district": "Anderson Community Schools",
+   "school_district": "Anderson Community School Corporation",
    "hoa_url": null,
    "image": null,
    "video": null
@@ -3444,12 +3446,13 @@
    "city": "Greenfield",
    "county": "Hancock",
    "price_band": "$200s to $300s",
-   "type": "established family subdivision",
+   "type": "established subdivision",
    "highlights": [
-    "Established suburban neighborhood near Brandywine Creek",
-    "Mix of updated single-family resale homes"
+    "About 128 homes from around 2000 and 2001",
+    "14-acre Wilson Park is inside the neighborhood",
+    "Check creek-side lots for flood risk"
    ],
-   "school_district": null,
+   "school_district": "Greenfield-Central Community School Corporation",
    "hoa_url": null,
    "image": null,
    "video": null
@@ -3958,9 +3961,9 @@
    "price_band": "low-$200s to mid-$200s",
    "type": "townhome community",
    "highlights": [
-    "low-maintenance townhomes, some with lofts",
-    "attached garages",
-    "convenient to I-465 and Emerson Avenue"
+    "77 townhomes on private streets",
+    "Association maintains roofs, exteriors and lawns",
+    "South edge backs up to I-465"
    ],
    "school_district": "Beech Grove City Schools",
    "hoa_url": null,
@@ -3976,9 +3979,9 @@
    "price_band": "mid-$100s to high-$200s",
    "type": "established subdivision",
    "highlights": [
-    "single-family homes",
-    "near Sarah T. Bolton Park",
-    "Beech Grove City Schools"
+    "38 addresses; 37 in Beech Grove City Schools, 1 in Perry Township",
+    "Next to 13-acre South Grove Park",
+    "Shares an association with Carrington Village and Pointe"
    ],
    "school_district": "Beech Grove City Schools",
    "hoa_url": null,
@@ -4608,11 +4611,11 @@
    "price_band": "$220s to low $300s",
    "type": "new-construction community",
    "highlights": [
-    "Arbor Homes community with basements available",
-    "Cul-de-sac homesites, playground, and pond views",
-    "Near Sugar Creek Nature Park with quick highway access"
+    "173-home Arbor Homes community on US 231 South",
+    "Base prices $224,995 to $311,995 in late December 2026",
+    "Playground, pond and basements on some lots"
    ],
-   "school_district": "South Montgomery Community Schools",
+   "school_district": "South Montgomery Community School Corporation",
    "hoa_url": null,
    "image": null,
    "video": null,
@@ -4623,12 +4626,12 @@
    "name": "Elston Grove",
    "city": "Crawfordsville",
    "county": "Montgomery",
-   "price_band": "mid $100s to $400s+",
+   "price_band": null,
    "type": "historic in-town neighborhood",
    "highlights": [
-    "National Register historic district with Italianate and Queen Anne homes",
-    "Walkable to downtown Crawfordsville and Wabash College",
-    "Stately older homes blending period character with updates"
+    "National Register historic district since 1992",
+    "138 contributing buildings, mostly 1880 to 1920",
+    "Queen Anne, Colonial Revival and Italianate homes"
    ],
    "school_district": "Crawfordsville Community School Corporation",
    "hoa_url": null,
@@ -4642,11 +4645,11 @@
    "city": "Crawfordsville",
    "county": "Montgomery",
    "price_band": "$200s to $300s",
-   "type": "new garden-home community",
+   "type": "garden-home community",
    "highlights": [
-    "Newer garden homes and townhouses with low-maintenance living",
-    "Open-concept plans with primary suites and in-home laundry",
-    "Appeals to downsizers and first-time buyers"
+    "One-level detached garden homes, about 2013 to 2025",
+    "Copperleaf Drive homes are recorded as condominiums",
+    "HOA $260 to $300 a year on past listings"
    ],
    "school_district": "Crawfordsville Community School Corporation",
    "hoa_url": null,
@@ -4932,11 +4935,11 @@
    "city": "Geist",
    "county": "Marion",
    "price_band": "$400s to $900s",
-   "type": "waterfront community",
+   "type": "reservoir community",
    "highlights": [
-    "One of the four Admirals subdivisions in the POA",
-    "Peninsula-style lots with reservoir frontage",
-    "Shared POA marina and water recreation"
+    "About 296 homes on 21 streets; about 50 of 297 lots touch the shoreline by our map check",
+    "One of 12 subdivisions in the Geist Harbours POA; dues are $575 for 2027",
+    "Docks need POA and Citizens Energy Group approval"
    ],
    "school_district": "MSD of Lawrence Township",
    "hoa_url": "https://ghpoa.com/",
@@ -5277,14 +5280,14 @@
    "name": "Brookside",
    "city": "Lapel",
    "county": "Madison",
-   "price_band": "low $200s to mid $300s",
+   "price_band": null,
    "type": "established subdivision",
    "highlights": [
-    "Established Lapel neighborhood tracked as a distinct subdivision",
-    "Primarily resale single-family homes",
-    "Small-town setting in Frankton-Lapel schools"
+    "About 110 addresses on six streets, built late 1990s to 2025",
+    "No HOA shown on recent listings",
+    "Town-maintained streets off State Road 13"
    ],
-   "school_district": "Frankton-Lapel Community Schools",
+   "school_district": "Frankton-Lapel Community School Corporation",
    "hoa_url": null,
    "image": null,
    "video": null
@@ -5363,11 +5366,11 @@
    "city": "Elwood",
    "county": "Madison",
    "price_band": "low to mid $300s",
-   "type": "new-construction subdivision",
+   "type": "newer golf course subdivision",
    "highlights": [
-    "Active new construction by Citation Homes",
-    "Open-concept 3-bed, 2-bath ranch plans",
-    "Cul-de-sac homesites with two-car garages"
+    "31 houses beside Elwood Golf Links, plus apartments",
+    "Began in 2018 as the Bison Ridge project",
+    "Citation Homes plans have been offered here"
    ],
    "school_district": "Elwood Community School Corporation",
    "hoa_url": null,
@@ -5382,9 +5385,9 @@
    "price_band": "$150s to low $300s",
    "type": "established subdivision",
    "highlights": [
-    "North-side community built around a landscaped pond",
-    "Low-maintenance garden and patio homes plus ranch and two-story homes",
-    "Pond-view and double-lot homesites"
+    "One neighborhood with condo and single-family sections",
+    "Homes from 2002 to 2014 around a pond",
+    "HOA about $230 a year on one listing"
    ],
    "school_district": "Elwood Community School Corporation",
    "hoa_url": null,
@@ -5552,12 +5555,12 @@
    "name": "The Preserve at Sand Creek",
    "city": "Greensburg",
    "county": "Decatur",
-   "price_band": "low $200s to upper $300s",
-   "type": "newer subdivision",
+   "price_band": null,
+   "type": "building-lot subdivision",
    "highlights": [
-    "Newer building-lot subdivision near Sand Creek",
-    "Single-family new construction",
-    "MLS-recognized Greensburg subdivision"
+    "Mostly open lots of about half an acre or more",
+    "City water and sewer listed as available",
+    "9 of 25 addresses coded as having a house"
    ],
    "school_district": "Greensburg Community School Corporation",
    "hoa_url": null,
@@ -5658,9 +5661,9 @@
    "price_band": "mid $200s to $400s+",
    "type": "subdivision with HOA",
    "highlights": [
-    "HOA community with clubhouse and fishing lake",
-    "Town utilities; HOA covers lawn, snow and trash removal",
-    "Minutes from downtown Nashville"
+    "About 40 addresses inside the Town of Nashville",
+    "Homes from 1995 to 2025",
+    "HOA covered lawn, snow, trash and clubhouse on a past listing"
    ],
    "school_district": "Brown County School Corporation",
    "hoa_url": null,
@@ -5675,9 +5678,9 @@
    "price_band": "mid $200s to around $300s",
    "type": "new-construction subdivision",
    "highlights": [
-    "111-lot subdivision, North Vernon's first major development in 30+ years",
-    "Public-private project backed by a state READI grant",
-    "Open to all local builders"
+    "111-lot, city-backed subdivision on Old Highway 50",
+    "Lots are sold only to approved builders",
+    "Slab, crawl space and basement all allowed"
    ],
    "school_district": "Jennings County School Corporation",
    "hoa_url": null,
@@ -5759,15 +5762,15 @@
    "name": "Nevins Estates",
    "city": "Rockville",
    "county": "Parke",
-   "price_band": "$150s to $350s+",
+   "price_band": null,
    "type": "lake-access lot subdivision",
    "highlights": [
-    "Lakefront, lake-view and lake-access lots on Raccoon Lake",
-    "Common paths providing lake access for all owners",
-    "Rockville mailing address, about an hour west of Indianapolis"
+    "Building lots on Dogwood Drive at Raccoon Lake",
+    "Boats must use a seawall or community dock since January 1, 2026",
+    "Army Corps controls the shoreline"
    ],
    "school_district": "North Central Parke Community School Corporation",
-   "hoa_url": "https://www.raccoon-lake.com",
+   "hoa_url": null,
    "image": null,
    "video": null
   },
@@ -6163,11 +6166,11 @@
    "area": "Franklin Township",
    "area_url": "/neighborhoods/franklin-township-indianapolis/",
    "price_band": "$160s to $290s",
-   "type": "established family subdivision",
+   "type": "established subdivision",
    "highlights": [
-    "Neighborhood pool, playground and pond",
-    "Walking distance to Wildwood Park, with a splash pad and playground",
-    "Homes built in the mid-to-late 2000s"
+    "Larger half of Wildwood Farms, started in 1999",
+    "Wildwood Park and Century Park on its borders",
+    "Attached homes pay a second association fee"
    ],
    "school_district": "Franklin Township Community School Corporation",
    "hoa_url": null,
@@ -6184,9 +6187,9 @@
    "price_band": "$190s to $200s",
    "type": "condo community",
    "highlights": [
-    "Mid-1990s brick condos, about 1,160 sq ft with 2 bedrooms and 2 baths",
-    "Clubhouse and community pool",
-    "HOA covers lawn care and snow removal"
+    "140 condos; no more than 7 can be rented at once",
+    "No age restriction in the recorded documents",
+    "Association maintains roofs and exteriors"
    ],
    "school_district": "Franklin Township Community School Corporation",
    "hoa_url": null,
@@ -6241,9 +6244,9 @@
    "price_band": "$310s to $500s",
    "type": "new-construction community",
    "highlights": [
-    "New construction by Fischer Homes, with ranch and two-story plans",
-    "Playground, walking path and seating areas",
-    "Off Hickory Rd, about 5 minutes from I-74"
+    "70 home lots by Fischer Homes, from $310,990 in late December 2026",
+    "About 16 parcels touch the mapped flood zone",
+    "Trail, playground and seating are planned features"
    ],
    "school_district": "Franklin Township Community School Corporation",
    "hoa_url": null,
@@ -6372,11 +6375,11 @@
    "area": "Wayne Township",
    "area_url": "/neighborhoods/wayne-township-indianapolis/",
    "price_band": "$180s to $290s",
-   "type": "established family subdivision",
+   "type": "established subdivision",
    "highlights": [
-    "1980s subdivision of about 370 homes in ZIP 46214",
-    "Streets named for soccer greats like Pelé, Maradona and Beckenbauer",
-    "Less than a mile from Ben Davis High School"
+    "367 homes from the 1980s, no HOA on recent listings",
+    "Streets named for soccer stars, and apparently distance runners",
+    "Under a quarter mile from Ben Davis High School"
    ],
    "school_district": "MSD of Wayne Township",
    "hoa_url": null,
@@ -6410,11 +6413,11 @@
    "area": "Wayne Township",
    "area_url": "/neighborhoods/wayne-township-indianapolis/",
    "price_band": "$290s to $390s",
-   "type": "established family subdivision",
+   "type": "established subdivision",
    "highlights": [
-    "Late-1980s and early-1990s subdivision of about 175 homes",
-    "Next to Raceway Road at the Hendricks County line, a short drive from Avon",
-    "One of the higher-priced neighborhoods in Wayne Township"
+    "About 177 lots at the Hendricks County line, but in Marion County",
+    "Wayne Township schools, not Avon",
+    "About 26 parcels touch the mapped floodway"
    ],
    "school_district": "MSD of Wayne Township",
    "hoa_url": null,
@@ -6467,11 +6470,11 @@
    "area": "Wayne Township",
    "area_url": "/neighborhoods/wayne-township-indianapolis/",
    "price_band": "$210s to $300s",
-   "type": "established family subdivision",
+   "type": "established subdivision",
    "highlights": [
-    "Built around 2000 to 2002, with about 425 homes",
-    "HOA community by Raceway Road at the Hendricks County line, in ZIP 46231",
-    "About a mile south of Avon Creek Estates"
+    "426 lots by C.P. Morgan, middle lot about 4,600 sq ft",
+    "No sheds, above-ground pools or pond boating under the covenants",
+    "HOA $230 to $260 a year on past listings"
    ],
    "school_district": "MSD of Wayne Township",
    "hoa_url": null,
@@ -6727,11 +6730,11 @@
    "city": "Lawrence",
    "county": "Marion",
    "price_band": "$250s to $380s",
-   "type": "established family subdivision",
+   "type": "established subdivision",
    "highlights": [
-    "327 homes on a former family dairy farm, developed from 1993",
-    "Heated pool and bathhouse, plus five retention ponds",
-    "Between 59th and 63rd streets, near Fort Harrison State Park"
+    "327 homes on a former 109-acre dairy farm",
+    "Rentals capped at 27 homes",
+    "Heated pool and five ponds, two open to all residents"
    ],
    "school_district": "MSD of Lawrence Township",
    "hoa_url": "https://watsonfarmshoa.org/",
