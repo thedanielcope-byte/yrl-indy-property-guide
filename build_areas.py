@@ -76,7 +76,7 @@ AREAS = [
         ("Is every Greenwood home in Center Grove schools?", "No. Only parts of western Greenwood are in the Center Grove district, so confirm school assignment by address."),
         ("What do homes cost in Center Grove?", "Homes generally range from the high $200s to the $500s, and estate communities like Aberdeen and Shadowood run higher."),
         ("Is there new construction in Center Grove?", "Yes. Communities such as Sawyer Walk, Highland Knoll, Lone Pine Farms and Berry Chase have offered new construction.")],
-  comms=["enclave-at-stones-crossing-greenwood", "lone-pine-farms-greenwood", "berry-chase-greenwood", "scottsdale-estates-greenwood", "bellingham-bargersville", "sawyer-walk-bargersville", "highland-knoll-bargersville", "aberdeen-bargersville", "shadowood-bargersville", "claybourne-bargersville"],
+  comms=["enclave-at-stones-crossing-greenwood", "lone-pine-farms-greenwood", "berry-chase-greenwood", "scottsdale-estates-greenwood", "sawyer-walk-bargersville", "highland-knoll-bargersville", "aberdeen-bargersville", "shadowood-bargersville", "claybourne-bargersville"],
   explore=[("/cities/johnson-county/greenwood-indiana-real-estate/", "Greenwood"), ("/cities/johnson-county/bargersville-indiana-real-estate/", "Bargersville"),
            ("/schools/greenwood-christian-academy/", "Greenwood Christian Academy")],
   resources=[("https://www.centergrove.k12.in.us", "Center Grove Community School Corporation"), ("https://www.visitindy.com/directory/mallow-run-winery/", "Mallow Run Winery")]),
