@@ -89,7 +89,7 @@ def apply(slug, p):
     cta = re.search(r"<!-- PAGE-CTA -->.*?<!-- /PAGE-CTA -->", s, re.S).group(0)
     secs = "\n\n".join(f" <h2>{h}</h2>\n {b.strip()}" for h, b in p["sections"])
     src = " &middot; ".join(f'<a href="{a(u)}" target="_blank" rel="noopener">{l}</a>' if u else l for l, u in p["sources"])
-    body = (f'<main class="content-main">\n\n<!-- COMMUNITY-BODY -->\n {p["intro"].strip()}\n\n{cta}\n\n{secs}\n\n'
+    body = (f'<main class="content-main">\n\n<!-- COMMUNITY-BODY -->\n {p["intro"].strip()}\n\n\n{cta}\n{secs}\n\n'
             f' <p style="font-size:.85rem;color:var(--mid)"><strong>Sources:</strong> {src}. Checked {p["updated"]}. Fees, rules and school boundaries change, so confirm them for the exact address before you buy.</p>\n'
             f'<!-- /COMMUNITY-BODY -->\n\n<!-- END-CTA -->')
     s = one(r'<main class="content-main">.*?<!-- END-CTA -->', body, s, "main body")
