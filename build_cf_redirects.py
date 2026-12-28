@@ -8,7 +8,7 @@ may not renew its cert behind the proxy), import this CSV as a Bulk Redirect Lis
 Bulk Redirect Rule. The stubs stay in the repo as a fallback.
 
 LIVE since Nov 20 2026: zone proxied (SSL Full, automatic mode off, email obfuscation off), account
-Bulk Redirect list `yrl_legacy_redirects` (138 rows as of Dec 7 2026) + rule "yourrealtylink legacy 301s". When you add a
+Bulk Redirect list `yrl_legacy_redirects` (140 rows as of Dec 28 2026) + rule "yourrealtylink legacy 301s". When you add a
 stub, re-run this script and add the new rows to that list in the dashboard (Bulk Redirects > list >
 Add items); importing the whole CSV again would collide with the existing rows.
 
