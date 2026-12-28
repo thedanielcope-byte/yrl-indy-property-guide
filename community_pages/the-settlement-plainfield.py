@@ -1,5 +1,6 @@
 PAGE = dict(
- name="The Settlement", h1_em="Plainfield Address, Avon Schools", updated="December 2026",
+ name="The Settlement", h1_em="Plainfield Address, Avon Schools", updated="December 2026", area_served="Avon, Indiana",
+ more=[("Avon, Indiana Real Estate", "/cities/hendricks-county/avon-indiana-real-estate/"), ("Plainfield, Indiana Real Estate", "/cities/hendricks-county/plainfield-indiana-real-estate/"), ("Hendricks County Real Estate", "/counties/hendricks-county-indiana-real-estate/")],
  title="The Settlement: Plainfield Address, Avon Schools and Town",
  desc="The Settlement has Plainfield mailing addresses but sits in the Town of Avon with Avon schools. Homes, HOA dues, the pool, trails and what to check first.",
  hero_sub="About 800 addresses on streets named for plants. The mail says Plainfield. The town government and the schools are Avon.",

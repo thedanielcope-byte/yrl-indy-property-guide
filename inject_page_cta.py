@@ -132,9 +132,9 @@ def community_place(slug):
     c = COMMUNITIES.get(slug)
     if not c:
         return None
-    city = c.get("city") or ""
+    city = c.get("mail_city") or c.get("city") or ""   # MLS listings use the mailing city
     q = town_q(city)
-    return {"name": c["name"], "q": q, "in": q and city}
+    return {"name": c["name"], "q": q, "in": q and city, "mail": bool(c.get("mail_city"))}
 
 
 CITY_PAGES = {}   # "/cities/x/y/" -> place, filled before blog posts use it
@@ -279,6 +279,9 @@ def early_box(kind, ctx, path):
     one = places[0]
     if len(places) > 1:
         text = f"<strong>Weighing {esc(place_names(places))}?</strong> Browse active MLS listings in each."
+    elif one["q"] and one["in"] and one.get("mail"):   # the mailing city is not the town it sits in
+        text = (f"<strong>Shopping in {esc(one['name'])}?</strong> Listings here usually show "
+                f"{esc(one['in'])} as the city, so start there.")
     elif one["q"] and one["in"]:
         text = (f"<strong>Shopping in {esc(one['name'])}?</strong> Browse active MLS listings in {esc(one['in'])}, "
                 f"where {esc(one['name'])} is.")

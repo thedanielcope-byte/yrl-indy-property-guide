@@ -1,5 +1,6 @@
 PAGE = dict(
- name="Pleasant View", h1_em="Bartholomew County, Not Johnson", updated="December 2026",
+ name="Pleasant View", h1_em="Bartholomew County, Not Johnson", updated="December 2026", area_served="Bartholomew County, Indiana",
+ more=[("Bartholomew County Real Estate", "/counties/bartholomew-county-indiana-real-estate/"), ("Columbus, Indiana Real Estate", "/cities/bartholomew-county/columbus-indiana-real-estate/"), ("Edinburgh, Indiana Real Estate", "/cities/johnson-county/edinburgh-indiana-real-estate/")],
  title="Pleasant View Near Edinburgh, IN: County, Schools, Homes",
  desc="Pleasant View has an Edinburgh address but is in Bartholomew County with Bartholomew Consolidated schools. 1960s ranch homes, wells and what to check first.",
  hero_sub="About 111 addresses on the west side of US 31. The mail says Edinburgh, but the county, the taxes and the schools are Bartholomew.",

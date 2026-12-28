@@ -76,8 +76,10 @@ for d in sorted(glob.glob(os.path.join(ROOT, "cities", "*", "*") + os.sep)):
 for c in COMM["communities"]:
     f = os.path.join(ROOT, "communities", c["slug"], "index.html")
     if not os.path.exists(f): continue
-    name = c.get("short_name") or c["name"]; city = c["city"]
+    name = c.get("short_name") or c["name"]; city = c.get("mail_city") or c["city"]
     do(f, card("Homes for Sale in %s" % name,
+               "Listings here usually show %s as the city. See active listings on the MIBOR MLS, "
+               "refreshed continuously." % city if c.get("mail_city") else
                "See active listings in and around %s in %s on the MIBOR MLS, refreshed "
                "continuously." % (name, city),
                "View %s Homes for Sale →" % city, idx.city_search_url(city)))

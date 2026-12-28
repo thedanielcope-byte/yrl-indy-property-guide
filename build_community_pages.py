@@ -49,7 +49,7 @@ def validate(slug, p):
         m = re.search(b, text(alltext), re.I)
         if m: e.append(f"banned: {m.group(0)}")
     if text(alltext).count("\u2014"): e.append(f"{text(alltext).count(chr(0x2014))} em dashes")
-    for u in re.findall(r'href="(/[^"#?]*)', alltext):
+    for u in re.findall(r'href="(/[^"#?]*)', alltext) + [u for _, u in p.get("more", [])]:
         if not os.path.exists("." + u + ("index.html" if u.endswith("/") else "")): e.append(f"dead link {u}")
     if not os.path.exists(f"communities/{slug}/index.html"): e.append("no such page")
     for tag in ("p", "ul", "li", "a", "strong"):
@@ -76,6 +76,7 @@ def apply(slug, p):
     m = re.search(r'<script type="application/ld\+json">(.*?)</script>', s, re.S)
     g = json.loads(m.group(1))
     for n in g["@graph"]:
+        if p.get("area_served") and "areaServed" in n: n["areaServed"] = p["area_served"]
         if n.get("@type") == "FAQPage":
             n["mainEntity"] = [{"@type": "Question", "name": text(q), "acceptedAnswer": {"@type": "Answer", "text": text(x)}} for q, x in p["faqs"]]
     ld = '{ "@context": "https://schema.org", "@graph": [\n ' + ",\n ".join(json.dumps(n, ensure_ascii=False) for n in g["@graph"]) + "\n ] }"
@@ -97,6 +98,9 @@ def apply(slug, p):
     s = one(r'<section class="faq-section">.*?</section>', f'<section class="faq-section">\n <h2>{p["name"]} FAQs</h2>\n{faq}\n </section>', s, "faq")
     gl = "\n".join(f'<li><span class="ci-k">{k}</span><span class="ci-v">{v}</span></li>' for k, v in p["glance"])
     s = one(r'(<ul class="ci-list">\n).*?(\n</ul>)', lambda m: m.group(1) + gl + m.group(2), s, "glance")
+    if p.get("more"):   # city + county links under "Explore More", when the page's own were for the wrong place
+        li = "\n".join(f' <li><a href="{u}">{l}</a></li>' for l, u in p["more"])
+        s = one(r'(<h3>Explore More Central Indiana Real Estate</h3>\n <ul>\n)(?: <li><a href="/(?:cities|counties)/[^\n]*\n)+', lambda m: m.group(1) + li + "\n", s, "explore links")
     old = open(path, encoding="utf-8").read()
     if s != old: open(path, "w", encoding="utf-8").write(s)
     return s != old

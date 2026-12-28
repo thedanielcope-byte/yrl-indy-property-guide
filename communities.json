@@ -853,7 +853,8 @@
    "hoa_url": null,
    "image": null,
    "video": null,
-   "short_name": "The Sanctuary at 116th"
+   "short_name": "The Sanctuary at 116th",
+   "mail_city": "Zionsville"
   },
   {
    "slug": "lakes-at-hayden-run-carmel",
@@ -2458,7 +2459,8 @@
    "school_district": "Avon Community School Corporation",
    "hoa_url": null,
    "image": null,
-   "video": null
+   "video": null,
+   "mail_city": "Plainfield"
   },
   {
    "slug": "sugar-grove-farms-plainfield",
@@ -4176,7 +4178,8 @@
    "hoa_url": null,
    "image": null,
    "video": null,
-   "short_name": "Pleasant View"
+   "short_name": "Pleasant View",
+   "mail_city": "Edinburgh"
   },
   {
    "slug": "meadow-village-edinburgh",
