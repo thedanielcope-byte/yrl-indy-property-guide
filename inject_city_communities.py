@@ -3,6 +3,7 @@
 that has named communities in communities.json. Idempotent (marker-wrapped),
 HTML-only, links each community's detail page. Same pattern as inject_events.py."""
 import os, re, html, json, glob
+from archived_pages import is_archived
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = json.load(open(os.path.join(ROOT, "communities.json"), encoding="utf-8"))
@@ -20,8 +21,10 @@ def city_dir(city):
     return None
 
 by_city = {}
-for c in DATA["communities"]:
-    by_city.setdefault(c["city"], []).append(c)
+for c in DATA["communities"]:       # archived pages aren't linked; a town with none left keeps only its roundup line
+    by_city.setdefault(c["city"], [])
+    if not is_archived("/communities/%s/" % c["slug"]):
+        by_city[c["city"]].append(c)
 
 def roundup_line(city):
     """Link the /best/ neighborhoods roundup (build_neighborhood_roundups.py) when it exists."""
@@ -32,6 +35,8 @@ def roundup_line(city):
             'groups them by type, with typical prices and schools.</p>' % (k, esc(city)))
 
 def section(city, comms):
+    if not comms and not roundup_line(city):
+        return ""                      # nothing to link: drop the section
     cards = "\n".join(
       '  <a href="/communities/%s/" class="city-card">%s <span class="arrow">&rsaquo;</span></a>'
       % (c["slug"], esc(disp(c))) for c in sorted(comms, key=lambda x: disp(x)))
@@ -39,21 +44,24 @@ def section(city, comms):
       BEGIN,
       ' <hr class="divider">',
       ' <h2 id="communities">Communities &amp; Subdivisions in %s</h2>' % esc(city),
-      (' <p>%s is home to a number of established and newer named communities. Explore local '
-       'subdivisions with market info, schools, and amenities:</p>' % esc(city)),
-      ' <div class="city-grid">',
+      (' <p>%s we cover in more depth in %s:</p>' % ("Neighborhoods" if len(comms) > 1 else "A neighborhood", esc(city))) if comms else "",
+      ' <div class="city-grid">' if comms else "",
       cards,
-      ' </div>',
+      ' </div>' if comms else "",
       roundup_line(city),
-      (' <p>See every neighborhood in the <a href="/communities/">Central Indiana communities '
-       '&amp; subdivisions</a> directory.</p>'),
+      ' <p>Browse all of our <a href="/communities/">Central Indiana community guides</a>.</p>',
       END,
     ] if x) + "\n\n "
 
 def inject(pathdir, sec):
     f = os.path.join(pathdir, "index.html")
     s = open(f, encoding="utf-8").read()
-    s = re.sub(re.escape(BEGIN) + r".*?" + re.escape(END) + r"\s*", "", s, flags=re.DOTALL)
+    pat = re.escape(BEGIN) + r".*?" + re.escape(END) + r"\s*"
+    if re.search(pat, s, re.DOTALL):          # refresh in place (or drop it when sec is empty)
+        open(f, "w", encoding="utf-8").write(re.sub(pat, lambda m: sec, s, count=1, flags=re.DOTALL))
+        return True
+    if not sec:
+        return True
     m = re.search(r'<hr class="divider">\s*<h3>\s*Explore', s)
     if m:
         pos = m.start()

@@ -1,0 +1,15 @@
+{
+  // Real 410 Gone for the pages archived Dec 28 2026. The list is ../../archived-paths.json.
+  // Go live (only from an up-to-date main):  npx wrangler deploy
+  // Undo:                                    npx wrangler delete --name yrl-archive-410
+  "name": "yrl-archive-410",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "yourrealtylink.com/communities/*", "zone_name": "yourrealtylink.com" },
+    { "pattern": "yourrealtylink.com/schools/*", "zone_name": "yourrealtylink.com" },
+    { "pattern": "yourrealtylink.com/resources/*", "zone_name": "yourrealtylink.com" }
+  ]
+}

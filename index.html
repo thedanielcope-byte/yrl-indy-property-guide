@@ -48,7 +48,7 @@
  <link rel="icon" href="/favicon.ico" sizes="48x48">
  <link rel="icon" type="image/png" sizes="192x192" href="/assets/img/icons/icon-192.png">
  <link rel="apple-touch-icon" href="/assets/img/icons/apple-touch-icon.png">
- <link rel="stylesheet" href="/assets/css/style.css?v=41761106">
+ <link rel="stylesheet" href="/assets/css/style.css?v=ed9bf974">
  <style>
  /* Homepage-specific overrides */
 .home-section { padding: 64px 0; }
@@ -229,17 +229,13 @@ a.hero-badge:hover .txt{ color:#c03926; text-decoration:none; }
 .cmap-outer-label { display:block; font-size:.82rem; color:#6e6e70; margin-bottom: 10px; }
 .cmap-outer a { display:inline-block; background:#fff; border:1px solid #dfe3e8; color:#6e6e70; font-size:.82rem; font-weight:600; padding:6px 14px; border-radius:20px; margin:3px; text-decoration:none; transition: all .15s; }
 .cmap-outer a:hover { background:#6e6e70; color:#fff; border-color:#6e6e70; }
-.cmap-foot { text-align:center; margin: 22px 0 0; font-size:.92rem; }
+.cmap-foot { margin: 18px 0 0; font-size:.92rem; }
 .cmap-foot a { color:#c03926; font-weight:600; text-decoration:none; }
 .cmap-foot a:hover { text-decoration:underline; }
 @media (max-width: 560px) { .cmap-tile { min-height: 78px; padding: 12px 8px; border-radius:11px; } .cmap-name { font-size:.86rem; } .cmap-cities { display:none; } .cmap-tile::after{display:none;} }
 
  /* ── Homepage city cards ── */
 .home-cities-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 18px; }
-.home-city-btns { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; align-items: center; max-width: 880px; margin: 20px auto 4px; }
-.home-city-btns .hcb-label { font-weight: 700; color: #6e6e70; font-size: .9rem; margin-right: 2px; }
-.home-city-btn { display: inline-block; padding: 7px 14px; background: #fff; border: 1px solid #d9dde2; border-radius: 20px; color: #13294a; text-decoration: none; font-size: .9rem; font-weight: 600; transition: background .15s ease, color .15s ease, border-color .15s ease; }
-.home-city-btn:hover { background: #c03926; border-color: #c03926; color: #fff; }
 .home-city-card { position: relative; background:#fff; border:1px solid #e8eaed; border-radius: 14px; text-decoration:none; display:block; overflow:hidden; box-shadow:0 1px 3px rgba(0,0,0,.05); transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
 .home-city-card:hover { transform: translateY(-4px); box-shadow: 0 16px 34px rgba(27,58,92,.18); border-color:#d9dde2; }
 .home-city-card .hc-map { height: 86px; position: relative; background:
@@ -284,11 +280,6 @@ a.hero-badge:hover .txt{ color:#c03926; text-decoration:none; }
 .inmap-legend i { width:15px; height:15px; border-radius:4px; display:inline-block; }
 .lg-hub { background:#c03926; } .lg-served { background:#6e6e70; }
 .inmap-hint { font-size:.9rem; color:#6e6e70; margin:0 0 14px; }
-.inmap-links { display:flex; flex-wrap:wrap; gap:8px; }
-.inmap-links a { background:#fff; border:1px solid #dfe3e8; color:#6e6e70; font-size:.84rem; font-weight:600; padding:7px 14px; border-radius:8px; text-decoration:none; transition: all .15s; }
-.inmap-links a:hover { background:#6e6e70; color:#fff; border-color:#6e6e70; transform: translateY(-1px); }
-.inmap-links a.hub { background:#fdeeeb; border-color:#f0cabf; color:#c03926; }
-.inmap-links a.hub:hover { background:#c03926; color:#fff; border-color:#c03926; }
 @media (max-width: 760px) { .county-map-wrap { flex-direction: column; } .inmap-side { width:100%; } }
 
  </style>
@@ -586,32 +577,10 @@ a.hero-badge:hover .txt{ color:#c03926; text-decoration:none; }
 </svg></div>
   <div class="inmap-side">
    <div class="inmap-legend"><span><i class="lg-hub"></i> Indianapolis &middot; Marion County</span><span><i class="lg-served"></i> Counties we serve</span></div>
-   <p class="inmap-hint">Hover a county on the map for its name, or jump straight to one:</p>
-   <div class="inmap-links">
-   <a href="/counties/marion-county-indiana-real-estate/" class="hub">Marion</a>
-   <a href="/counties/hamilton-county-indiana-real-estate/">Hamilton</a>
-   <a href="/counties/hendricks-county-indiana-real-estate/">Hendricks</a>
-   <a href="/counties/johnson-county-indiana-real-estate/">Johnson</a>
-   <a href="/counties/boone-county-indiana-real-estate/">Boone</a>
-   <a href="/counties/hancock-county-indiana-real-estate/">Hancock</a>
-   <a href="/counties/madison-county-indiana-real-estate/">Madison</a>
-   <a href="/counties/morgan-county-indiana-real-estate/">Morgan</a>
-   <a href="/counties/shelby-county-indiana-real-estate/">Shelby</a>
-   <a href="/counties/montgomery-county-indiana-real-estate/">Montgomery</a>
-   <a href="/counties/putnam-county-indiana-real-estate/">Putnam</a>
-   <a href="/counties/parke-county-indiana-real-estate/">Parke</a>
-   <a href="/counties/brown-county-indiana-real-estate/">Brown</a>
-   <a href="/counties/bartholomew-county-indiana-real-estate/">Bartholomew</a>
-   <a href="/counties/decatur-county-indiana-real-estate/">Decatur</a>
-   <a href="/counties/jackson-county-indiana-real-estate/">Jackson</a>
-   <a href="/counties/jennings-county-indiana-real-estate/">Jennings</a>
-   </div>
+   <p class="inmap-hint">Hover over or tap a county to open its guide.</p>
+   <p class="cmap-foot"><a href="/areas/">See every city and county we serve &rarr;</a></p>
   </div>
  </div>
- <!-- HOME-CITIES-GRID -->
- <div class="home-city-btns"><span class="hcb-label">Popular cities:</span><a href="/cities/marion-county/southport-indiana-real-estate/" class="home-city-btn">Southport</a><a href="/cities/shelby-county/shelbyville-indiana-real-estate/" class="home-city-btn">Shelbyville</a><a href="/cities/hamilton-county/carmel-indiana-real-estate/" class="home-city-btn">Carmel</a><a href="/cities/hamilton-county/fishers-indiana-real-estate/" class="home-city-btn">Fishers</a><a href="/cities/johnson-county/greenwood-indiana-real-estate/" class="home-city-btn">Greenwood</a><a href="/cities/hamilton-county/noblesville-indiana-real-estate/" class="home-city-btn">Noblesville</a><a href="/cities/hendricks-county/avon-indiana-real-estate/" class="home-city-btn">Avon</a><a href="/cities/hendricks-county/brownsburg-indiana-real-estate/" class="home-city-btn">Brownsburg</a><a href="/cities/boone-county/zionsville-indiana-real-estate/" class="home-city-btn">Zionsville</a><a href="/cities/hendricks-county/plainfield-indiana-real-estate/" class="home-city-btn">Plainfield</a><a href="/cities/hancock-county/mccordsville-indiana-real-estate/" class="home-city-btn">McCordsville</a></div>
- <!-- /HOME-CITIES-GRID -->
- <p class="cmap-foot"><a href="/areas/">See the full directory of every city, neighborhood &amp; community &rarr;</a></p>
 </div>
  </div>
 </section>
@@ -768,14 +737,6 @@ a.hero-badge:hover .txt{ color:#c03926; text-decoration:none; }
  </div>
  <a href="https://yrlagent.com" target="_blank" rel="noopener" style="display:inline-block;margin-top:14px;font-size:12px;font-weight:600;color:#6e6e70;border:1px solid #d3d3d3;border-radius:6px;padding:6px 12px;">Agent Login &rarr;</a>
  </div>
- <div class="footer-col"><h3>Top Cities</h3><ul>
- <li><a href="/areas/">All Areas</a></li>
- <li><a href="/cities/hamilton-county/carmel-indiana-real-estate/">Carmel</a></li>
- <li><a href="/cities/hamilton-county/fishers-indiana-real-estate/">Fishers</a></li>
- <li><a href="/cities/johnson-county/greenwood-indiana-real-estate/">Greenwood</a></li>
- <li><a href="/cities/hendricks-county/avon-indiana-real-estate/">Avon</a></li>
- <li><a href="/cities/hamilton-county/noblesville-indiana-real-estate/">Noblesville</a></li>
- </ul></div>
  <div class="footer-col"><h3>Services</h3><ul>
  <li><a href="/services/buyer-representation/">Buy a Home</a></li>
  <li><a href="/services/sell-my-home/">Sell a Home</a></li>
@@ -786,6 +747,7 @@ a.hero-badge:hover .txt{ color:#c03926; text-decoration:none; }
  <div class="footer-col"><h3>Your Realty Link</h3><ul>
  <li><a href="/search/" target="_blank" rel="noopener">Search Homes</a></li>
  <li><a href="/services/free-home-valuation/" target="_blank" rel="noopener">Home Valuation</a></li>
+ <li><a href="/areas/">All Areas</a></li>
  <li><a href="/reviews/">Reviews</a></li>
  <li><a href="/agents/">Our Agents</a></li>
  <li><a href="/services/join-yrl/">Agents: join Your Realty Link</a></li>

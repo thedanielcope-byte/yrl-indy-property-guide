@@ -16,6 +16,7 @@ Re-runnable. Afterwards run inject_page_cta.py, inject_gtag.py, inject_favicon.p
 gloss_autolink.py . --apply (and the rest of the publish-blog.yml chain).
 """
 import base64, glob, html, importlib.util, json, os, re, subprocess, sys
+from archived_pages import clean_html
 
 SRC = "blog/moving-to-indianapolis-relocation-guide/index.html"
 REQUIRED = ["slug", "title", "headline", "h1_html", "desc", "date", "month", "category", "eyebrow", "focus",
@@ -158,7 +159,7 @@ def publish(P):
     if not os.path.exists(img.lstrip("/")):
         print("  card", render_card(P, img.lstrip("/")))
     os.makedirs(f"blog/{slug}", exist_ok=True)
-    open(f"blog/{slug}/index.html", "w", encoding="utf-8").write(page(P))
+    open(f"blog/{slug}/index.html", "w", encoding="utf-8").write(clean_html(page(P)))   # no links to archived pages
     print("built", slug)
     sm = open("sitemap.xml", encoding="utf-8").read()
     if url not in sm:

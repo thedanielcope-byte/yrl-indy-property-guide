@@ -3,6 +3,8 @@
 city in that county with links to its buyer + seller guide. Idempotent
 (marker-wrapped), HTML-only. Cities are read from the county hub's own city links;
 names come from city_guides_data.CITIES. Re-run after adding guides."""
+raise SystemExit("inject_county_guides.py is retired (Dec 28 2026 cleanup): it mass-produced template pages, and running it would "
+                 "overwrite the trimmed hub and bring archived pages back. Edit the kept pages directly; see archived_pages.py.")
 import os, re, html, glob
 from city_guides_data import CITIES
 

@@ -22,6 +22,7 @@ inject chain (inject_gtag.py etc. — head is built from scratch).
 Usage: python3 build_neighborhood_roundups.py [--check]
 """
 import os, re, sys, json, glob, html, collections
+from archived_pages import is_archived, clean_html
 
 import build_best as bb
 import city_guides_data as cgd
@@ -115,6 +116,11 @@ def school_link(name):
         if core and c == core and os.path.isdir(os.path.join(ROOT, "schools", slug)):
             return f'<a href="/schools/{slug}/">{esc(name)}</a>'
     return esc(name)
+
+def comm_link(c, text):
+    """Link a community that still has its own page; archived ones stay as plain text."""
+    u = f"/communities/{c['slug']}/"
+    return text if is_archived(u) else f'<a href="{u}">{text}</a>'
 
 # --- price bands -----------------------------------------------------------------------------
 _TOK = re.compile(r"(?:\b(low|mid|high|upper)[- ]?)?\$\s?(\d+(?:\.\d+)?)\s?(M|K|s)?(\+)?", re.I)
@@ -253,8 +259,8 @@ def build_record(town, comms, all_towns):
     facts = [
         {"label": "Neighborhoods in this guide", "value": str(n)},
         {"label": "Typical prices", "value": f"{lo_lab} &ndash; {hi_lab}"},
-        {"label": "Most affordable", "value": f'<a href="/communities/{cheap[0]["slug"]}/">{esc(disp(cheap[0]))}</a>'},
-        {"label": "Top of the market", "value": f'<a href="/communities/{top[0]["slug"]}/">{esc(disp(top[0]))}</a>'},
+        {"label": "Most affordable", "value": comm_link(cheap[0], esc(disp(cheap[0])))},
+        {"label": "Top of the market", "value": comm_link(top[0], esc(disp(top[0])))},
     ]
     if clean_districts:
         facts.append({"label": "School district" + ("s" if len(clean_districts) > 1 else ""), "value": " &middot; ".join(school_link(d) for d in clean_districts[:2])})
@@ -267,10 +273,10 @@ def build_record(town, comms, all_towns):
     else:
         intro.append(f"{town} sits in {county} County, and like most Central Indiana towns it&rsquo;s really a collection of distinct "
                      f"neighborhoods, each with its own price range, age of homes and amenities.")
-    intro.append(f"This guide covers the {n} named neighborhoods and subdivisions in {town} that we track in our "
-                 f'<a href="/communities/">Central Indiana communities directory</a>. They&rsquo;re grouped by the kind of home and '
+    intro.append(f"This guide covers the {n} named neighborhoods and subdivisions in {town}. "
+                 f'They&rsquo;re grouped by the kind of home and '
                  f"lifestyle buyers usually ask us for, not ranked, because the best neighborhood depends on your budget, your schools "
-                 f"and how you want to live. Each one links to its own page with more detail.")
+                 f"and how you want to live. Where we have a longer write-up, the name links to it.")
 
     how_we_chose = [
         "Every neighborhood here is a real, named subdivision or community, researched from builder, HOA, county and listing "
@@ -282,7 +288,7 @@ def build_record(town, comms, all_towns):
         "assignment for a specific address. Nothing here is sponsored.",
     ]
 
-    rows = [[f'<a href="/communities/{c["slug"]}/">{esc(disp(c))}</a>', esc((c.get("type") or "").capitalize() or "Neighborhood"),
+    rows = [[comm_link(c, esc(disp(c))), esc((c.get("type") or "").capitalize() or "Neighborhood"),
              esc(c.get("price_band") or "Varies"), school_link(c.get("school_district"))]
             for k, v in groups for c in v]
 
@@ -297,11 +303,11 @@ def build_record(town, comms, all_towns):
             if c.get("school_district"): body.append(f"Schools: {school_link(c['school_district'])}.")
             hl = "".join(f"<li>{esc(h.strip().rstrip('.'))}</li>" for h in (c.get("highlights") or [])[:4])
             items.append(
-                f' <h3 id="{c["slug"]}"><a href="/communities/{c["slug"]}/">{esc(c["name"])}</a></h3>\n'
+                f' <h3 id="{c["slug"]}">{comm_link(c, esc(c["name"]))}</h3>\n'
                 f' <p><strong>Best for:</strong> {esc(best_for(c))}.</p>\n'
                 f' <p>{" ".join(body)}</p>\n'
                 + (f' <ul>{hl}</ul>\n' if hl else "")
-                + f' <p><a href="/communities/{c["slug"]}/">See {esc(disp(c))} homes and details &rarr;</a></p>')
+                + ("" if is_archived(f'/communities/{c["slug"]}/') else f' <p><a href="/communities/{c["slug"]}/">See {esc(disp(c))} homes and details &rarr;</a></p>'))
         sections.append(f' <h2 id="{k}">{esc(g[1])}</h2>\n <p>{esc(g[2])}</p>\n' + "\n".join(items))
 
     choose = [f"Start with budget and schools, then narrow by the kind of neighborhood you want."]
@@ -423,7 +429,7 @@ def main():
     if check: return
     for r in recs:
         d = os.path.join(ROOT, "best", r["slug"]); os.makedirs(d, exist_ok=True)
-        open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(render(r))
+        open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(clean_html(render(r)))   # drops archived URLs from the ItemList
     added = bb.update_sitemap([f"{SITE}/best/{r['slug']}/" for r in recs])
     update_hub(recs)
     print(f"neighborhood roundups — built {len(recs)}; sitemap +{added}; /best/ hub updated")

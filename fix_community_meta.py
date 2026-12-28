@@ -20,6 +20,8 @@ pages stay consistent. Safe to re-run.
 
 Usage: python3 fix_community_meta.py [--dry]
 """
+raise SystemExit("fix_community_meta.py is retired (Dec 28 2026 cleanup): it mass-produced template pages, and running it would "
+                 "overwrite the trimmed hub and bring archived pages back. Edit the kept pages directly; see archived_pages.py.")
 import html, json, os, re, sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))

@@ -11,6 +11,7 @@ the FAQ section. Idempotent: re-running refreshes the block. Re-run after build_
 build_neighborhood_roundups.py.
 """
 import os, re, json, html, collections
+from archived_pages import is_archived
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = json.load(open(os.path.join(ROOT, "communities.json"), encoding="utf-8"))
@@ -23,6 +24,7 @@ def kebab(s): return re.sub(r"[^a-z0-9]+", "-", s.lower().replace("'", "").repla
 def group_key(c): return c.get("area") or c["city"]
 
 groups = collections.defaultdict(list)
+DATA["communities"] = [c for c in DATA["communities"] if not is_archived(f"/communities/{c['slug']}/")]
 for c in DATA["communities"]:
     groups[group_key(c)].append(c)
 
@@ -49,8 +51,8 @@ for c in DATA["communities"]:
         if t != t0: open(p, "w", encoding="utf-8").write(t)
         continue
     place = esc(g)
-    lead = f"Compare {esc(disp(c))} with other {place} neighborhoods"
-    lead += (f", or see our guide to the <a href=\"{ru}\">best neighborhoods in {esc(c['city'])}</a>, grouped by type with typical prices and schools."
+    lead = f"Compare {esc(disp(c))} with other {place} neighborhoods" if sibs else "Looking at other neighborhoods nearby?"
+    lead += (f"{', or see' if sibs else ' See'} our guide to the <a href=\"{ru}\">best neighborhoods in {esc(c['city'])}</a>, grouped by type with typical prices and schools."
              if ru else ".")
     cards = "\n".join(f'  <a href="/communities/{x["slug"]}/" class="city-card">{esc(disp(x))} <span class="arrow">&rsaquo;</span></a>' for x in sibs)
     block = (f"{START}\n <h2 id=\"more-neighborhoods\">More Neighborhoods in {place}</h2>\n <p>{lead}</p>\n"

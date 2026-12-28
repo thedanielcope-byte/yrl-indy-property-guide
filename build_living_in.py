@@ -198,7 +198,7 @@ def build(key):
 
  <h2 id="neighborhoods">Neighborhoods and Communities in {name}</h2>
  <p>Popular areas include {areas_txt}.</p>
- {f'<p>We profile {len(comms)} {name} communities, including {comm_links}. Browse them all in our <a href="/communities/">communities directory</a>.</p>' if comms else ''}
+ {f'<p>For a closer look at specific {name} neighborhoods, see {comm_links}, or browse all of our <a href="/communities/">community guides</a>.</p>' if comms else ''}
 
  <h2 id="schools">Schools in {name}</h2>
  <p>{html.escape(cs.get('note', ''), quote=False)}</p>

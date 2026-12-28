@@ -10,6 +10,7 @@ Re-runnable (rebuilds each page). Afterwards run: inject_city_agents.py (sidebar
 Adds each page to sitemap.xml and the /neighborhoods/ hub if missing.
 """
 import html, json, os, re
+from archived_pages import clean_html, is_archived
 from geo_titles import geo_title
 
 TEMPLATE = "neighborhoods/pike-township-indianapolis/index.html"
@@ -273,7 +274,7 @@ def build(a, tpl):
     facts = "\n".join(f" <div><dt>{k}</dt><dd>{v}</dd></div>" for k, v in a["facts"])
     facts += f'\n <div><dt>Search listings</dt><dd><a href="/search/?q={a["zip"]}">Search homes in {a["zip"]} &rarr;</a></dd></div>'
     faq_html = "\n".join(f' <details class="faq-item">\n <summary>{q}</summary>\n <div class="faq-answer">\n <p>{ans}</p>\n </div>\n </details>' for q, ans in faqs)
-    comms = [comm(c) for c in a["comms"]]
+    comms = [comm(c) for c in a["comms"] if not is_archived(f"/communities/{c}/")]
     comm_block = ""
     if a.get("hoods"):   # neighborhoods inside the area that already have their own guide pages
         comm_block += (f' <h2>Neighborhoods in {name}</h2>\n <p>Our neighborhood guides inside {name}:</p>\n <div class="city-grid">\n' +
@@ -283,7 +284,7 @@ def build(a, tpl):
         comm_block += (f' <h2>Communities &amp; Subdivisions in {name}</h2>\n <p>A few of the neighborhoods buyers ask us about most:</p>\n <div class="city-grid">\n' +
                       "".join(f' <a href="{must(u)}" class="city-card">{html.escape(l, quote=False)} <span class="arrow">&rsaquo;</span></a>\n' for u, l in comms) +
                       ' </div>\n <p>Browse all <a href="/communities/">Central Indiana communities</a>.</p>\n')
-    explore = [(must(u), l) for u, l in a["explore"]] + [(u, l) for u, l in SIBLINGS if u != path]
+    explore = [(must(u), l) for u, l in a["explore"] if not is_archived(u)] + [(u, l) for u, l in SIBLINGS if u != path]
     res = "\n".join(f'    <li><a href="{u}" target="_blank" rel="noopener">{l} ↗</a></li>' for u, l in a["resources"] if l)
     main = f"""<main class="content-main">
  <!-- QA-START -->
@@ -364,7 +365,7 @@ def main():
     for a in AREAS:
         out = f"neighborhoods/{a['slug']}"
         os.makedirs(out, exist_ok=True)
-        open(f"{out}/index.html", "w", encoding="utf-8").write(build(a, tpl))
+        open(f"{out}/index.html", "w", encoding="utf-8").write(clean_html(build(a, tpl)))   # no links to archived pages
         url = f"{SITE}/neighborhoods/{a['slug']}/"
         if url not in sm:
             sm = sm.replace("</urlset>", f" <url>\n <loc>{url}</loc>\n <lastmod>2026-10-14</lastmod>\n <changefreq>monthly</changefreq>\n <priority>0.8</priority>\n </url>\n</urlset>")

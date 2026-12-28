@@ -9,6 +9,8 @@ county, and uses idx_config for the pre-filtered MLS search CTA.
 
     python3 build_schools.py
 """
+raise SystemExit("build_schools.py is retired (Dec 28 2026 cleanup): it mass-produced template pages, and running it would "
+                 "overwrite the trimmed hub and bring archived pages back. Edit the kept pages directly; see archived_pages.py.")
 import os, re, html, glob, json, sys
 FORCE = "--force" in sys.argv   # rebuild detail pages that already exist
 import idx_config as idx

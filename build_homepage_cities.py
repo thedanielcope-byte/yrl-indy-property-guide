@@ -94,6 +94,7 @@ def replace_between(text, name, block):
 
 t = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
 t = replace_between(t, "HOME-HERO-CHIPS", chips)
-t = replace_between(t, "HOME-CITIES-GRID", cards)
+if "<!-- HOME-CITIES-GRID -->" in t:   # second city row taken off the homepage Dec 28 2026 (one short row is enough)
+    t = replace_between(t, "HOME-CITIES-GRID", cards)
 open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(t)
 print("homepage rebuilt: %d popular chips, %d city buttons" % (len(pop), len(near)))

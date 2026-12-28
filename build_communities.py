@@ -10,6 +10,8 @@ Header/footer/fonts are regex-grabbed from index.html so the nav stays in sync.
 
     python3 build_communities.py
 """
+raise SystemExit("build_communities.py is retired (Dec 28 2026 cleanup): it mass-produced template pages, and running it would "
+                 "overwrite the trimmed hub and bring archived pages back. Edit the kept pages directly; see archived_pages.py.")
 import os, re, html, glob, json
 
 ROOT = os.path.dirname(os.path.abspath(__file__))

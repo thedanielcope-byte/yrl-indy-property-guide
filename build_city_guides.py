@@ -3,6 +3,8 @@
 For each city+type: builds /resources/<slug>/ landing + thank-you pages (form ->
 capture-lead) and renders a city-custom branded PDF via headless Chrome.
 Reuses the canonical header/footer + the existing lead-magnet funnel pattern."""
+raise SystemExit("build_city_guides.py is retired (Dec 28 2026 cleanup): it mass-produced template pages, and running it would "
+                 "overwrite the trimmed hub and bring archived pages back. Edit the kept pages directly; see archived_pages.py.")
 import os, re, html, base64, subprocess, atexit, shutil, tempfile
 
 ROOT = os.path.dirname(os.path.abspath(__file__))

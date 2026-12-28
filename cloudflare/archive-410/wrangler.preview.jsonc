@@ -1,0 +1,16 @@
+{
+  // Preview of the whole site. build-preview.sh fills ./preview-site (gitignored), then:
+  //   npx wrangler deploy -c wrangler.preview.jsonc
+  // Take it down:  npx wrangler delete --name yrl-cleanup-preview
+  "name": "yrl-cleanup-preview",
+  "main": "src/preview.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./preview-site",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "html_handling": "force-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

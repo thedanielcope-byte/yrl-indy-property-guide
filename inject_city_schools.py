@@ -9,6 +9,7 @@ block is inserted before the Communities/Explore anchor with its own H2. Also
 refreshes the quick-facts 'School district' value to list every district.
 Same injector pattern as inject_city_communities.py."""
 import os, re, html, glob, json
+from archived_pages import is_archived
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = json.load(open(os.path.join(ROOT, "schools.json"), encoding="utf-8"))
@@ -27,10 +28,10 @@ def city_dir(city):
             return d.rstrip(os.sep)
     return None
 
-def cards(slugs):
-    return "\n".join(
-      '  <a href="/schools/%s/" class="city-card">%s <span class="arrow">&rsaquo;</span></a>'
-      % (s, esc(label(s))) for s in slugs)
+def names(slugs):
+    """Inline list: a link where we have a full district guide, plain text where the page was archived."""
+    return ", ".join(esc(label(s)) if is_archived("/schools/%s/" % s)
+                     else '<a href="/schools/%s/">%s</a>' % (s, esc(label(s))) for s in slugs)
 
 def section(city, rec, with_h2):
     pub, prv, note = rec["public"], rec["private"], (rec.get("note") or "")
@@ -43,9 +44,9 @@ def section(city, rec, with_h2):
                  'schools for any home.</p>' % esc(city))]
     else:
         out.append(' <h3 id="school-districts">School Districts &amp; Schools Serving %s</h3>' % esc(city))
-    out += [' <p><strong>Public school districts:</strong></p>', ' <div class="city-grid">', cards(pub), ' </div>']
+    out.append(' <p><strong>Public school districts:</strong> %s.</p>' % names(pub))
     if prv:
-        out += [' <p><strong>Private &amp; parochial schools:</strong></p>', ' <div class="city-grid">', cards(prv), ' </div>']
+        out.append(' <p><strong>Private &amp; parochial schools:</strong> %s.</p>' % names(prv))
     if note:
         out.append(' <p class="school-note"><em>%s A Your Realty Link agent can confirm the assigned '
                    'schools for any specific address.</em></p>' % esc(note))
